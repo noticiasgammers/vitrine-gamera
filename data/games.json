@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T17:21:25.194Z",
- "today": "2026-11-28",
+ "updated": "2026-11-29T17:25:03.367Z",
+ "today": "2026-11-29",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -10,11 +10,11 @@
    1020989,
    1020671,
    1020673,
+   1020962,
+   1020880,
    1020665,
    1020666,
    1020670,
-   1020962,
-   1020880,
    1020817,
    1020881,
    1020960,
@@ -30,8 +30,7 @@
    1020963,
    1020962,
    1021013,
-   1020961,
-   1020818
+   1020961
   ],
   "proximos": [
    998661,
@@ -55,7 +54,6 @@
    1011216,
    1016362,
    1016077,
-   1015318,
    1017860,
    224668,
    231102,
@@ -282,7 +280,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.87,
+   "rating": 3.88,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -457,24 +455,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=They%20Come%20in%20Fives%20trailer"
-  },
-  "1015318": {
-   "id": 1015318,
-   "name": "FLESHBREAK",
-   "released": "2025-11-28",
-   "image": "https://media.rawg.io/media/screenshots/d30/d30050f75570a9c10ddee7fd7c4dd4e3.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc",
-    "android"
-   ],
-   "genres": [
-    "Adventure"
-   ],
-   "stores": [],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=FLESHBREAK%20trailer"
   },
   "1015390": {
    "id": 1015390,
@@ -855,29 +835,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Gooning%20for%20Gold%20trailer"
-  },
-  "1020818": {
-   "id": 1020818,
-   "name": "Aetherlob",
-   "released": "2026-11-14",
-   "image": "https://media.rawg.io/media/screenshots/6d2/6d2dd8d7b0bbccb18bf5841ae6a2f73f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5106080/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Aetherlob%20trailer"
   },
   "1020880": {
    "id": 1020880,
@@ -1311,143 +1268,23 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 1420310,
-   "name": "Quiet Rehabilitation",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1420310/d70e7409da6e20f3fb158c51a786bcb953b79b46/header.jpg?t=1795881647",
+   "id": 4417600,
+   "name": "Yarn-Ball!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/00a946c57e39f30249425c0f29a857dadf4c0c82/header.jpg?t=1795890395",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1420310"
+   "url": "https://store.steampowered.com/app/4417600"
   },
   {
    "store": "Steam",
-   "id": 5406780,
-   "name": "Ludo Wala 3D & Action",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406780/733885ca1f501a12081b4c3c9fac776d7c16d26e/header.jpg?t=1795871552",
+   "id": 4444880,
+   "name": "Ascend",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1795883128",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5406780"
-  },
-  {
-   "store": "Steam",
-   "id": 5344130,
-   "name": "Aprendendo Chinês com 1000 Príncipes",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/da175c8376fc625623a1ff5fb271193fe9854d3d/header.jpg?t=1795844356",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5344130"
-  },
-  {
-   "store": "Steam",
-   "id": 5423830,
-   "name": "星空轨迹-星旅启程礼包",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423830/af45f96f9228d8701833c358d5e42615cb15e7e8/header.jpg?t=1795838051",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5423830"
-  },
-  {
-   "store": "Steam",
-   "id": 5463910,
-   "name": "Gсhat",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463910/af78b5165486ee9936e70674795846a8dd612b5e/header.jpg?t=1795835206",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5463910"
-  },
-  {
-   "store": "Steam",
-   "id": 5420230,
-   "name": "DualBeats",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420230/dfae288a9ed444a48b7c409a7455c5a164cf6e80/header.jpg?t=1795834627",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5420230"
-  },
-  {
-   "store": "Steam",
-   "id": 5599530,
-   "name": "I'd Choose the Bear",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599530/bd03187801fc10b6aa4f5b0a3660c9dbb01acc54/header.jpg?t=1795620528",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5599530"
-  },
-  {
-   "store": "Steam",
-   "id": 4259950,
-   "name": "ANU: Tablets of Thoth",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1795600363",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4259950"
-  },
-  {
-   "store": "Steam",
-   "id": 5555790,
-   "name": "D.U.B.B.I.O",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555790/ded7f840e6cba13dffdcb225897f87a1a1624bea/header.jpg?t=1795447671",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5555790"
-  },
-  {
-   "store": "Steam",
-   "id": 4966990,
-   "name": "Arcane Abyss",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/0a4297b6810742ef70016a8c1515be07e3107bb7/header.jpg?t=1795529408",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4966990"
-  },
-  {
-   "store": "Steam",
-   "id": 5579450,
-   "name": "死霊の棲む廃屋敷からの脱出",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579450/a77dc4123347001c685c180076aab59328e65908/header.jpg?t=1794517776",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5579450"
-  },
-  {
-   "store": "Steam",
-   "id": 3446770,
-   "name": "桜降る代に決闘を〜絢爛競演〜",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/0598ff938348206fa98b7bcd8c218cc36a7d0a25/header.jpg?t=1795420926",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3446770"
-  },
-  {
-   "store": "Steam",
-   "id": 3543160,
-   "name": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543160/45f929b466d800bb831eb8125f5d7ee62e61ddef/header.jpg?t=1795513632",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3543160"
-  },
-  {
-   "store": "Steam",
-   "id": 5563870,
-   "name": "EMP_Forward! Ed's Massage Parlor!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563870/96a0b3067eb857f21f17c69cb64f4e19d45a34e7/header.jpg?t=1794403827",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5563870"
+   "url": "https://store.steampowered.com/app/4444880"
   },
   {
    "store": "Steam",
@@ -1463,11 +1300,91 @@
    "store": "Steam",
    "id": 5599600,
    "name": "Fullower",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599600/ff54594b87a11caf021cd2851ca2907951f7996b/header.jpg?t=1795704250",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599600/ff54594b87a11caf021cd2851ca2907951f7996b/header.jpg?t=1795971870",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/5599600"
+  },
+  {
+   "store": "Steam",
+   "id": 4735920,
+   "name": "Taiikooz War",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735920/69eeb7b0f14982ad607cff430cfbe3c821ae3519/header.jpg?t=1795190861",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4735920"
+  },
+  {
+   "store": "Steam",
+   "id": 5189950,
+   "name": "Winx Club - Moonlight Quest",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1795937676",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5189950"
+  },
+  {
+   "store": "Steam",
+   "id": 4264000,
+   "name": "Orion Blue",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/62d758d13b1e090df5ae96d9cc67e57b05f6f226/header.jpg?t=1795953814",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4264000"
+  },
+  {
+   "store": "Steam",
+   "id": 5534070,
+   "name": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534070/91e888804e193ba5b79f827a059924aa28e04792/header.jpg?t=1794302028",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5534070"
+  },
+  {
+   "store": "Steam",
+   "id": 5513330,
+   "name": "Jester`s Anger",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513330/d2d60ce7df72c2cc2ad192350149b5bdc2d9a0d1/header.jpg?t=1794802088",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5513330"
+  },
+  {
+   "store": "Steam",
+   "id": 4136150,
+   "name": "Caster Crew",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4136150/325dfae268145990b8de8d72edd5bcb109aca8a8/header.jpg?t=1795453767",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4136150"
+  },
+  {
+   "store": "Steam",
+   "id": 5539420,
+   "name": "Raisin Universe",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539420/051d90231ef97dfe1f1af5716d2c3d991c0c53a2/header.jpg?t=1795528550",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5539420"
+  },
+  {
+   "store": "Steam",
+   "id": 5062420,
+   "name": "Iris's Idle Log",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062420/74cacde56096a42793414088e15f97dac1c056e6/header.jpg?t=1794545265",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5062420"
   }
  ]
 }
