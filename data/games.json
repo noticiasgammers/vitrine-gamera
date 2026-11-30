@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T17:25:03.367Z",
- "today": "2026-11-29",
+ "updated": "2026-11-30T21:55:55.666Z",
+ "today": "2026-11-30",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -12,13 +12,13 @@
    1020673,
    1020962,
    1020880,
-   1020665,
    1020666,
    1020670,
    1020817,
    1020881,
    1020960,
-   1020956
+   1020961,
+   1020667
   ],
   "lancamentos": [
    1021015,
@@ -29,8 +29,7 @@
    1020964,
    1020963,
    1020962,
-   1021013,
-   1020961
+   1021013
   ],
   "proximos": [
    998661,
@@ -700,29 +699,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20Underworld%20II%20trailer"
   },
-  "1020665": {
-   "id": 1020665,
-   "name": "The Last Legion",
-   "released": "2026-10-30",
-   "image": "https://media.rawg.io/media/screenshots/2d4/2d46abeffa722c74852024e884d76e8e.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4183000/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Last%20Legion%20trailer"
-  },
   "1020666": {
    "id": 1020666,
    "name": "alda",
@@ -745,6 +721,29 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=alda%20trailer"
+  },
+  "1020667": {
+   "id": 1020667,
+   "name": "Ultima VI: The False Prophet (2026)",
+   "released": "2026-11-05",
+   "image": "https://media.rawg.io/media/screenshots/2e8/2e82d3014a02e3d72587856519bb9780.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/3067530/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VI%3A%20The%20False%20Prophet%20(2026)%20trailer"
   },
   "1020670": {
    "id": 1020670,
@@ -880,29 +879,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Stellar%20Smash%20trailer"
-  },
-  "1020956": {
-   "id": 1020956,
-   "name": "WonderLang Russian",
-   "released": "2026-10-30",
-   "image": "https://media.rawg.io/media/screenshots/12d/12d8a536ba905db52efac7d5a96477e0.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5185460/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=WonderLang%20Russian%20trailer"
   },
   "1020960": {
    "id": 1020960,
@@ -1156,28 +1132,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 1222140,
-   "name": "Detroit: Become Human",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
-   "discount": 90,
-   "original": 19999,
-   "final": 1999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1222140"
-  },
-  {
-   "store": "Steam",
-   "id": 1426210,
-   "name": "It Takes Two",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
-   "discount": 80,
-   "original": 19900,
-   "final": 3980,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1426210"
-  },
-  {
-   "store": "Steam",
    "id": 1174180,
    "name": "Red Dead Redemption 2",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
@@ -1222,6 +1176,17 @@
   },
   {
    "store": "Steam",
+   "id": 1817070,
+   "name": "Marvel’s Spider-Man Remastered",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+   "discount": 60,
+   "original": 24990,
+   "final": 9996,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1817070"
+  },
+  {
+   "store": "Steam",
    "id": 3240220,
    "name": "Grand Theft Auto V Enhanced",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -1255,136 +1220,136 @@
   },
   {
    "store": "Steam",
-   "id": 1086940,
-   "name": "Baldur's Gate 3",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-   "discount": 30,
-   "original": 19999,
-   "final": 13999,
+   "id": 2531310,
+   "name": "The Last of Us™ Parte II Remastered",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
+   "discount": 33,
+   "original": 19990,
+   "final": 13393,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1086940"
+   "url": "https://store.steampowered.com/app/2531310"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 4417600,
-   "name": "Yarn-Ball!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/00a946c57e39f30249425c0f29a857dadf4c0c82/header.jpg?t=1795890395",
+   "id": 5492650,
+   "name": "Cripta",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492650/b4bcfc45ae4c51a16ab27aba4f4e876aafb098c0/header.jpg?t=1796062826",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4417600"
+   "url": "https://store.steampowered.com/app/5492650"
   },
   {
    "store": "Steam",
-   "id": 4444880,
-   "name": "Ascend",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1795883128",
+   "id": 5464540,
+   "name": "Space Nanny",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464540/156915b693ef9e5e9fa1efa437238bcaffb38a72/header.jpg?t=1796060991",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4444880"
+   "url": "https://store.steampowered.com/app/5464540"
   },
   {
    "store": "Steam",
-   "id": 5366140,
-   "name": "WHATEVERIA: GIRL STEEL",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366140/e19c6f22cfe542e8770bfbf6357485b8c7b64cd1/header.jpg?t=1795556318",
+   "id": 5522350,
+   "name": "Rustlot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522350/0e3d5d12027abd0613ad90fcefd99cd2bab81bd7/header.jpg?t=1793740390",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5366140"
+   "url": "https://store.steampowered.com/app/5522350"
   },
   {
    "store": "Steam",
-   "id": 5599600,
-   "name": "Fullower",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599600/ff54594b87a11caf021cd2851ca2907951f7996b/header.jpg?t=1795971870",
+   "id": 2822360,
+   "name": "RoadHouse Manager",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822360/7f4751888498eabf56a31abd095dcd2077b604ea/header.jpg?t=1795902062",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5599600"
+   "url": "https://store.steampowered.com/app/2822360"
   },
   {
    "store": "Steam",
-   "id": 4735920,
-   "name": "Taiikooz War",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735920/69eeb7b0f14982ad607cff430cfbe3c821ae3519/header.jpg?t=1795190861",
+   "id": 4741810,
+   "name": "Pool Freak Out",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741810/758e23e3ef63e11609f52f0b7ab391bb93cabad0/header.jpg?t=1795693751",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4735920"
+   "url": "https://store.steampowered.com/app/4741810"
   },
   {
    "store": "Steam",
-   "id": 5189950,
-   "name": "Winx Club - Moonlight Quest",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1795937676",
+   "id": 5559070,
+   "name": "Tabletime Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559070/dd980f3174f54d8de036ec5abb20e34cb2939956/header.jpg?t=1796054596",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5189950"
+   "url": "https://store.steampowered.com/app/5559070"
   },
   {
    "store": "Steam",
-   "id": 4264000,
-   "name": "Orion Blue",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/62d758d13b1e090df5ae96d9cc67e57b05f6f226/header.jpg?t=1795953814",
+   "id": 5053550,
+   "name": "CCR - Cosmic Card Realm",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053550/90da8bd22f539a41741f8f09573e8652e8eca23b/header.jpg?t=1795666869",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4264000"
+   "url": "https://store.steampowered.com/app/5053550"
   },
   {
    "store": "Steam",
-   "id": 5534070,
-   "name": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534070/91e888804e193ba5b79f827a059924aa28e04792/header.jpg?t=1794302028",
+   "id": 5649800,
+   "name": "First Touch - First-Person Football Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649800/b7021765e6f5ed04ad9feecd6ea89c02fc0ecff3/header.jpg?t=1795284169",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5534070"
+   "url": "https://store.steampowered.com/app/5649800"
   },
   {
    "store": "Steam",
-   "id": 5513330,
-   "name": "Jester`s Anger",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513330/d2d60ce7df72c2cc2ad192350149b5bdc2d9a0d1/header.jpg?t=1794802088",
+   "id": 5524730,
+   "name": "Bit Universe",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524730/fc81618f4c53f5ad5e1786dfcef94924feb0c176/header.jpg?t=1794110803",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5513330"
+   "url": "https://store.steampowered.com/app/5524730"
   },
   {
    "store": "Steam",
-   "id": 4136150,
-   "name": "Caster Crew",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4136150/325dfae268145990b8de8d72edd5bcb109aca8a8/header.jpg?t=1795453767",
+   "id": 5586820,
+   "name": "Sweet Little Splash!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586820/c651f26ac564bfb168267a0be3952ffebdb75fc2/header.jpg?t=1794434324",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4136150"
+   "url": "https://store.steampowered.com/app/5586820"
   },
   {
    "store": "Steam",
-   "id": 5539420,
-   "name": "Raisin Universe",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539420/051d90231ef97dfe1f1af5716d2c3d991c0c53a2/header.jpg?t=1795528550",
+   "id": 4998600,
+   "name": "律陀斯意志 Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998600/0bfebebd987c0d03ac10037d076b767277370104/header.jpg?t=1794755172",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5539420"
+   "url": "https://store.steampowered.com/app/4998600"
   },
   {
    "store": "Steam",
-   "id": 5062420,
-   "name": "Iris's Idle Log",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062420/74cacde56096a42793414088e15f97dac1c056e6/header.jpg?t=1794545265",
+   "id": 5534210,
+   "name": "52 Card Pickup",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534210/65b653bea1e30d1b179ecc7e8685f9ea4e4fdeae/header.jpg?t=1794388543",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5062420"
+   "url": "https://store.steampowered.com/app/5534210"
   }
  ]
 }
