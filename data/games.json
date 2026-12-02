@@ -1,12 +1,13 @@
 {
- "updated": "2026-11-30T21:55:55.666Z",
- "today": "2026-11-30",
+ "updated": "2026-12-02T06:30:22.114Z",
+ "today": "2026-12-02",
  "sections": {
   "hoje": [],
   "destaques": [
    972995,
    1019942,
    1020655,
+   998661,
    1020989,
    1020671,
    1020673,
@@ -17,22 +18,23 @@
    1020817,
    1020881,
    1020960,
-   1020961,
-   1020667
+   1020961
   ],
   "lancamentos": [
+   998661,
+   1021070,
+   1021071,
+   1021072,
+   1021065,
    1021015,
    1021011,
    1021014,
+   1021069,
    1020993,
    972995,
-   1020964,
-   1020963,
-   1020962,
-   1021013
+   1020964
   ],
   "proximos": [
-   998661,
    391403,
    1012187,
    490430,
@@ -41,7 +43,8 @@
    1017176,
    1011366,
    471026,
-   1018106
+   1018106,
+   973539
   ],
   "android": [
    1009246,
@@ -279,7 +282,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.88,
+   "rating": 3.91,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -296,6 +299,39 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Grand%20Theft%20Auto%20VI%20trailer"
+  },
+  "973539": {
+   "id": 973539,
+   "name": "No Rest for the Wicked",
+   "released": "2027-03-31",
+   "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
+   "rating": 3.95,
+   "metacritic": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "PlayStation",
+     "url": "https://store.playstation.com/en-us/concept/10002317/"
+    },
+    {
+     "name": "Xbox",
+     "url": "https://www.microsoft.com/en-us/p/no-rest-for-the-wicked/9nt1zwpqhxt9"
+    },
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/1371980/No_Rest_for_the_Wicked/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=No%20Rest%20for%20the%20Wicked%20trailer"
   },
   "994083": {
    "id": 994083,
@@ -722,29 +758,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=alda%20trailer"
   },
-  "1020667": {
-   "id": 1020667,
-   "name": "Ultima VI: The False Prophet (2026)",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/2e8/2e82d3014a02e3d72587856519bb9780.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067530/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VI%3A%20The%20False%20Prophet%20(2026)%20trailer"
-  },
   "1020670": {
    "id": 1020670,
    "name": "Ultima III: Exodus (2026)",
@@ -945,29 +958,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Beehive%20Simulator%20trailer"
   },
-  "1020963": {
-   "id": 1020963,
-   "name": "Four Walls Inc.",
-   "released": "2026-11-17",
-   "image": "https://media.rawg.io/media/screenshots/881/88181ed0494dcfc634d74bfd38c087d2.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Simulation"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5298500/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Four%20Walls%20Inc.%20trailer"
-  },
   "1020964": {
    "id": 1020964,
    "name": "Pocket Furry",
@@ -1059,29 +1049,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=The%20Inconvenience%20Store%20trailer"
   },
-  "1021013": {
-   "id": 1021013,
-   "name": "Dave: Leg it",
-   "released": "2026-11-16",
-   "image": "https://media.rawg.io/media/screenshots/6b7/6b7199ab346730c4e63039a15b71f589.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5412540/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Dave%3A%20Leg%20it%20trailer"
-  },
   "1021014": {
    "id": 1021014,
    "name": "Pheles Rebirth",
@@ -1127,9 +1094,156 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Cucumber%20trailer"
+  },
+  "1021065": {
+   "id": 1021065,
+   "name": "少女三国志",
+   "released": "2026-11-26",
+   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5000500/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
+  },
+  "1021069": {
+   "id": 1021069,
+   "name": "Kick&Rip",
+   "released": "2026-11-20",
+   "image": "https://media.rawg.io/media/screenshots/a65/a65e06cc071f8bd0ddf34cd290e18d0f.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4525890/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Kick%26Rip%20trailer"
+  },
+  "1021070": {
+   "id": 1021070,
+   "name": "Pocket Milf",
+   "released": "2026-11-27",
+   "image": "https://media.rawg.io/media/screenshots/0c7/0c75010da877f34d72ee21131829a4bf.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5389490/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Pocket%20Milf%20trailer"
+  },
+  "1021071": {
+   "id": 1021071,
+   "name": "HOT HALLOWEEN",
+   "released": "2026-11-27",
+   "image": "https://media.rawg.io/media/screenshots/447/447536f494e832d529f9c3a530c4027a.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5564710/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=HOT%20HALLOWEEN%20trailer"
+  },
+  "1021072": {
+   "id": 1021072,
+   "name": "Seek Futa!",
+   "released": "2026-11-27",
+   "image": "https://media.rawg.io/media/screenshots/5a5/5a53ff12736a87c56523a2a0f3e8962e.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5317930/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Seek%20Futa!%20trailer"
   }
  },
  "deals": [
+  {
+   "store": "Steam",
+   "id": 2909400,
+   "name": "FINAL FANTASY VII REBIRTH",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+   "discount": 85,
+   "original": 21990,
+   "final": 3298,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2909400"
+  },
+  {
+   "store": "Steam",
+   "id": 1462040,
+   "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
+   "discount": 82,
+   "original": 17490,
+   "final": 3148,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1462040"
+  },
+  {
+   "store": "Steam",
+   "id": 1426210,
+   "name": "It Takes Two",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
+   "discount": 80,
+   "original": 19900,
+   "final": 3980,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1426210"
+  },
   {
    "store": "Steam",
    "id": 1174180,
@@ -1165,28 +1279,6 @@
   },
   {
    "store": "Steam",
-   "id": 1593500,
-   "name": "God of War",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-   "discount": 60,
-   "original": 19990,
-   "final": 7996,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1593500"
-  },
-  {
-   "store": "Steam",
-   "id": 1817070,
-   "name": "Marvel’s Spider-Man Remastered",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-   "discount": 60,
-   "original": 24990,
-   "final": 9996,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1817070"
-  },
-  {
-   "store": "Steam",
    "id": 3240220,
    "name": "Grand Theft Auto V Enhanced",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -1198,14 +1290,14 @@
   },
   {
    "store": "Steam",
-   "id": 2215430,
-   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "id": 1808500,
+   "name": "ARC Raiders",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
    "discount": 50,
-   "original": 24990,
-   "final": 12495,
+   "original": 16900,
+   "final": 8450,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2215430"
+   "url": "https://store.steampowered.com/app/1808500"
   },
   {
    "store": "Steam",
@@ -1220,136 +1312,166 @@
   },
   {
    "store": "Steam",
-   "id": 2531310,
-   "name": "The Last of Us™ Parte II Remastered",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
-   "discount": 33,
-   "original": 19990,
-   "final": 13393,
+   "id": 2272360,
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
+   "discount": 10,
+   "original": 29800,
+   "final": 26820,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2531310"
+   "url": "https://store.steampowered.com/app/2272360"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5492650,
-   "name": "Cripta",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492650/b4bcfc45ae4c51a16ab27aba4f4e876aafb098c0/header.jpg?t=1796062826",
+   "id": 5185230,
+   "name": "絕頂特務Ｘ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185230/d779028ca8881ccee0802e9c57fcf9ce21faca30/header.jpg?t=1796186510",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5492650"
+   "url": "https://store.steampowered.com/app/5185230"
   },
   {
    "store": "Steam",
-   "id": 5464540,
-   "name": "Space Nanny",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464540/156915b693ef9e5e9fa1efa437238bcaffb38a72/header.jpg?t=1796060991",
+   "id": 5540250,
+   "name": "Frontlines: World in Conflict",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540250/7ab13fafacf80d50dd0a0731d07893cba2bcf029/header.jpg?t=1796180624",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5464540"
+   "url": "https://store.steampowered.com/app/5540250"
   },
   {
    "store": "Steam",
-   "id": 5522350,
-   "name": "Rustlot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522350/0e3d5d12027abd0613ad90fcefd99cd2bab81bd7/header.jpg?t=1793740390",
+   "id": 3878980,
+   "name": "Waterjacked!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3878980/527d80735847a788f9538a880a264658b94446ec/header.jpg?t=1796170141",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5522350"
+   "url": "https://store.steampowered.com/app/3878980"
   },
   {
    "store": "Steam",
-   "id": 2822360,
-   "name": "RoadHouse Manager",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822360/7f4751888498eabf56a31abd095dcd2077b604ea/header.jpg?t=1795902062",
+   "id": 3024870,
+   "name": "WallpaperLab",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024870/header.jpg?t=1796168880",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2822360"
+   "url": "https://store.steampowered.com/app/3024870"
   },
   {
    "store": "Steam",
-   "id": 4741810,
-   "name": "Pool Freak Out",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741810/758e23e3ef63e11609f52f0b7ab391bb93cabad0/header.jpg?t=1795693751",
+   "id": 4074000,
+   "name": "Carouspell",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074000/0e9fc86a03e0dc98f620fc9ca4cfaab24c9a5d1d/header.jpg?t=1796166510",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4741810"
+   "url": "https://store.steampowered.com/app/4074000"
   },
   {
    "store": "Steam",
-   "id": 5559070,
-   "name": "Tabletime Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559070/dd980f3174f54d8de036ec5abb20e34cb2939956/header.jpg?t=1796054596",
+   "id": 1375140,
+   "name": "The BridgeMancer",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375140/774a724e644e6213d2016ad53f146aca4d976a79/header.jpg?t=1792283041",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5559070"
+   "url": "https://store.steampowered.com/app/1375140"
   },
   {
    "store": "Steam",
-   "id": 5053550,
-   "name": "CCR - Cosmic Card Realm",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053550/90da8bd22f539a41741f8f09573e8652e8eca23b/header.jpg?t=1795666869",
+   "id": 5485090,
+   "name": "Resortful Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485090/f5cadfdcee8c96606351b863c742f58487f367e6/header.jpg?t=1794845273",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5053550"
+   "url": "https://store.steampowered.com/app/5485090"
   },
   {
    "store": "Steam",
-   "id": 5649800,
-   "name": "First Touch - First-Person Football Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649800/b7021765e6f5ed04ad9feecd6ea89c02fc0ecff3/header.jpg?t=1795284169",
+   "id": 4610060,
+   "name": "SYSTEM 21",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610060/d23e6bdef1ff897edd5ad8394e8feb2fdedf3e4e/header.jpg?t=1796032100",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5649800"
+   "url": "https://store.steampowered.com/app/4610060"
   },
   {
    "store": "Steam",
-   "id": 5524730,
-   "name": "Bit Universe",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524730/fc81618f4c53f5ad5e1786dfcef94924feb0c176/header.jpg?t=1794110803",
+   "id": 4731440,
+   "name": "AIRSKIPPER",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731440/70e5dfc9c1f6fa51211e049d32ddf3b9184b1f68/header.jpg?t=1796159317",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5524730"
+   "url": "https://store.steampowered.com/app/4731440"
   },
   {
    "store": "Steam",
-   "id": 5586820,
-   "name": "Sweet Little Splash!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586820/c651f26ac564bfb168267a0be3952ffebdb75fc2/header.jpg?t=1794434324",
+   "id": 5566040,
+   "name": "inZOI: Sob os Holofotes",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796102566",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5586820"
+   "url": "https://store.steampowered.com/app/5566040"
   },
   {
    "store": "Steam",
-   "id": 4998600,
-   "name": "律陀斯意志 Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998600/0bfebebd987c0d03ac10037d076b767277370104/header.jpg?t=1794755172",
+   "id": 5106760,
+   "name": "Tip-Top Tortoise Truck",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106760/bfd5b85ee330cf039e81cd8387330f5d5b83494f/header.jpg?t=1794704122",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4998600"
+   "url": "https://store.steampowered.com/app/5106760"
   },
   {
    "store": "Steam",
-   "id": 5534210,
-   "name": "52 Card Pickup",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534210/65b653bea1e30d1b179ecc7e8685f9ea4e4fdeae/header.jpg?t=1794388543",
+   "id": 3729310,
+   "name": "MCCP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729310/82b420a2cba3c0c6c23a786005282224054877bd/header.jpg?t=1795352375",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5534210"
+   "url": "https://store.steampowered.com/app/3729310"
+  },
+  {
+   "store": "Steam",
+   "id": 4919010,
+   "name": "Exoset",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919010/2760edef94a0b3d5f9ad2a318902242a652af666/header.jpg?t=1791845335",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4919010"
+  },
+  {
+   "store": "Steam",
+   "id": 5312400,
+   "name": "Auto-Astra Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312400/529f71c9ae709f59ec23edf8aea83a2ce159d882/header.jpg?t=1794040723",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5312400"
+  },
+  {
+   "store": "Steam",
+   "id": 4262480,
+   "name": "Sneaker Store Simulator",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262480/3b21d837fc5f0093e2966c622d9d30dae8767fb2/header.jpg?t=1795186037",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4262480"
   }
  ]
 }
