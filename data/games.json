@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T06:30:22.114Z",
- "today": "2026-12-02",
+ "updated": "2026-12-03T10:57:25.854Z",
+ "today": "2026-12-03",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -13,12 +13,12 @@
    1020673,
    1020962,
    1020880,
-   1020666,
    1020670,
    1020817,
    1020881,
    1020960,
-   1020961
+   1020961,
+   1020667
   ],
   "lancamentos": [
    998661,
@@ -282,7 +282,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.91,
+   "rating": 3.93,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -735,28 +735,28 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20Underworld%20II%20trailer"
   },
-  "1020666": {
-   "id": 1020666,
-   "name": "alda",
-   "released": "2026-11-02",
-   "image": "https://media.rawg.io/media/screenshots/4c8/4c8021fb3a737984fb9a95d25a84967c.jpg",
+  "1020667": {
+   "id": 1020667,
+   "name": "Ultima VI: The False Prophet (2026)",
+   "released": "2026-11-05",
+   "image": "https://media.rawg.io/media/screenshots/2e8/2e82d3014a02e3d72587856519bb9780.jpg",
    "rating": null,
    "metacritic": null,
    "platforms": [
     "pc"
    ],
    "genres": [
-    "Indie",
-    "Adventure"
+    "Adventure",
+    "RPG"
    ],
    "stores": [
     {
      "name": "Steam",
-     "url": "https://store.steampowered.com/app/5143110/"
+     "url": "https://store.steampowered.com/app/3067530/"
     }
    ],
    "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=alda%20trailer"
+   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VI%3A%20The%20False%20Prophet%20(2026)%20trailer"
   },
   "1020670": {
    "id": 1020670,
@@ -1213,28 +1213,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 2909400,
-   "name": "FINAL FANTASY VII REBIRTH",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-   "discount": 85,
-   "original": 21990,
-   "final": 3298,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2909400"
-  },
-  {
-   "store": "Steam",
-   "id": 1462040,
-   "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
-   "discount": 82,
-   "original": 17490,
-   "final": 3148,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1462040"
-  },
-  {
-   "store": "Steam",
    "id": 1426210,
    "name": "It Takes Two",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
@@ -1254,6 +1232,17 @@
    "final": 7497,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1174180"
+  },
+  {
+   "store": "Steam",
+   "id": 2183900,
+   "name": "Warhammer 40,000: Space Marine 2",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1795711428",
+   "discount": 75,
+   "original": 19990,
+   "final": 4997,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2183900"
   },
   {
    "store": "Steam",
@@ -1325,153 +1314,133 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5185230,
-   "name": "絕頂特務Ｘ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185230/d779028ca8881ccee0802e9c57fcf9ce21faca30/header.jpg?t=1796186510",
+   "id": 5166830,
+   "name": "Deadstate Heroes",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166830/e9d852d17edc087038a763ac9e41106808415e29/header.jpg?t=1796288675",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5185230"
+   "url": "https://store.steampowered.com/app/5166830"
   },
   {
    "store": "Steam",
-   "id": 5540250,
-   "name": "Frontlines: World in Conflict",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540250/7ab13fafacf80d50dd0a0731d07893cba2bcf029/header.jpg?t=1796180624",
+   "id": 5470510,
+   "name": "Town of Puzzles",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470510/0957630ad2f172494f2abf1968356116383df313/header.jpg?t=1796271984",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5540250"
+   "url": "https://store.steampowered.com/app/5470510"
   },
   {
    "store": "Steam",
-   "id": 3878980,
-   "name": "Waterjacked!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3878980/527d80735847a788f9538a880a264658b94446ec/header.jpg?t=1796170141",
+   "id": 5665770,
+   "name": "3on3 FreeStyle - 10th Anniversary Memory Pack",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665770/105fe8fb3c4f5649cd0fcc23f3bde88035677984/header.jpg?t=1796266416",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3878980"
+   "url": "https://store.steampowered.com/app/5665770"
   },
   {
    "store": "Steam",
-   "id": 3024870,
-   "name": "WallpaperLab",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024870/header.jpg?t=1796168880",
+   "id": 5445370,
+   "name": "Found it!: Lost & Found Co. Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445370/577d8b263a5182ab58c1a5a50692b9dfe3c28321/header.jpg?t=1795617484",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3024870"
+   "url": "https://store.steampowered.com/app/5445370"
   },
   {
    "store": "Steam",
-   "id": 4074000,
-   "name": "Carouspell",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074000/0e9fc86a03e0dc98f620fc9ca4cfaab24c9a5d1d/header.jpg?t=1796166510",
+   "id": 5631280,
+   "name": "Diving Club Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631280/429fc57c37d4e8bf4ebf01a12521062ebd0191eb/header.jpg?t=1796286110",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4074000"
+   "url": "https://store.steampowered.com/app/5631280"
   },
   {
    "store": "Steam",
-   "id": 1375140,
-   "name": "The BridgeMancer",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375140/774a724e644e6213d2016ad53f146aca4d976a79/header.jpg?t=1792283041",
+   "id": 5483680,
+   "name": "PKクラブ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483680/13eedb735568698d3befbfe8f332c8dc603a9e3c/header.jpg?t=1796079315",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1375140"
+   "url": "https://store.steampowered.com/app/5483680"
   },
   {
    "store": "Steam",
-   "id": 5485090,
-   "name": "Resortful Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485090/f5cadfdcee8c96606351b863c742f58487f367e6/header.jpg?t=1794845273",
+   "id": 3646330,
+   "name": "Lords of Pain",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646330/535088ec5006f2d647b2bd2c6b100c940179218f/header.jpg?t=1793631278",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5485090"
+   "url": "https://store.steampowered.com/app/3646330"
   },
   {
    "store": "Steam",
-   "id": 4610060,
-   "name": "SYSTEM 21",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610060/d23e6bdef1ff897edd5ad8394e8feb2fdedf3e4e/header.jpg?t=1796032100",
+   "id": 4546890,
+   "name": "Noblefold: Kingdoms of Chance",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546890/6090bed31e6705facf0cc32146ba4ab732a04eb5/header.jpg?t=1794428585",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4610060"
+   "url": "https://store.steampowered.com/app/4546890"
   },
   {
    "store": "Steam",
-   "id": 4731440,
-   "name": "AIRSKIPPER",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731440/70e5dfc9c1f6fa51211e049d32ddf3b9184b1f68/header.jpg?t=1796159317",
+   "id": 4218970,
+   "name": "Autobahn Police Simulator 4",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218970/ef96239beeca0094d64ee73e23d4d7c7b75ddd2d/header.jpg?t=1796215981",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4731440"
+   "url": "https://store.steampowered.com/app/4218970"
   },
   {
    "store": "Steam",
-   "id": 5566040,
-   "name": "inZOI: Sob os Holofotes",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566040/d8d119d7f93eb92c2c84cae61baf8e5c437a3cef/header.jpg?t=1796102566",
+   "id": 5325440,
+   "name": "TAKEN",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5325440/9a3d4adc9930e52d52448771bc38363580d36ec4/header.jpg?t=1795155458",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5566040"
+   "url": "https://store.steampowered.com/app/5325440"
   },
   {
    "store": "Steam",
-   "id": 5106760,
-   "name": "Tip-Top Tortoise Truck",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5106760/bfd5b85ee330cf039e81cd8387330f5d5b83494f/header.jpg?t=1794704122",
+   "id": 4787330,
+   "name": "Baggage Belt",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787330/54d182a1162ec164d7c28aeca5c73c00f1894e79/header.jpg?t=1794480759",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5106760"
+   "url": "https://store.steampowered.com/app/4787330"
   },
   {
    "store": "Steam",
-   "id": 3729310,
-   "name": "MCCP",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3729310/82b420a2cba3c0c6c23a786005282224054877bd/header.jpg?t=1795352375",
+   "id": 5219900,
+   "name": "The First Pixel",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219900/9a677293429cf4d885fa61be2332cde9395e7ae2/header.jpg?t=1796294834",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3729310"
+   "url": "https://store.steampowered.com/app/5219900"
   },
   {
    "store": "Steam",
-   "id": 4919010,
-   "name": "Exoset",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4919010/2760edef94a0b3d5f9ad2a318902242a652af666/header.jpg?t=1791845335",
+   "id": 5468090,
+   "name": "ManaPop!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468090/8cd3c7ec666a9800b3a00c0344dcfad6951a78e0/header.jpg?t=1793490724",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4919010"
-  },
-  {
-   "store": "Steam",
-   "id": 5312400,
-   "name": "Auto-Astra Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5312400/529f71c9ae709f59ec23edf8aea83a2ce159d882/header.jpg?t=1794040723",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5312400"
-  },
-  {
-   "store": "Steam",
-   "id": 4262480,
-   "name": "Sneaker Store Simulator",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262480/3b21d837fc5f0093e2966c622d9d30dae8767fb2/header.jpg?t=1795186037",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4262480"
+   "url": "https://store.steampowered.com/app/5468090"
   }
  ]
 }
