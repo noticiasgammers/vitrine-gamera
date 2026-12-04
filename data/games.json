@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:57:25.854Z",
- "today": "2026-12-03",
+ "updated": "2026-12-04T17:42:20.714Z",
+ "today": "2026-12-04",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -21,6 +21,7 @@
    1020667
   ],
   "lancamentos": [
+   1021107,
    998661,
    1021070,
    1021071,
@@ -30,9 +31,7 @@
    1021011,
    1021014,
    1021069,
-   1020993,
-   972995,
-   1020964
+   1020993
   ],
   "proximos": [
    391403,
@@ -282,7 +281,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.93,
+   "rating": 3.95,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -958,29 +957,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Beehive%20Simulator%20trailer"
   },
-  "1020964": {
-   "id": 1020964,
-   "name": "Pocket Furry",
-   "released": "2026-11-19",
-   "image": "https://media.rawg.io/media/screenshots/86b/86b6d120107dc1fc08f4b24eef4394d3.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5389460/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Pocket%20Furry%20trailer"
-  },
   "1020989": {
    "id": 1020989,
    "name": "Takeover 2",
@@ -1208,20 +1184,32 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Seek%20Futa!%20trailer"
+  },
+  "1021107": {
+   "id": 1021107,
+   "name": "Barotrauma - Home & Harbor Expansion",
+   "released": "2026-12-02",
+   "image": "https://media.rawg.io/media/screenshots/338/3383c7c3be06f29cf420301f8f12949f.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/3714450/Barotrauma_Home_Harbor_Expansion/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Barotrauma%20-%20Home%20%26%20Harbor%20Expansion%20trailer"
   }
  },
  "deals": [
-  {
-   "store": "Steam",
-   "id": 1426210,
-   "name": "It Takes Two",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
-   "discount": 80,
-   "original": 19900,
-   "final": 3980,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1426210"
-  },
   {
    "store": "Steam",
    "id": 1174180,
@@ -1235,25 +1223,25 @@
   },
   {
    "store": "Steam",
+   "id": 2050650,
+   "name": "Resident Evil 4",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+   "discount": 75,
+   "original": 16900,
+   "final": 4225,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2050650"
+  },
+  {
+   "store": "Steam",
    "id": 2183900,
    "name": "Warhammer 40,000: Space Marine 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1795711428",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1796377677",
    "discount": 75,
    "original": 19990,
    "final": 4997,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/2183900"
-  },
-  {
-   "store": "Steam",
-   "id": 2947440,
-   "name": "SILENT HILL f",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-   "discount": 72,
-   "original": 34990,
-   "final": 9797,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2947440"
   },
   {
    "store": "Steam",
@@ -1279,14 +1267,25 @@
   },
   {
    "store": "Steam",
-   "id": 1808500,
-   "name": "ARC Raiders",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+   "id": 3768760,
+   "name": "007 First Light",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
    "discount": 50,
-   "original": 16900,
-   "final": 8450,
+   "original": 29900,
+   "final": 14950,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1808500"
+   "url": "https://store.steampowered.com/app/3768760"
+  },
+  {
+   "store": "Steam",
+   "id": 3764200,
+   "name": "Resident Evil Requiem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "discount": 43,
+   "original": 29900,
+   "final": 17043,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/3764200"
   },
   {
    "store": "Steam",
@@ -1301,146 +1300,177 @@
   },
   {
    "store": "Steam",
-   "id": 2272360,
-   "name": "Warhammer 40,000: Dawn of War IV",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
-   "discount": 10,
-   "original": 29800,
-   "final": 26820,
+   "id": 3357650,
+   "name": "PRAGMATA",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+   "discount": 34,
+   "original": 25900,
+   "final": 17094,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2272360"
+   "url": "https://store.steampowered.com/app/3357650"
+  },
+  {
+   "store": "Steam",
+   "id": 5275590,
+   "name": "Dirt Town",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "discount": 20,
+   "original": 7999,
+   "final": 6399,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5275590"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5166830,
-   "name": "Deadstate Heroes",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166830/e9d852d17edc087038a763ac9e41106808415e29/header.jpg?t=1796288675",
+   "id": 4280590,
+   "name": "BBVR",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280590/4b59f54ceee7889a765eb39c3dd59714c28f1f8f/header.jpg?t=1796404668",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5166830"
+   "url": "https://store.steampowered.com/app/4280590"
   },
   {
    "store": "Steam",
-   "id": 5470510,
-   "name": "Town of Puzzles",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470510/0957630ad2f172494f2abf1968356116383df313/header.jpg?t=1796271984",
+   "id": 4882810,
+   "name": "BoxParty!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882810/21bbe2d56d5cdffb3d9a575cb6c4bb28c8a2af60/header.jpg?t=1796404547",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5470510"
+   "url": "https://store.steampowered.com/app/4882810"
   },
   {
    "store": "Steam",
-   "id": 5665770,
-   "name": "3on3 FreeStyle - 10th Anniversary Memory Pack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665770/105fe8fb3c4f5649cd0fcc23f3bde88035677984/header.jpg?t=1796266416",
+   "id": 5412730,
+   "name": "Beaked!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412730/f91caa1d1cb0bccbbb0b5a8f169959bac4a376d4/header.jpg?t=1796404659",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5665770"
+   "url": "https://store.steampowered.com/app/5412730"
   },
   {
    "store": "Steam",
-   "id": 5445370,
-   "name": "Found it!: Lost & Found Co. Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445370/577d8b263a5182ab58c1a5a50692b9dfe3c28321/header.jpg?t=1795617484",
+   "id": 5258950,
+   "name": "A Working Solution",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258950/98806554d4f56839e8323cd78fc60639d86e197b/header.jpg?t=1796403454",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5445370"
+   "url": "https://store.steampowered.com/app/5258950"
   },
   {
    "store": "Steam",
-   "id": 5631280,
-   "name": "Diving Club Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631280/429fc57c37d4e8bf4ebf01a12521062ebd0191eb/header.jpg?t=1796286110",
+   "id": 5163890,
+   "name": "Hopperstride",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163890/a6fade412b805619774f9ab23565113de2cd3afe/header.jpg?t=1796403351",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5631280"
+   "url": "https://store.steampowered.com/app/5163890"
   },
   {
    "store": "Steam",
-   "id": 5483680,
-   "name": "PKクラブ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483680/13eedb735568698d3befbfe8f332c8dc603a9e3c/header.jpg?t=1796079315",
+   "id": 5680300,
+   "name": "Brick Fighter Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680300/3231fd5342154144845a0858cee1ca4bf7af296b/header.jpg?t=1795716674",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5483680"
+   "url": "https://store.steampowered.com/app/5680300"
   },
   {
    "store": "Steam",
-   "id": 3646330,
-   "name": "Lords of Pain",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646330/535088ec5006f2d647b2bd2c6b100c940179218f/header.jpg?t=1793631278",
+   "id": 4983380,
+   "name": "The Demon Wins",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983380/c7df6cce642a5b28a754b627b1df5e84122fdf21/header.jpg?t=1795976180",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3646330"
+   "url": "https://store.steampowered.com/app/4983380"
   },
   {
    "store": "Steam",
-   "id": 4546890,
-   "name": "Noblefold: Kingdoms of Chance",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546890/6090bed31e6705facf0cc32146ba4ab732a04eb5/header.jpg?t=1794428585",
+   "id": 4937480,
+   "name": "Mowed Down",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937480/ffa650bdbff01e05b30b4d9ab0ca042fe902d494/header.jpg?t=1796084153",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4546890"
+   "url": "https://store.steampowered.com/app/4937480"
   },
   {
    "store": "Steam",
-   "id": 4218970,
-   "name": "Autobahn Police Simulator 4",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218970/ef96239beeca0094d64ee73e23d4d7c7b75ddd2d/header.jpg?t=1796215981",
+   "id": 5003160,
+   "name": "Signal Corruption",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003160/88758d7a4194d6bb7b8c1157c50969471513adff/header.jpg?t=1795453016",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4218970"
+   "url": "https://store.steampowered.com/app/5003160"
   },
   {
    "store": "Steam",
-   "id": 5325440,
-   "name": "TAKEN",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5325440/9a3d4adc9930e52d52448771bc38363580d36ec4/header.jpg?t=1795155458",
+   "id": 5581670,
+   "name": "Moorhouse",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581670/679ad8c86c39c2fa22e7674dad03eec5061ee50a/header.jpg?t=1795356698",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5325440"
+   "url": "https://store.steampowered.com/app/5581670"
   },
   {
    "store": "Steam",
-   "id": 4787330,
-   "name": "Baggage Belt",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4787330/54d182a1162ec164d7c28aeca5c73c00f1894e79/header.jpg?t=1794480759",
+   "id": 5585860,
+   "name": "SEE YOU ON THE ROOF",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585860/11ea5b0b64f6118aa6a65192215434a16642e4d7/header.jpg?t=1794507486",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4787330"
+   "url": "https://store.steampowered.com/app/5585860"
   },
   {
    "store": "Steam",
-   "id": 5219900,
-   "name": "The First Pixel",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219900/9a677293429cf4d885fa61be2332cde9395e7ae2/header.jpg?t=1796294834",
+   "id": 5251600,
+   "name": "Fish on the Floor",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251600/f284d19418a9a6424456d84072d86c38a0f7771a/header.jpg?t=1796374838",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5219900"
+   "url": "https://store.steampowered.com/app/5251600"
   },
   {
    "store": "Steam",
-   "id": 5468090,
-   "name": "ManaPop!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468090/8cd3c7ec666a9800b3a00c0344dcfad6951a78e0/header.jpg?t=1793490724",
+   "id": 5557300,
+   "name": "ZEPHON - Arsenal of Ruin",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557300/df663989a40b56d09d023b0e6e52e8df953288c6/header.jpg?t=1796158058",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5468090"
+   "url": "https://store.steampowered.com/app/5557300"
+  },
+  {
+   "store": "Steam",
+   "id": 5582390,
+   "name": "Dynasty Divided: A Three Kingdoms Saga",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582390/c7860f22546576794a80e074525162295a97f091/header.jpg?t=1795048424",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5582390"
+  },
+  {
+   "store": "Steam",
+   "id": 5022900,
+   "name": "Group Idlemen",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022900/27a324a5294b2251511f7783ba3fe4a942badfdc/header.jpg?t=1787417537",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5022900"
   }
  ]
 }
