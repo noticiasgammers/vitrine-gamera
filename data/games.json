@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T17:42:20.714Z",
- "today": "2026-12-04",
+ "updated": "2026-12-05T17:43:55.517Z",
+ "today": "2026-12-05",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -14,24 +14,29 @@
    1020962,
    1020880,
    1020670,
-   1020817,
-   1020881,
-   1020960,
-   1020961,
-   1020667
+   1021110,
+   1021121,
+   1021120,
+   1021111,
+   1020817
   ],
   "lancamentos": [
+   1021110,
+   1021121,
+   1021120,
    1021107,
+   1021111,
+   1021119,
    998661,
+   1021118,
    1021070,
    1021071,
    1021072,
+   1021117,
    1021065,
    1021015,
    1021011,
-   1021014,
-   1021069,
-   1020993
+   1021014
   ],
   "proximos": [
    391403,
@@ -734,29 +739,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20Underworld%20II%20trailer"
   },
-  "1020667": {
-   "id": 1020667,
-   "name": "Ultima VI: The False Prophet (2026)",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/2e8/2e82d3014a02e3d72587856519bb9780.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067530/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VI%3A%20The%20False%20Prophet%20(2026)%20trailer"
-  },
   "1020670": {
    "id": 1020670,
    "name": "Ultima III: Exodus (2026)",
@@ -869,71 +851,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Rude%20Supermarket%20Simulator%20trailer"
   },
-  "1020881": {
-   "id": 1020881,
-   "name": "Stellar Smash",
-   "released": "2026-11-04",
-   "image": "https://media.rawg.io/media/screenshots/665/665dd0b29541b11b69c0d3588269ce13.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4446030/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Stellar%20Smash%20trailer"
-  },
-  "1020960": {
-   "id": 1020960,
-   "name": "Dub With Friends",
-   "released": "2026-11-13",
-   "image": "https://media.rawg.io/media/screenshots/da3/da372911c2cae0755983912b00414c05.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5391940/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Dub%20With%20Friends%20trailer"
-  },
-  "1020961": {
-   "id": 1020961,
-   "name": "ParkingWars",
-   "released": "2026-11-15",
-   "image": "https://media.rawg.io/media/screenshots/6d3/6d3265c10b0ef3aa14a4ab9069634d68.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5234890/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=ParkingWars%20trailer"
-  },
   "1020962": {
    "id": 1020962,
    "name": "Beehive Simulator",
@@ -978,29 +895,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Takeover%202%20trailer"
-  },
-  "1020993": {
-   "id": 1020993,
-   "name": "Deluge: Raintime",
-   "released": "2026-11-20",
-   "image": "https://media.rawg.io/media/screenshots/00e/00e77639e3b8a2b81ec079f8a03b2564.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4242850/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Deluge%3A%20Raintime%20trailer"
   },
   "1021011": {
    "id": 1021011,
@@ -1094,29 +988,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
   },
-  "1021069": {
-   "id": 1021069,
-   "name": "Kick&Rip",
-   "released": "2026-11-20",
-   "image": "https://media.rawg.io/media/screenshots/a65/a65e06cc071f8bd0ddf34cd290e18d0f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4525890/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Kick%26Rip%20trailer"
-  },
   "1021070": {
    "id": 1021070,
    "name": "Pocket Milf",
@@ -1207,6 +1078,167 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Barotrauma%20-%20Home%20%26%20Harbor%20Expansion%20trailer"
+  },
+  "1021110": {
+   "id": 1021110,
+   "name": "Backrooms: The Forgotten Ones",
+   "released": "2026-12-03",
+   "image": "https://media.rawg.io/media/screenshots/4df/4df80ddd565a80a7f18c95490cb9a924.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5361010/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Backrooms%3A%20The%20Forgotten%20Ones%20trailer"
+  },
+  "1021111": {
+   "id": 1021111,
+   "name": "Dead Exodus",
+   "released": "2026-12-01",
+   "image": "https://media.rawg.io/media/screenshots/df4/df44eeb050aef58d75b3c571c3b97eb2.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5367660/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Dead%20Exodus%20trailer"
+  },
+  "1021117": {
+   "id": 1021117,
+   "name": "A Dream You Had Before the Dream You Had Before the Dream",
+   "released": "2026-11-27",
+   "image": "https://media.rawg.io/media/screenshots/279/279d3fd493d621cde1ecb031f2784d4b.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/3957870/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=A%20Dream%20You%20Had%20Before%20the%20Dream%20You%20Had%20Before%20the%20Dream%20trailer"
+  },
+  "1021118": {
+   "id": 1021118,
+   "name": "NERIS ZERO",
+   "released": "2026-11-30",
+   "image": "https://media.rawg.io/media/screenshots/304/304107a7f23a89a04c2c91b211940598.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5167720/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=NERIS%20ZERO%20trailer"
+  },
+  "1021119": {
+   "id": 1021119,
+   "name": "ICE TO MEET YOU",
+   "released": "2026-12-01",
+   "image": "https://media.rawg.io/media/screenshots/ce2/ce246f8b1c8d945a551340c6965a8d73.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5380920/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=ICE%20TO%20MEET%20YOU%20trailer"
+  },
+  "1021120": {
+   "id": 1021120,
+   "name": "徹底清掃",
+   "released": "2026-12-03",
+   "image": "https://media.rawg.io/media/screenshots/8df/8df780812a842df1cc5a8410db85c29f.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5375250/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%BE%B9%E5%BA%95%E6%B8%85%E6%8E%83%20trailer"
+  },
+  "1021121": {
+   "id": 1021121,
+   "name": "GOLFNERD",
+   "released": "2026-12-03",
+   "image": "https://media.rawg.io/media/screenshots/fd7/fd75e0adc16cef014ae44fd63c41bd2f.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Simulation",
+    "Sports"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5541690/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=GOLFNERD%20trailer"
   }
  },
  "deals": [
@@ -1234,14 +1266,14 @@
   },
   {
    "store": "Steam",
-   "id": 2183900,
-   "name": "Warhammer 40,000: Space Marine 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1796377677",
-   "discount": 75,
-   "original": 19990,
-   "final": 4997,
+   "id": 2947440,
+   "name": "SILENT HILL f",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+   "discount": 72,
+   "original": 34990,
+   "final": 9797,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2183900"
+   "url": "https://store.steampowered.com/app/2947440"
   },
   {
    "store": "Steam",
@@ -1324,153 +1356,153 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 4280590,
-   "name": "BBVR",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280590/4b59f54ceee7889a765eb39c3dd59714c28f1f8f/header.jpg?t=1796404668",
+   "id": 4207470,
+   "name": "Void Sirens",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207470/a843a5abc5f085469775f29a82985d85402eb61a/header_alt_assets_2.jpg?t=1796481911",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4280590"
+   "url": "https://store.steampowered.com/app/4207470"
   },
   {
    "store": "Steam",
-   "id": 4882810,
-   "name": "BoxParty!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882810/21bbe2d56d5cdffb3d9a575cb6c4bb28c8a2af60/header.jpg?t=1796404547",
+   "id": 5607090,
+   "name": "RBQ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607090/12808cc1fbee96816afd5615050fa33090fed7e4/header.jpg?t=1796481213",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4882810"
+   "url": "https://store.steampowered.com/app/5607090"
   },
   {
    "store": "Steam",
-   "id": 5412730,
-   "name": "Beaked!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412730/f91caa1d1cb0bccbbb0b5a8f169959bac4a376d4/header.jpg?t=1796404659",
+   "id": 5329780,
+   "name": "Alderun",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329780/8f285a4892e8e3f029625e124e297810449884cb/header.jpg?t=1796447634",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5412730"
+   "url": "https://store.steampowered.com/app/5329780"
   },
   {
    "store": "Steam",
-   "id": 5258950,
-   "name": "A Working Solution",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258950/98806554d4f56839e8323cd78fc60639d86e197b/header.jpg?t=1796403454",
+   "id": 4676660,
+   "name": "De Volta ao Campus II: O Herdeiro Bilionário Vai à Escola",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676660/2e397d56eb9b93eb841bb6dc5ca925d75fca04fc/header.jpg?t=1796447449",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5258950"
+   "url": "https://store.steampowered.com/app/4676660"
   },
   {
    "store": "Steam",
-   "id": 5163890,
-   "name": "Hopperstride",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163890/a6fade412b805619774f9ab23565113de2cd3afe/header.jpg?t=1796403351",
+   "id": 4570290,
+   "name": "Urban Echoes",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570290/298b074cae90563b1af09f116430cc05454aea6d/header.jpg?t=1796443034",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5163890"
+   "url": "https://store.steampowered.com/app/4570290"
   },
   {
    "store": "Steam",
-   "id": 5680300,
-   "name": "Brick Fighter Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680300/3231fd5342154144845a0858cee1ca4bf7af296b/header.jpg?t=1795716674",
+   "id": 5581480,
+   "name": "Heroes of the Forgotten Land",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581480/d607c4edcbeb417ce18daef7b2fce53327efcafe/header.jpg?t=1796405102",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5680300"
+   "url": "https://store.steampowered.com/app/5581480"
   },
   {
    "store": "Steam",
-   "id": 4983380,
-   "name": "The Demon Wins",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4983380/c7df6cce642a5b28a754b627b1df5e84122fdf21/header.jpg?t=1795976180",
+   "id": 3369720,
+   "name": "Nuria's Redemption",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3369720/bb5a2408a0e915a989575f891d324259b4c953e3/header.jpg?t=1795124059",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4983380"
+   "url": "https://store.steampowered.com/app/3369720"
   },
   {
    "store": "Steam",
-   "id": 4937480,
-   "name": "Mowed Down",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937480/ffa650bdbff01e05b30b4d9ab0ca042fe902d494/header.jpg?t=1796084153",
+   "id": 5459660,
+   "name": "Stock Den",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459660/5f5812ed127a0edb63bd37af05afd639d19517e2/header.jpg?t=1796305875",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4937480"
+   "url": "https://store.steampowered.com/app/5459660"
   },
   {
    "store": "Steam",
-   "id": 5003160,
-   "name": "Signal Corruption",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003160/88758d7a4194d6bb7b8c1157c50969471513adff/header.jpg?t=1795453016",
+   "id": 5532670,
+   "name": "ONE MILLION CUBES",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532670/05a2d4972d13066584cde89fd7a589dca8d3feed/header_portuguese.jpg?t=1796364560",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5003160"
+   "url": "https://store.steampowered.com/app/5532670"
   },
   {
    "store": "Steam",
-   "id": 5581670,
-   "name": "Moorhouse",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581670/679ad8c86c39c2fa22e7674dad03eec5061ee50a/header.jpg?t=1795356698",
+   "id": 5353020,
+   "name": "3D Printing Store Simulator",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/2f9b2d95eec86ff8063d805e2fb753cded083135/header.jpg?t=1796465620",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5581670"
+   "url": "https://store.steampowered.com/app/5353020"
   },
   {
    "store": "Steam",
-   "id": 5585860,
-   "name": "SEE YOU ON THE ROOF",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585860/11ea5b0b64f6118aa6a65192215434a16642e4d7/header.jpg?t=1794507486",
+   "id": 4502760,
+   "name": "Beeline",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502760/8498b849ff8320594fc692c5f2c8d6011810392a/header.jpg?t=1796053546",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5585860"
+   "url": "https://store.steampowered.com/app/4502760"
   },
   {
    "store": "Steam",
-   "id": 5251600,
-   "name": "Fish on the Floor",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251600/f284d19418a9a6424456d84072d86c38a0f7771a/header.jpg?t=1796374838",
+   "id": 4936590,
+   "name": "THE WOLF OF TENGRI",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936590/20d3044db4159748d2817afd944a22d5d778b847/header.jpg?t=1784751133",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5251600"
+   "url": "https://store.steampowered.com/app/4936590"
   },
   {
    "store": "Steam",
-   "id": 5557300,
-   "name": "ZEPHON - Arsenal of Ruin",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557300/df663989a40b56d09d023b0e6e52e8df953288c6/header.jpg?t=1796158058",
+   "id": 5524610,
+   "name": "Goblin Must Clean",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524610/72086d8390dbf9dcbc314f522452a963f53003a1/header.jpg?t=1796395927",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5557300"
+   "url": "https://store.steampowered.com/app/5524610"
   },
   {
    "store": "Steam",
-   "id": 5582390,
-   "name": "Dynasty Divided: A Three Kingdoms Saga",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582390/c7860f22546576794a80e074525162295a97f091/header.jpg?t=1795048424",
+   "id": 5098280,
+   "name": "RIGGED2EXPLODE",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5098280/292239d11c6eca9b0955932476d964fd9a731f2b/header.jpg?t=1796449763",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5582390"
+   "url": "https://store.steampowered.com/app/5098280"
   },
   {
    "store": "Steam",
-   "id": 5022900,
-   "name": "Group Idlemen",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022900/27a324a5294b2251511f7783ba3fe4a942badfdc/header.jpg?t=1787417537",
+   "id": 5642410,
+   "name": "The Willing",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642410/12f2a50c4f0ae7631346637774345d23de09ffc5/header.jpg?t=1795669878",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5022900"
+   "url": "https://store.steampowered.com/app/5642410"
   }
  ]
 }
