@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T17:43:55.517Z",
- "today": "2026-12-05",
+ "updated": "2026-12-06T17:41:39.904Z",
+ "today": "2026-12-06",
  "sections": {
   "hoje": [],
   "destaques": [
    972995,
-   1019942,
-   1020655,
    998661,
    1020989,
-   1020671,
-   1020673,
    1020962,
    1020880,
-   1020670,
    1021110,
    1021121,
    1021120,
    1021111,
-   1020817
+   1020817,
+   1020960,
+   1020961,
+   1021065,
+   1021070,
+   1021071
   ],
   "lancamentos": [
    1021110,
@@ -286,7 +286,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.95,
+   "rating": 3.96,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -693,120 +693,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Trine%206%3A%20Together%20in%20Time%20trailer"
   },
-  "1019942": {
-   "id": 1019942,
-   "name": "The Legend of Zelda: Ocarina of Time",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/games/c3b/c3bc70310175785b0c9d7bfc93624d5f.jpg",
-   "rating": 5,
-   "metacritic": null,
-   "platforms": [
-    "nintendo"
-   ],
-   "genres": [
-    "Adventure",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Nintendo eShop",
-     "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%20trailer"
-  },
-  "1020655": {
-   "id": 1020655,
-   "name": "Ultima Underworld II",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067590/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20Underworld%20II%20trailer"
-  },
-  "1020670": {
-   "id": 1020670,
-   "name": "Ultima III: Exodus (2026)",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/a25/a25113f56d19025de3fab0d002edc1c3.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067500/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20III%3A%20Exodus%20(2026)%20trailer"
-  },
-  "1020671": {
-   "id": 1020671,
-   "name": "Ultima VII: The Complete Edition",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/018/018044801bf7dd0434c3656b13212d21.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067540/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VII%3A%20The%20Complete%20Edition%20trailer"
-  },
-  "1020673": {
-   "id": 1020673,
-   "name": "Ultima VIII Gold Edition",
-   "released": "2026-11-05",
-   "image": "https://media.rawg.io/media/screenshots/a7c/a7cbb13276c22e0e7926a3af9a781982.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3067550/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Ultima%20VIII%20Gold%20Edition%20trailer"
-  },
   "1020817": {
    "id": 1020817,
    "name": "Gooning for Gold",
@@ -850,6 +736,48 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Rude%20Supermarket%20Simulator%20trailer"
+  },
+  "1020960": {
+   "id": 1020960,
+   "name": "Dub With Friends",
+   "released": "2026-11-13",
+   "image": "https://media.rawg.io/media/screenshots/da3/da372911c2cae0755983912b00414c05.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5391940/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Dub%20With%20Friends%20trailer"
+  },
+  "1020961": {
+   "id": 1020961,
+   "name": "ParkingWars",
+   "released": "2026-11-15",
+   "image": "https://media.rawg.io/media/screenshots/6d3/6d3265c10b0ef3aa14a4ab9069634d68.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5234890/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=ParkingWars%20trailer"
   },
   "1020962": {
    "id": 1020962,
@@ -1332,17 +1260,6 @@
   },
   {
    "store": "Steam",
-   "id": 3357650,
-   "name": "PRAGMATA",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-   "discount": 34,
-   "original": 25900,
-   "final": 17094,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3357650"
-  },
-  {
-   "store": "Steam",
    "id": 5275590,
    "name": "Dirt Town",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -1356,113 +1273,33 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 4207470,
-   "name": "Void Sirens",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207470/a843a5abc5f085469775f29a82985d85402eb61a/header_alt_assets_2.jpg?t=1796481911",
+   "id": 5587630,
+   "name": "Its Just Rocks",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587630/b81df8df7bc4e60a27e3f5d98b4eb20d0a5a600c/header.jpg?t=1796563506",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4207470"
+   "url": "https://store.steampowered.com/app/5587630"
   },
   {
    "store": "Steam",
-   "id": 5607090,
-   "name": "RBQ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607090/12808cc1fbee96816afd5615050fa33090fed7e4/header.jpg?t=1796481213",
+   "id": 5532830,
+   "name": "New Age War: Online",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532830/dacf893f68753c8dc3ec6973e6cc69bacdc5089a/header.jpg?t=1796537558",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5607090"
+   "url": "https://store.steampowered.com/app/5532830"
   },
   {
    "store": "Steam",
-   "id": 5329780,
-   "name": "Alderun",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329780/8f285a4892e8e3f029625e124e297810449884cb/header.jpg?t=1796447634",
+   "id": 5501920,
+   "name": "Snowcraft Multiplayer",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501920/5c1990dd4d0e4943bbd86c7cbd75ad0febe15a5c/header.jpg?t=1796526345",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5329780"
-  },
-  {
-   "store": "Steam",
-   "id": 4676660,
-   "name": "De Volta ao Campus II: O Herdeiro Bilionário Vai à Escola",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676660/2e397d56eb9b93eb841bb6dc5ca925d75fca04fc/header.jpg?t=1796447449",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4676660"
-  },
-  {
-   "store": "Steam",
-   "id": 4570290,
-   "name": "Urban Echoes",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570290/298b074cae90563b1af09f116430cc05454aea6d/header.jpg?t=1796443034",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4570290"
-  },
-  {
-   "store": "Steam",
-   "id": 5581480,
-   "name": "Heroes of the Forgotten Land",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581480/d607c4edcbeb417ce18daef7b2fce53327efcafe/header.jpg?t=1796405102",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5581480"
-  },
-  {
-   "store": "Steam",
-   "id": 3369720,
-   "name": "Nuria's Redemption",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3369720/bb5a2408a0e915a989575f891d324259b4c953e3/header.jpg?t=1795124059",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3369720"
-  },
-  {
-   "store": "Steam",
-   "id": 5459660,
-   "name": "Stock Den",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459660/5f5812ed127a0edb63bd37af05afd639d19517e2/header.jpg?t=1796305875",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5459660"
-  },
-  {
-   "store": "Steam",
-   "id": 5532670,
-   "name": "ONE MILLION CUBES",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532670/05a2d4972d13066584cde89fd7a589dca8d3feed/header_portuguese.jpg?t=1796364560",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5532670"
-  },
-  {
-   "store": "Steam",
-   "id": 5353020,
-   "name": "3D Printing Store Simulator",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/2f9b2d95eec86ff8063d805e2fb753cded083135/header.jpg?t=1796465620",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5353020"
-  },
-  {
-   "store": "Steam",
-   "id": 4502760,
-   "name": "Beeline",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502760/8498b849ff8320594fc692c5f2c8d6011810392a/header.jpg?t=1796053546",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4502760"
+   "url": "https://store.steampowered.com/app/5501920"
   },
   {
    "store": "Steam",
@@ -1503,6 +1340,66 @@
    "original": 0,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/5642410"
+  },
+  {
+   "store": "Steam",
+   "id": 5677630,
+   "name": "RookTalk",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677630/51bfde3121ecfdc955ef346c8a780609cafd0afa/header.jpg?t=1796387552",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5677630"
+  },
+  {
+   "store": "Steam",
+   "id": 5641790,
+   "name": "Corebreaker: The Sphere Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641790/c3e9baedd16677c3eb1429ff15d3efb793edb535/header.jpg?t=1796553816",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5641790"
+  },
+  {
+   "store": "Steam",
+   "id": 2583700,
+   "name": "Lucky Dog Rise",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583700/fd19e67c86a58f9516921fce809de208e047ffb1/header.jpg?t=1796573478",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2583700"
+  },
+  {
+   "store": "Steam",
+   "id": 4168190,
+   "name": "Estandarte Carmesim: A Guerra de Libertação",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/797042a882251a71483522ebb0bfe2efaef6b3c3/header_portuguese.jpg?t=1796551491",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4168190"
+  },
+  {
+   "store": "Steam",
+   "id": 3837160,
+   "name": "Sabor morango Sci-Fi",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3837160/7e047f90d6ed8d85fc3059ae60fb501c1d919ccf/header_portuguese.jpg?t=1795400452",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/3837160"
+  },
+  {
+   "store": "Steam",
+   "id": 3573190,
+   "name": " Revive! Onsen Town!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573190/ce88eb3c67eb0ef794ede7cacf0f4a3c663ca443/header.jpg?t=1796371528",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/3573190"
   }
  ]
 }
