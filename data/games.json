@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T17:41:39.904Z",
- "today": "2026-12-06",
+ "updated": "2026-12-07T22:27:34.245Z",
+ "today": "2026-12-07",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -286,7 +286,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.96,
+   "rating": 3.94,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -1172,28 +1172,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 1174180,
-   "name": "Red Dead Redemption 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "discount": 75,
-   "original": 29990,
-   "final": 7497,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1174180"
-  },
-  {
-   "store": "Steam",
-   "id": 2050650,
-   "name": "Resident Evil 4",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
-   "discount": 75,
-   "original": 16900,
-   "final": 4225,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2050650"
-  },
-  {
-   "store": "Steam",
    "id": 2947440,
    "name": "SILENT HILL f",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
@@ -1216,25 +1194,36 @@
   },
   {
    "store": "Steam",
+   "id": 2668510,
+   "name": "Red Dead Redemption",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+   "discount": 60,
+   "original": 24950,
+   "final": 9980,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2668510"
+  },
+  {
+   "store": "Steam",
    "id": 3240220,
    "name": "Grand Theft Auto V Enhanced",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "discount": 56,
-   "original": 22490,
-   "final": 9895,
+   "discount": 50,
+   "original": 14990,
+   "final": 7495,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/3240220"
   },
   {
    "store": "Steam",
-   "id": 3768760,
-   "name": "007 First Light",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+   "id": 367520,
+   "name": "Hollow Knight",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
    "discount": 50,
-   "original": 29900,
-   "final": 14950,
+   "original": 4699,
+   "final": 2349,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3768760"
+   "url": "https://store.steampowered.com/app/367520"
   },
   {
    "store": "Steam",
@@ -1249,6 +1238,17 @@
   },
   {
    "store": "Steam",
+   "id": 108600,
+   "name": "Project Zomboid",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "discount": 40,
+   "original": 8399,
+   "final": 5039,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/108600"
+  },
+  {
+   "store": "Steam",
    "id": 2138330,
    "name": "Cyberpunk 2077: Phantom Liberty",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
@@ -1257,6 +1257,17 @@
    "final": 5999,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/2138330"
+  },
+  {
+   "store": "Steam",
+   "id": 1030300,
+   "name": "Hollow Knight: Silksong",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+   "discount": 25,
+   "original": 5999,
+   "final": 4499,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1030300"
   },
   {
    "store": "Steam",
@@ -1273,133 +1284,123 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5587630,
-   "name": "Its Just Rocks",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587630/b81df8df7bc4e60a27e3f5d98b4eb20d0a5a600c/header.jpg?t=1796563506",
+   "id": 5562550,
+   "name": "Barnhold Acrelords",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562550/b61724430f512259af64ebed7f2d803683a06cef/header.jpg?t=1796670165",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5587630"
+   "url": "https://store.steampowered.com/app/5562550"
   },
   {
    "store": "Steam",
-   "id": 5532830,
-   "name": "New Age War: Online",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532830/dacf893f68753c8dc3ec6973e6cc69bacdc5089a/header.jpg?t=1796537558",
+   "id": 4979800,
+   "name": "A Fortnight at Frenni Fazclaire's: The Duology",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979800/f3e19b16ee62f404278c14461ab05c91fb595903/header.jpg?t=1796666942",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5532830"
+   "url": "https://store.steampowered.com/app/4979800"
   },
   {
    "store": "Steam",
-   "id": 5501920,
-   "name": "Snowcraft Multiplayer",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501920/5c1990dd4d0e4943bbd86c7cbd75ad0febe15a5c/header.jpg?t=1796526345",
+   "id": 5481150,
+   "name": "Tiny Standup",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481150/e914d4445e5024e64b2a4e2439b9f35fda422c80/header.jpg?t=1796666982",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5501920"
+   "url": "https://store.steampowered.com/app/5481150"
   },
   {
    "store": "Steam",
-   "id": 4936590,
-   "name": "THE WOLF OF TENGRI",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936590/20d3044db4159748d2817afd944a22d5d778b847/header.jpg?t=1784751133",
+   "id": 2720120,
+   "name": "Bullet Speed",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720120/73f50b423370a09632c945bab7cbeef20c361d7a/header.jpg?t=1796665093",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4936590"
+   "url": "https://store.steampowered.com/app/2720120"
   },
   {
    "store": "Steam",
-   "id": 5524610,
-   "name": "Goblin Must Clean",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524610/72086d8390dbf9dcbc314f522452a963f53003a1/header.jpg?t=1796395927",
+   "id": 5557000,
+   "name": "DraFG Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557000/fc274c0f897428fd7017c771e9cb335ecc03b561/header.jpg?t=1795720658",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5524610"
+   "url": "https://store.steampowered.com/app/5557000"
   },
   {
    "store": "Steam",
-   "id": 5098280,
-   "name": "RIGGED2EXPLODE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5098280/292239d11c6eca9b0955932476d964fd9a731f2b/header.jpg?t=1796449763",
+   "id": 5677470,
+   "name": "Meme City Mayhem Silver Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677470/d9a06dfddec15d57a8824bdd32a5893648c6d8d2/header.jpg?t=1796488352",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5098280"
+   "url": "https://store.steampowered.com/app/5677470"
   },
   {
    "store": "Steam",
-   "id": 5642410,
-   "name": "The Willing",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642410/12f2a50c4f0ae7631346637774345d23de09ffc5/header.jpg?t=1795669878",
+   "id": 5676690,
+   "name": "Meme City Mayhem Deluxe Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676690/c38c691af656f45f26c410f19f433ae0360d7729/header.jpg?t=1796468890",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5642410"
+   "url": "https://store.steampowered.com/app/5676690"
   },
   {
    "store": "Steam",
-   "id": 5677630,
-   "name": "RookTalk",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677630/51bfde3121ecfdc955ef346c8a780609cafd0afa/header.jpg?t=1796387552",
+   "id": 5586660,
+   "name": "Selling Stars: An Idle Space Game",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586660/6a36afddd0b6b0a31a920047f4d859b0091f0dd8/header.jpg?t=1796125517",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5677630"
+   "url": "https://store.steampowered.com/app/5586660"
   },
   {
    "store": "Steam",
-   "id": 5641790,
-   "name": "Corebreaker: The Sphere Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641790/c3e9baedd16677c3eb1429ff15d3efb793edb535/header.jpg?t=1796553816",
+   "id": 5343300,
+   "name": "The Last Curator",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343300/1b5f4fb0d6ec8fed1e5158321c4162ed60f9e333/header.jpg?t=1796437795",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5641790"
+   "url": "https://store.steampowered.com/app/5343300"
   },
   {
    "store": "Steam",
-   "id": 2583700,
-   "name": "Lucky Dog Rise",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2583700/fd19e67c86a58f9516921fce809de208e047ffb1/header.jpg?t=1796573478",
+   "id": 5616110,
+   "name": "Sushi Bar Manager",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616110/8ce679c67690f0bd4ac4a9cc95ad15f8225db807/header.jpg?t=1796673307",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2583700"
+   "url": "https://store.steampowered.com/app/5616110"
   },
   {
    "store": "Steam",
-   "id": 4168190,
-   "name": "Estandarte Carmesim: A Guerra de Libertação",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/797042a882251a71483522ebb0bfe2efaef6b3c3/header_portuguese.jpg?t=1796551491",
+   "id": 4080200,
+   "name": "Once Upon a Swagman",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080200/de3ffc2a2bdf0a258a574945bfc579c20dace865/header.jpg?t=1796476085",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4168190"
+   "url": "https://store.steampowered.com/app/4080200"
   },
   {
    "store": "Steam",
-   "id": 3837160,
-   "name": "Sabor morango Sci-Fi",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3837160/7e047f90d6ed8d85fc3059ae60fb501c1d919ccf/header_portuguese.jpg?t=1795400452",
+   "id": 5826380,
+   "name": "Surviveroids Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5826380/df101bd4690dd1bcada4d0edf99a1a9ebc575fe8/header.jpg?t=1796599723",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3837160"
-  },
-  {
-   "store": "Steam",
-   "id": 3573190,
-   "name": " Revive! Onsen Town!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3573190/ce88eb3c67eb0ef794ede7cacf0f4a3c663ca443/header.jpg?t=1796371528",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3573190"
+   "url": "https://store.steampowered.com/app/5826380"
   }
  ]
 }
