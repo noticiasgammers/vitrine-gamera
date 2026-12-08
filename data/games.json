@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T22:27:34.245Z",
- "today": "2026-12-07",
+ "updated": "2026-12-08T21:07:26.373Z",
+ "today": "2026-12-08",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -21,6 +21,8 @@
    1021071
   ],
   "lancamentos": [
+   1021161,
+   1021160,
    1021110,
    1021121,
    1021120,
@@ -35,8 +37,7 @@
    1021117,
    1021065,
    1021015,
-   1021011,
-   1021014
+   1021011
   ],
   "proximos": [
    391403,
@@ -61,7 +62,6 @@
    1016362,
    1016077,
    1017860,
-   224668,
    231102,
    221629,
    227366
@@ -95,34 +95,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=BlackJack%20Trainer%20trailer"
-  },
-  "224668": {
-   "id": 224668,
-   "name": "Bleentoro",
-   "released": "2025-12-07",
-   "image": "https://media.rawg.io/media/screenshots/839/839009647749cf53debb7d7d2c111f10.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc",
-    "android"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3891970/"
-    },
-    {
-     "name": "Google Play",
-     "url": "https://play.google.com/store/apps/details?id=yio.tro.bleentoro&hl=en&gl=us"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Bleentoro%20trailer"
   },
   "227366": {
    "id": 227366,
@@ -415,7 +387,7 @@
    "name": "Arknights: Endfield",
    "released": "2026-01-22",
    "image": "https://media.rawg.io/media/screenshots/6da/6da7a407b0d98c5346a544c00061f754.jpg",
-   "rating": 3.5,
+   "rating": 3.52,
    "metacritic": null,
    "platforms": [
     "pc",
@@ -847,29 +819,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=The%20Inconvenience%20Store%20trailer"
   },
-  "1021014": {
-   "id": 1021014,
-   "name": "Pheles Rebirth",
-   "released": "2026-11-23",
-   "image": "https://media.rawg.io/media/screenshots/31f/31fa01032b9122c4329089e126eac340.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5174400/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Pheles%20Rebirth%20trailer"
-  },
   "1021015": {
    "id": 1021015,
    "name": "Cucumber",
@@ -1167,6 +1116,52 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=GOLFNERD%20trailer"
+  },
+  "1021160": {
+   "id": 1021160,
+   "name": "CREAMPIE GIRLS",
+   "released": "2026-12-04",
+   "image": "https://media.rawg.io/media/screenshots/28c/28cc9e31a5436094064ec1786654b958.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5564870/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=CREAMPIE%20GIRLS%20trailer"
+  },
+  "1021161": {
+   "id": 1021161,
+   "name": "Terrified Gorillas",
+   "released": "2026-12-04",
+   "image": "https://media.rawg.io/media/screenshots/d87/d87ec50412478af60a533afb2974e717.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5464620/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Terrified%20Gorillas%20trailer"
   }
  },
  "deals": [
@@ -1284,123 +1279,123 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5562550,
-   "name": "Barnhold Acrelords",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562550/b61724430f512259af64ebed7f2d803683a06cef/header.jpg?t=1796670165",
+   "id": 3426640,
+   "name": "Snake Ultimate",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426640/24c82b445243a93cb1f323fcfdd6b519954e2db3/header.jpg?t=1796761822",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5562550"
+   "url": "https://store.steampowered.com/app/3426640"
   },
   {
    "store": "Steam",
-   "id": 4979800,
-   "name": "A Fortnight at Frenni Fazclaire's: The Duology",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979800/f3e19b16ee62f404278c14461ab05c91fb595903/header.jpg?t=1796666942",
+   "id": 5381380,
+   "name": "Chad Billionaire",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381380/213acf73a38d3d98bc93be56e1c268e66df290bf/header.jpg?t=1796755251",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4979800"
+   "url": "https://store.steampowered.com/app/5381380"
   },
   {
    "store": "Steam",
-   "id": 5481150,
-   "name": "Tiny Standup",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481150/e914d4445e5024e64b2a4e2439b9f35fda422c80/header.jpg?t=1796666982",
+   "id": 4799050,
+   "name": "Slop Slop",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5481150"
+   "url": "https://store.steampowered.com/app/4799050"
   },
   {
    "store": "Steam",
-   "id": 2720120,
-   "name": "Bullet Speed",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720120/73f50b423370a09632c945bab7cbeef20c361d7a/header.jpg?t=1796665093",
+   "id": 5222560,
+   "name": "Send 'em Flying Soundtrack",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222560/a9f937fb19876242370d82f3519e6d7778411483/header.jpg?t=1796422836",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2720120"
+   "url": "https://store.steampowered.com/app/5222560"
   },
   {
    "store": "Steam",
-   "id": 5557000,
-   "name": "DraFG Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557000/fc274c0f897428fd7017c771e9cb335ecc03b561/header.jpg?t=1795720658",
+   "id": 5606570,
+   "name": "Recently Extinct Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606570/deb90ad8e73da68bbf2eade7c726c48ae4cbef23/header.jpg?t=1796700395",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5557000"
+   "url": "https://store.steampowered.com/app/5606570"
   },
   {
    "store": "Steam",
-   "id": 5677470,
-   "name": "Meme City Mayhem Silver Edition",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677470/d9a06dfddec15d57a8824bdd32a5893648c6d8d2/header.jpg?t=1796488352",
+   "id": 3484010,
+   "name": "Immortum",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484010/47ecc46dc36bd049586a68c95eea8081b684b9fd/header.jpg?t=1796475816",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5677470"
+   "url": "https://store.steampowered.com/app/3484010"
   },
   {
    "store": "Steam",
-   "id": 5676690,
-   "name": "Meme City Mayhem Deluxe Edition",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676690/c38c691af656f45f26c410f19f433ae0360d7729/header.jpg?t=1796468890",
+   "id": 5190040,
+   "name": "Pachinko Mayhem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190040/b3e7d521abfa97986245eb31db0cf4653f49f2c6/header.jpg?t=1796759218",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5676690"
+   "url": "https://store.steampowered.com/app/5190040"
   },
   {
    "store": "Steam",
-   "id": 5586660,
-   "name": "Selling Stars: An Idle Space Game",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586660/6a36afddd0b6b0a31a920047f4d859b0091f0dd8/header.jpg?t=1796125517",
+   "id": 3840100,
+   "name": "Miraclawns",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840100/b4de8e066d2edacc6b88685a65a64a5cbaab2959/header.jpg?t=1796717687",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5586660"
+   "url": "https://store.steampowered.com/app/3840100"
   },
   {
    "store": "Steam",
-   "id": 5343300,
-   "name": "The Last Curator",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343300/1b5f4fb0d6ec8fed1e5158321c4162ed60f9e333/header.jpg?t=1796437795",
+   "id": 3676680,
+   "name": "Temple of Glyphs",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676680/061d1d64650244aac2354da9e08fb99203cea6df/header.jpg?t=1796735869",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5343300"
+   "url": "https://store.steampowered.com/app/3676680"
   },
   {
    "store": "Steam",
-   "id": 5616110,
-   "name": "Sushi Bar Manager",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616110/8ce679c67690f0bd4ac4a9cc95ad15f8225db807/header.jpg?t=1796673307",
+   "id": 3979920,
+   "name": "Furry Came-a-Lot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3979920/fbb8b856f10ea3d7ac41b773b01e304e52b569b4/header.jpg?t=1796568426",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5616110"
+   "url": "https://store.steampowered.com/app/3979920"
   },
   {
    "store": "Steam",
-   "id": 4080200,
-   "name": "Once Upon a Swagman",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080200/de3ffc2a2bdf0a258a574945bfc579c20dace865/header.jpg?t=1796476085",
+   "id": 5716530,
+   "name": "白濁治療",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716530/6515e58ba06844edb39d1f606da17b2d303b581a/header_portuguese.jpg?t=1796619296",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4080200"
+   "url": "https://store.steampowered.com/app/5716530"
   },
   {
    "store": "Steam",
-   "id": 5826380,
-   "name": "Surviveroids Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5826380/df101bd4690dd1bcada4d0edf99a1a9ebc575fe8/header.jpg?t=1796599723",
+   "id": 5432560,
+   "name": "Femboy & Futa Maidmare - After Hours",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432560/11c432f035b55c0948a3fac0df9203eb9630fe5d/header.jpg?t=1796717412",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5826380"
+   "url": "https://store.steampowered.com/app/5432560"
   }
  ]
 }
