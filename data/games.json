@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T21:07:26.373Z",
- "today": "2026-12-08",
+ "updated": "2026-12-09T23:52:24.421Z",
+ "today": "2026-12-09",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -1167,17 +1167,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 2947440,
-   "name": "SILENT HILL f",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-   "discount": 72,
-   "original": 34990,
-   "final": 9797,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2947440"
-  },
-  {
-   "store": "Steam",
    "id": 1091500,
    "name": "Cyberpunk 2077",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
@@ -1222,14 +1211,14 @@
   },
   {
    "store": "Steam",
-   "id": 3764200,
-   "name": "Resident Evil Requiem",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "discount": 43,
-   "original": 29900,
-   "final": 17043,
+   "id": 3768760,
+   "name": "007 First Light",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+   "discount": 50,
+   "original": 33990,
+   "final": 16995,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3764200"
+   "url": "https://store.steampowered.com/app/3768760"
   },
   {
    "store": "Steam",
@@ -1241,17 +1230,6 @@
    "final": 5039,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/108600"
-  },
-  {
-   "store": "Steam",
-   "id": 2138330,
-   "name": "Cyberpunk 2077: Phantom Liberty",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
-   "discount": 40,
-   "original": 9999,
-   "final": 5999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2138330"
   },
   {
    "store": "Steam",
@@ -1279,123 +1257,83 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 3426640,
-   "name": "Snake Ultimate",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426640/24c82b445243a93cb1f323fcfdd6b519954e2db3/header.jpg?t=1796761822",
+   "id": 5607720,
+   "name": "Lobotomy Man",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607720/e240d2de353d7d04b36b56b97c6e6ec8199093c8/header.jpg?t=1796849520",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3426640"
+   "url": "https://store.steampowered.com/app/5607720"
   },
   {
    "store": "Steam",
-   "id": 5381380,
-   "name": "Chad Billionaire",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381380/213acf73a38d3d98bc93be56e1c268e66df290bf/header.jpg?t=1796755251",
+   "id": 4968700,
+   "name": "Hoop Dynasty: Rise of a Legend",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968700/0022c7a02d0aede54d4934a0554ea9c70f6adcbe/header.jpg?t=1796848461",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5381380"
+   "url": "https://store.steampowered.com/app/4968700"
   },
   {
    "store": "Steam",
-   "id": 4799050,
-   "name": "Slop Slop",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
+   "id": 5677720,
+   "name": "Hoop Dynasty: Rise of a Legend – Before the Blades",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677720/4c61e329423622202804f8814570d9966eceafe6/header.jpg?t=1796849592",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4799050"
+   "url": "https://store.steampowered.com/app/5677720"
   },
   {
    "store": "Steam",
-   "id": 5222560,
-   "name": "Send 'em Flying Soundtrack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222560/a9f937fb19876242370d82f3519e6d7778411483/header.jpg?t=1796422836",
+   "id": 5586410,
+   "name": "The Marquee: Silence is Golden",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586410/20a98c6b77a0c75d6750824c35f4f1728ef6f949/header.jpg?t=1796659841",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5222560"
+   "url": "https://store.steampowered.com/app/5586410"
   },
   {
    "store": "Steam",
-   "id": 5606570,
-   "name": "Recently Extinct Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606570/deb90ad8e73da68bbf2eade7c726c48ae4cbef23/header.jpg?t=1796700395",
+   "id": 5113930,
+   "name": "Uninitialized",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113930/capsule_184x69.jpg?t=0",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5606570"
+   "url": "https://store.steampowered.com/app/5113930"
   },
   {
    "store": "Steam",
-   "id": 3484010,
-   "name": "Immortum",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484010/47ecc46dc36bd049586a68c95eea8081b684b9fd/header.jpg?t=1796475816",
+   "id": 4426010,
+   "name": "Seven Nights Ghost 2",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426010/43ba6da3c87e6ade98b7f4fb990a53a9aa0360e0/header.jpg?t=1796749383",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3484010"
+   "url": "https://store.steampowered.com/app/4426010"
   },
   {
    "store": "Steam",
-   "id": 5190040,
-   "name": "Pachinko Mayhem",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190040/b3e7d521abfa97986245eb31db0cf4653f49f2c6/header.jpg?t=1796759218",
+   "id": 4520900,
+   "name": "The City of Endless",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4520900/5504624e5ae2d88d61343e389f462d2e4e2631f4/header.jpg?t=1796856013",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5190040"
+   "url": "https://store.steampowered.com/app/4520900"
   },
   {
    "store": "Steam",
-   "id": 3840100,
-   "name": "Miraclawns",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840100/b4de8e066d2edacc6b88685a65a64a5cbaab2959/header.jpg?t=1796717687",
+   "id": 5218410,
+   "name": "CATastraffic",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218410/90c65ec06dad95a1ddcb8b12b1ebf1761e1d7f48/header.jpg?t=1796717210",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3840100"
-  },
-  {
-   "store": "Steam",
-   "id": 3676680,
-   "name": "Temple of Glyphs",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676680/061d1d64650244aac2354da9e08fb99203cea6df/header.jpg?t=1796735869",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3676680"
-  },
-  {
-   "store": "Steam",
-   "id": 3979920,
-   "name": "Furry Came-a-Lot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3979920/fbb8b856f10ea3d7ac41b773b01e304e52b569b4/header.jpg?t=1796568426",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3979920"
-  },
-  {
-   "store": "Steam",
-   "id": 5716530,
-   "name": "白濁治療",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716530/6515e58ba06844edb39d1f606da17b2d303b581a/header_portuguese.jpg?t=1796619296",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5716530"
-  },
-  {
-   "store": "Steam",
-   "id": 5432560,
-   "name": "Femboy & Futa Maidmare - After Hours",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432560/11c432f035b55c0948a3fac0df9203eb9630fe5d/header.jpg?t=1796717412",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5432560"
+   "url": "https://store.steampowered.com/app/5218410"
   }
  ]
 }
