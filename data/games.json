@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-09T23:52:24.421Z",
- "today": "2026-12-09",
+ "updated": "2026-12-11T02:18:35.567Z",
+ "today": "2026-12-10",
  "sections": {
   "hoje": [],
   "destaques": [
    972995,
    998661,
    1020989,
+   1021180,
    1020962,
    1020880,
    1021110,
@@ -17,8 +18,7 @@
    1020960,
    1020961,
    1021065,
-   1021070,
-   1021071
+   1021070
   ],
   "lancamentos": [
    1021161,
@@ -35,9 +35,7 @@
    1021071,
    1021072,
    1021117,
-   1021065,
-   1021015,
-   1021011
+   1021065
   ],
   "proximos": [
    391403,
@@ -45,6 +43,7 @@
    490430,
    994083,
    469645,
+   964145,
    1017176,
    1011366,
    471026,
@@ -253,12 +252,37 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Prince%20of%20Persia%3A%20The%20Sands%20of%20Time%20Remake%20trailer"
   },
+  "964145": {
+   "id": 964145,
+   "name": "Fate/Extra Record",
+   "released": "2027-01-28",
+   "image": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc",
+    "playstation",
+    "nintendo"
+   ],
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2155070/FateEXTRA_Record/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Fate%2FExtra%20Record%20trailer"
+  },
   "972995": {
    "id": 972995,
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.94,
+   "rating": 3.92,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -796,52 +820,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Takeover%202%20trailer"
   },
-  "1021011": {
-   "id": 1021011,
-   "name": "The Inconvenience Store",
-   "released": "2026-11-25",
-   "image": "https://media.rawg.io/media/screenshots/5a8/5a824cab8db6be27086107ebf05966f1.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5180580/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Inconvenience%20Store%20trailer"
-  },
-  "1021015": {
-   "id": 1021015,
-   "name": "Cucumber",
-   "released": "2026-11-25",
-   "image": "https://media.rawg.io/media/screenshots/9d3/9d3a061ee3492bb6f58c636ca89d6fda.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Simulation"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3058500/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Cucumber%20trailer"
-  },
   "1021065": {
    "id": 1021065,
    "name": "少女三国志",
@@ -1162,19 +1140,64 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Terrified%20Gorillas%20trailer"
+  },
+  "1021180": {
+   "id": 1021180,
+   "name": "Trees Hate You",
+   "released": "2026-11-16",
+   "image": "https://media.rawg.io/media/screenshots/61d/61d28c01f1f75ae976bc47dc813cbb10.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4171850/Trees_Hate_You"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Trees%20Hate%20You%20trailer"
   }
  },
  "deals": [
   {
    "store": "Steam",
-   "id": 1091500,
-   "name": "Cyberpunk 2077",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
-   "discount": 70,
-   "original": 19990,
-   "final": 5997,
+   "id": 996580,
+   "name": "Spyro™ Reignited Trilogy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+   "discount": 90,
+   "original": 21990,
+   "final": 2199,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1091500"
+   "url": "https://store.steampowered.com/app/996580"
+  },
+  {
+   "store": "Steam",
+   "id": 361420,
+   "name": "ASTRONEER",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+   "discount": 90,
+   "original": 8899,
+   "final": 889,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/361420"
+  },
+  {
+   "store": "Steam",
+   "id": 2208920,
+   "name": "Assassin's Creed Valhalla",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+   "discount": 90,
+   "original": 19999,
+   "final": 1999,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2208920"
   },
   {
    "store": "Steam",
@@ -1200,25 +1223,14 @@
   },
   {
    "store": "Steam",
-   "id": 367520,
-   "name": "Hollow Knight",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-   "discount": 50,
-   "original": 4699,
-   "final": 2349,
+   "id": 3764200,
+   "name": "Resident Evil Requiem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "discount": 43,
+   "original": 29900,
+   "final": 17043,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/367520"
-  },
-  {
-   "store": "Steam",
-   "id": 3768760,
-   "name": "007 First Light",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
-   "discount": 50,
-   "original": 33990,
-   "final": 16995,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3768760"
+   "url": "https://store.steampowered.com/app/3764200"
   },
   {
    "store": "Steam",
@@ -1233,6 +1245,17 @@
   },
   {
    "store": "Steam",
+   "id": 2288340,
+   "name": "ACE COMBAT 8: WINGS OF THEVE",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+   "discount": 30,
+   "original": 30950,
+   "final": 21665,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2288340"
+  },
+  {
+   "store": "Steam",
    "id": 1030300,
    "name": "Hollow Knight: Silksong",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
@@ -1241,99 +1264,138 @@
    "final": 4499,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1030300"
-  },
-  {
-   "store": "Steam",
-   "id": 5275590,
-   "name": "Dirt Town",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "discount": 20,
-   "original": 7999,
-   "final": 6399,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5275590"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5607720,
-   "name": "Lobotomy Man",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607720/e240d2de353d7d04b36b56b97c6e6ec8199093c8/header.jpg?t=1796849520",
+   "id": 4353380,
+   "name": "Planet Jellham",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4353380/c465b48bc6a57c10ca3d6fa4f67d19affc0ca5d9/header.jpg?t=1796954745",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5607720"
+   "url": "https://store.steampowered.com/app/4353380"
   },
   {
    "store": "Steam",
-   "id": 4968700,
-   "name": "Hoop Dynasty: Rise of a Legend",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968700/0022c7a02d0aede54d4934a0554ea9c70f6adcbe/header.jpg?t=1796848461",
+   "id": 4833750,
+   "name": "仙途有约",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1796954493",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4968700"
+   "url": "https://store.steampowered.com/app/4833750"
   },
   {
    "store": "Steam",
-   "id": 5677720,
-   "name": "Hoop Dynasty: Rise of a Legend – Before the Blades",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677720/4c61e329423622202804f8814570d9966eceafe6/header.jpg?t=1796849592",
+   "id": 5482550,
+   "name": "ナツノカナタ ―PROLOGUE－",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482550/3f770423a26fca67303e7829eb4f0d395f7b480e/header.jpg?t=1796948525",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5677720"
+   "url": "https://store.steampowered.com/app/5482550"
   },
   {
    "store": "Steam",
-   "id": 5586410,
-   "name": "The Marquee: Silence is Golden",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586410/20a98c6b77a0c75d6750824c35f4f1728ef6f949/header.jpg?t=1796659841",
+   "id": 4922390,
+   "name": "Hentai Academy: Data Runner",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922390/fd1ab8ef0e0a0718cc35cc4d9461e2c139fa0eb0/header.jpg?t=1792761961",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5586410"
+   "url": "https://store.steampowered.com/app/4922390"
   },
   {
    "store": "Steam",
-   "id": 5113930,
-   "name": "Uninitialized",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113930/capsule_184x69.jpg?t=0",
+   "id": 5476730,
+   "name": "Neural Defense Soundtrack",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476730/58ec325e407cab27215f64e857c59a37379b20b8/header.jpg?t=1795753612",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5113930"
+   "url": "https://store.steampowered.com/app/5476730"
   },
   {
    "store": "Steam",
-   "id": 4426010,
-   "name": "Seven Nights Ghost 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426010/43ba6da3c87e6ade98b7f4fb990a53a9aa0360e0/header.jpg?t=1796749383",
+   "id": 5046430,
+   "name": "My Little Secret",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796950258",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4426010"
+   "url": "https://store.steampowered.com/app/5046430"
   },
   {
    "store": "Steam",
-   "id": 4520900,
-   "name": "The City of Endless",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4520900/5504624e5ae2d88d61343e389f462d2e4e2631f4/header.jpg?t=1796856013",
+   "id": 5252060,
+   "name": "Monster Farm",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252060/03b8d0aabbc3e455b8bb396d27793407aa65c6e6/header.jpg?t=1796897598",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4520900"
+   "url": "https://store.steampowered.com/app/5252060"
   },
   {
    "store": "Steam",
-   "id": 5218410,
-   "name": "CATastraffic",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218410/90c65ec06dad95a1ddcb8b12b1ebf1761e1d7f48/header.jpg?t=1796717210",
+   "id": 5555480,
+   "name": "Turn&Boost",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555480/58af955036c9541813d4a19d6198f217eee0dfa3/header.jpg?t=1796426078",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5218410"
+   "url": "https://store.steampowered.com/app/5555480"
+  },
+  {
+   "store": "Steam",
+   "id": 4232310,
+   "name": "StalSide",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232310/e4ddfa77981b4aeb2761782dbfe5218878084cbf/header.jpg?t=1794365867",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4232310"
+  },
+  {
+   "store": "Steam",
+   "id": 4466080,
+   "name": "Lambda Neros R",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466080/182e7313d7585429ab587d844931a25d7335aa9d/header.jpg?t=1796914794",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4466080"
+  },
+  {
+   "store": "Steam",
+   "id": 2593060,
+   "name": "Witches' Grove: The Game Show Autobattler",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593060/524fb6370ba7d76d58c6fd6401d9a4606a54736c/header.jpg?t=1795789588",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2593060"
+  },
+  {
+   "store": "Steam",
+   "id": 5027620,
+   "name": "Crimson Sanity",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027620/840d81486c9c9008ccb6b5494095e2220618ebc6/header.jpg?t=1792002174",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5027620"
+  },
+  {
+   "store": "Steam",
+   "id": 5213080,
+   "name": "Unveil Protocol",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213080/7d8e245669b634e16af777ce86f54ce3efa9d6dc/header.jpg?t=1796845032",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5213080"
   }
  ]
 }
