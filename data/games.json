@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-11T02:18:35.567Z",
- "today": "2026-12-10",
+ "updated": "2026-12-12T02:07:15.164Z",
+ "today": "2026-12-11",
  "sections": {
-  "hoje": [],
+  "hoje": [
+   391403
+  ],
   "destaques": [
    972995,
+   391403,
    998661,
-   1020989,
    1021180,
    1020962,
-   1020880,
    1021110,
    1021121,
    1021120,
@@ -18,9 +19,11 @@
    1020960,
    1020961,
    1021065,
-   1021070
+   1021070,
+   1021071
   ],
   "lancamentos": [
+   391403,
    1021161,
    1021160,
    1021110,
@@ -34,11 +37,9 @@
    1021070,
    1021071,
    1021072,
-   1021117,
-   1021065
+   1021117
   ],
   "proximos": [
-   391403,
    1012187,
    490430,
    994083,
@@ -711,28 +712,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Gooning%20for%20Gold%20trailer"
   },
-  "1020880": {
-   "id": 1020880,
-   "name": "Rude Supermarket Simulator",
-   "released": "2026-11-10",
-   "image": "https://media.rawg.io/media/screenshots/db9/db94c3f03000470fd0e99cf145161b74.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Simulation"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5050670/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Rude%20Supermarket%20Simulator%20trailer"
-  },
   "1020960": {
    "id": 1020960,
    "name": "Dub With Friends",
@@ -797,28 +776,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Beehive%20Simulator%20trailer"
-  },
-  "1020989": {
-   "id": 1020989,
-   "name": "Takeover 2",
-   "released": "2026-11-10",
-   "image": "https://media.rawg.io/media/screenshots/231/23116a1c9345b98b4205b046e075967a.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4423270/Takeover_2/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Takeover%202%20trailer"
   },
   "1021065": {
    "id": 1021065,
@@ -1170,7 +1127,7 @@
    "store": "Steam",
    "id": 996580,
    "name": "Spyro™ Reignited Trilogy",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
    "discount": 90,
    "original": 21990,
    "final": 2199,
@@ -1223,6 +1180,17 @@
   },
   {
    "store": "Steam",
+   "id": 1888160,
+   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "discount": 50,
+   "original": 25790,
+   "final": 12895,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1888160"
+  },
+  {
+   "store": "Steam",
    "id": 3764200,
    "name": "Resident Evil Requiem",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
@@ -1245,20 +1213,9 @@
   },
   {
    "store": "Steam",
-   "id": 2288340,
-   "name": "ACE COMBAT 8: WINGS OF THEVE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-   "discount": 30,
-   "original": 30950,
-   "final": 21665,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2288340"
-  },
-  {
-   "store": "Steam",
    "id": 1030300,
    "name": "Hollow Knight: Silksong",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
    "discount": 25,
    "original": 5999,
    "final": 4499,
@@ -1269,133 +1226,143 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 4353380,
-   "name": "Planet Jellham",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4353380/c465b48bc6a57c10ca3d6fa4f67d19affc0ca5d9/header.jpg?t=1796954745",
+   "id": 1959420,
+   "name": "Tugboat's Boneventure",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959420/d381173805c076acb232f22d6ceb62c678200e41/header.jpg?t=1797040914",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4353380"
+   "url": "https://store.steampowered.com/app/1959420"
   },
   {
    "store": "Steam",
-   "id": 4833750,
-   "name": "仙途有约",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1796954493",
+   "id": 5458530,
+   "name": "Flightless",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458530/736a3e371961cdbc764d0e85a671d77ca58f822a/header.jpg?t=1797035277",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4833750"
+   "url": "https://store.steampowered.com/app/5458530"
   },
   {
    "store": "Steam",
-   "id": 5482550,
-   "name": "ナツノカナタ ―PROLOGUE－",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482550/3f770423a26fca67303e7829eb4f0d395f7b480e/header.jpg?t=1796948525",
+   "id": 4522450,
+   "name": "Afterglow",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522450/b184dcb68fd71b196290934de4ef60be06bed186/header.jpg?t=1797021557",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5482550"
+   "url": "https://store.steampowered.com/app/4522450"
   },
   {
    "store": "Steam",
-   "id": 4922390,
-   "name": "Hentai Academy: Data Runner",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922390/fd1ab8ef0e0a0718cc35cc4d9461e2c139fa0eb0/header.jpg?t=1792761961",
+   "id": 5083420,
+   "name": "Seed State",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083420/76a85f1c95f8c0079cf27e630396b2b66e7eb7b5/header.jpg?t=1797019686",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4922390"
+   "url": "https://store.steampowered.com/app/5083420"
   },
   {
    "store": "Steam",
-   "id": 5476730,
-   "name": "Neural Defense Soundtrack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476730/58ec325e407cab27215f64e857c59a37379b20b8/header.jpg?t=1795753612",
+   "id": 5815790,
+   "name": "Neon Arcology Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815790/c506895196920e9a14307d7011e87b728f625af0/header.jpg?t=1796792218",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5476730"
+   "url": "https://store.steampowered.com/app/5815790"
   },
   {
    "store": "Steam",
-   "id": 5046430,
-   "name": "My Little Secret",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796950258",
+   "id": 4890730,
+   "name": "Chronoromancer",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890730/eb572c1cf39847fee2d0058230c0a3d6257a2178/header.jpg?t=1795513819",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5046430"
+   "url": "https://store.steampowered.com/app/4890730"
   },
   {
    "store": "Steam",
-   "id": 5252060,
-   "name": "Monster Farm",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252060/03b8d0aabbc3e455b8bb396d27793407aa65c6e6/header.jpg?t=1796897598",
+   "id": 5089270,
+   "name": "Genius Witch's Roper Ranch",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089270/b09c8e0f27bcda44850f2383671bc7326f9e5771/header.jpg?t=1796181417",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5252060"
+   "url": "https://store.steampowered.com/app/5089270"
   },
   {
    "store": "Steam",
-   "id": 5555480,
-   "name": "Turn&Boost",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555480/58af955036c9541813d4a19d6198f217eee0dfa3/header.jpg?t=1796426078",
+   "id": 5172630,
+   "name": "PROJECT SENA",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172630/4888cf901cd9577ad4cac7455c2fb2e3486ce09b/header.jpg?t=1796977178",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5555480"
+   "url": "https://store.steampowered.com/app/5172630"
   },
   {
    "store": "Steam",
-   "id": 4232310,
-   "name": "StalSide",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232310/e4ddfa77981b4aeb2761782dbfe5218878084cbf/header.jpg?t=1794365867",
+   "id": 5543700,
+   "name": "THE DEAD FRONT Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543700/ce8037a61fbeda13b8f5c2c3c5fdb34314cdbbbe/header.jpg?t=1796678348",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4232310"
+   "url": "https://store.steampowered.com/app/5543700"
   },
   {
    "store": "Steam",
-   "id": 4466080,
-   "name": "Lambda Neros R",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4466080/182e7313d7585429ab587d844931a25d7335aa9d/header.jpg?t=1796914794",
+   "id": 5427600,
+   "name": "天平游戏2 Inner Scales 2",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4466080"
+   "url": "https://store.steampowered.com/app/5427600"
   },
   {
    "store": "Steam",
-   "id": 2593060,
-   "name": "Witches' Grove: The Game Show Autobattler",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593060/524fb6370ba7d76d58c6fd6401d9a4606a54736c/header.jpg?t=1795789588",
+   "id": 4898730,
+   "name": "全小将",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898730/4961a5641350e772511148d9bc0ec47353fa6c6a/header.jpg?t=1796966134",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2593060"
+   "url": "https://store.steampowered.com/app/4898730"
   },
   {
    "store": "Steam",
-   "id": 5027620,
-   "name": "Crimson Sanity",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027620/840d81486c9c9008ccb6b5494095e2220618ebc6/header.jpg?t=1792002174",
+   "id": 4304890,
+   "name": "Mad Scientist Simulator – Society of World Destruction",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304890/f2009aa86b3faf14ccf64d2a1d76b3df2685f352/header.jpg?t=1796729444",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5027620"
+   "url": "https://store.steampowered.com/app/4304890"
   },
   {
    "store": "Steam",
-   "id": 5213080,
-   "name": "Unveil Protocol",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213080/7d8e245669b634e16af777ce86f54ce3efa9d6dc/header.jpg?t=1796845032",
+   "id": 1426870,
+   "name": "Dune Mechanic : Survive The Steampunk Era",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426870/header.jpg?t=1797002536",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5213080"
+   "url": "https://store.steampowered.com/app/1426870"
+  },
+  {
+   "store": "Steam",
+   "id": 4602760,
+   "name": "Anomaly Planet",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602760/a22085e08ba1d544923275790ba784d12311c6ca/header.jpg?t=1796513148",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4602760"
   }
  ]
 }
