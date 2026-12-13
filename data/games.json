@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-12T02:07:15.164Z",
- "today": "2026-12-11",
+ "updated": "2026-12-13T00:50:47.098Z",
+ "today": "2026-12-12",
  "sections": {
-  "hoje": [
-   391403
-  ],
+  "hoje": [],
   "destaques": [
    972995,
    391403,
@@ -15,29 +13,38 @@
    1021121,
    1021120,
    1021111,
+   1021323,
+   1021305,
+   1021313,
+   1021317,
    1020817,
-   1020960,
-   1020961,
-   1021065,
-   1021070,
-   1021071
+   1020960
   ],
   "lancamentos": [
    391403,
+   1021326,
+   1021325,
+   1021323,
+   1021324,
+   1021322,
+   1021321,
+   1021320,
+   1021319,
+   1021318,
+   1021317,
    1021161,
    1021160,
    1021110,
    1021121,
    1021120,
+   1021316,
    1021107,
+   1021315,
    1021111,
    1021119,
+   1021314,
    998661,
-   1021118,
-   1021070,
-   1021071,
-   1021072,
-   1021117
+   1021313
   ],
   "proximos": [
    1012187,
@@ -732,28 +739,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Dub%20With%20Friends%20trailer"
   },
-  "1020961": {
-   "id": 1020961,
-   "name": "ParkingWars",
-   "released": "2026-11-15",
-   "image": "https://media.rawg.io/media/screenshots/6d3/6d3265c10b0ef3aa14a4ab9069634d68.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5234890/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=ParkingWars%20trailer"
-  },
   "1020962": {
    "id": 1020962,
    "name": "Beehive Simulator",
@@ -776,97 +761,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Beehive%20Simulator%20trailer"
-  },
-  "1021065": {
-   "id": 1021065,
-   "name": "少女三国志",
-   "released": "2026-11-26",
-   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5000500/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
-  },
-  "1021070": {
-   "id": 1021070,
-   "name": "Pocket Milf",
-   "released": "2026-11-27",
-   "image": "https://media.rawg.io/media/screenshots/0c7/0c75010da877f34d72ee21131829a4bf.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5389490/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Pocket%20Milf%20trailer"
-  },
-  "1021071": {
-   "id": 1021071,
-   "name": "HOT HALLOWEEN",
-   "released": "2026-11-27",
-   "image": "https://media.rawg.io/media/screenshots/447/447536f494e832d529f9c3a530c4027a.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5564710/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=HOT%20HALLOWEEN%20trailer"
-  },
-  "1021072": {
-   "id": 1021072,
-   "name": "Seek Futa!",
-   "released": "2026-11-27",
-   "image": "https://media.rawg.io/media/screenshots/5a5/5a53ff12736a87c56523a2a0f3e8962e.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5317930/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Seek%20Futa!%20trailer"
   },
   "1021107": {
    "id": 1021107,
@@ -936,52 +830,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Dead%20Exodus%20trailer"
-  },
-  "1021117": {
-   "id": 1021117,
-   "name": "A Dream You Had Before the Dream You Had Before the Dream",
-   "released": "2026-11-27",
-   "image": "https://media.rawg.io/media/screenshots/279/279d3fd493d621cde1ecb031f2784d4b.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3957870/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=A%20Dream%20You%20Had%20Before%20the%20Dream%20You%20Had%20Before%20the%20Dream%20trailer"
-  },
-  "1021118": {
-   "id": 1021118,
-   "name": "NERIS ZERO",
-   "released": "2026-11-30",
-   "image": "https://media.rawg.io/media/screenshots/304/304107a7f23a89a04c2c91b211940598.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5167720/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=NERIS%20ZERO%20trailer"
   },
   "1021119": {
    "id": 1021119,
@@ -1120,6 +968,349 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Trees%20Hate%20You%20trailer"
+  },
+  "1021305": {
+   "id": 1021305,
+   "name": "Baseballball",
+   "released": "2026-11-24",
+   "image": "https://media.rawg.io/media/screenshots/254/2546aff76d83ab53c21644405560e4ce.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5428150/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Baseballball%20trailer"
+  },
+  "1021313": {
+   "id": 1021313,
+   "name": "Glyphwild",
+   "released": "2026-11-30",
+   "image": "https://media.rawg.io/media/screenshots/401/401f1af448c2ec125a9be7379208ef74.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5536390/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Glyphwild%20trailer"
+  },
+  "1021314": {
+   "id": 1021314,
+   "name": "Kaperfahrt",
+   "released": "2026-12-01",
+   "image": "https://media.rawg.io/media/screenshots/f75/f75730017b7d5acdc290f42fa6d43063.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Adventure",
+    "RPG"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4943150/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Kaperfahrt%20trailer"
+  },
+  "1021315": {
+   "id": 1021315,
+   "name": "Void Skirmisher",
+   "released": "2026-12-02",
+   "image": "https://media.rawg.io/media/screenshots/c71/c71097575ecae816f58d45a91e77d698.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/1600110/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Void%20Skirmisher%20trailer"
+  },
+  "1021316": {
+   "id": 1021316,
+   "name": "Hetero-Genesis",
+   "released": "2026-12-03",
+   "image": "https://media.rawg.io/media/screenshots/7e2/7e2519e355933668124149a94912beb7.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5014650/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Hetero-Genesis%20trailer"
+  },
+  "1021317": {
+   "id": 1021317,
+   "name": "King's Haven",
+   "released": "2026-12-04",
+   "image": "https://media.rawg.io/media/screenshots/b38/b385eee1025251238525b3fe32cd5a25.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4050260/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=King's%20Haven%20trailer"
+  },
+  "1021318": {
+   "id": 1021318,
+   "name": "The Cardian - Light the Shrines",
+   "released": "2026-12-07",
+   "image": "https://media.rawg.io/media/screenshots/449/44971a2c5ad38118e246308993c86aa0.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4838650/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Cardian%20-%20Light%20the%20Shrines%20trailer"
+  },
+  "1021319": {
+   "id": 1021319,
+   "name": "Tower Defence",
+   "released": "2026-12-07",
+   "image": "https://media.rawg.io/media/screenshots/81f/81f11b6faaa28fe544b0b03bfe8bac97.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5624540/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Tower%20Defence%20trailer"
+  },
+  "1021320": {
+   "id": 1021320,
+   "name": "Sort The Mons",
+   "released": "2026-12-07",
+   "image": "https://media.rawg.io/media/screenshots/1d9/1d9af4b057f94379028d64ad65930a73.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5008360/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20The%20Mons%20trailer"
+  },
+  "1021321": {
+   "id": 1021321,
+   "name": "Rule of Iron: Dark Age",
+   "released": "2026-12-08",
+   "image": "https://media.rawg.io/media/screenshots/8b5/8b5925f8405686acbb39c83e8af150a2.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4010050/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Rule%20of%20Iron%3A%20Dark%20Age%20trailer"
+  },
+  "1021322": {
+   "id": 1021322,
+   "name": "Casual Sokoban Pack",
+   "released": "2026-12-08",
+   "image": "https://media.rawg.io/media/screenshots/651/651134b131bac71ab46c6e5031103a3c.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5480350/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Casual%20Sokoban%20Pack%20trailer"
+  },
+  "1021323": {
+   "id": 1021323,
+   "name": "Drillbot Delver",
+   "released": "2026-12-09",
+   "image": "https://media.rawg.io/media/screenshots/1a9/1a9eedbf0127397b954ffb5214ba41e1.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5116070/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Drillbot%20Delver%20trailer"
+  },
+  "1021324": {
+   "id": 1021324,
+   "name": "We Need More Nails",
+   "released": "2026-12-09",
+   "image": "https://media.rawg.io/media/screenshots/b10/b10471e7c79b2ed19d8b2e5b2af78887.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4247170/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=We%20Need%20More%20Nails%20trailer"
+  },
+  "1021325": {
+   "id": 1021325,
+   "name": "Frogball",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/5d8/5d8e2d87d83cd4913990f0644e0a8d9b.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5319740/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Frogball%20trailer"
+  },
+  "1021326": {
+   "id": 1021326,
+   "name": "Embrasure",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/f59/f5915335ba83ad1a32b1cc183b82090d.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Simulation"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2587970/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Embrasure%20trailer"
   }
  },
  "deals": [
@@ -1180,17 +1371,6 @@
   },
   {
    "store": "Steam",
-   "id": 1888160,
-   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-   "discount": 50,
-   "original": 25790,
-   "final": 12895,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1888160"
-  },
-  {
-   "store": "Steam",
    "id": 3764200,
    "name": "Resident Evil Requiem",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
@@ -1221,148 +1401,149 @@
    "final": 4499,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1030300"
+  },
+  {
+   "store": "Steam",
+   "id": 5275590,
+   "name": "Dirt Town",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "discount": 20,
+   "original": 7999,
+   "final": 6399,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5275590"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 1959420,
-   "name": "Tugboat's Boneventure",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959420/d381173805c076acb232f22d6ceb62c678200e41/header.jpg?t=1797040914",
+   "id": 4833230,
+   "name": "Roomy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833230/fa75941e9e0abeb04173fe7e78630a4edc8d96d3/header.jpg?t=1797117453",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1959420"
+   "url": "https://store.steampowered.com/app/4833230"
   },
   {
    "store": "Steam",
-   "id": 5458530,
-   "name": "Flightless",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458530/736a3e371961cdbc764d0e85a671d77ca58f822a/header.jpg?t=1797035277",
+   "id": 5094090,
+   "name": "Swarmkeeper",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094090/2de5c0079cfd756d23d03b53da0c11b048afbfb2/header.jpg?t=1797112012",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5458530"
+   "url": "https://store.steampowered.com/app/5094090"
   },
   {
    "store": "Steam",
-   "id": 4522450,
-   "name": "Afterglow",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522450/b184dcb68fd71b196290934de4ef60be06bed186/header.jpg?t=1797021557",
+   "id": 4832340,
+   "name": "Batur",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832340/b2a35da0159dcd437e20dd281322a59b4a9c756f/header.jpg?t=1797073839",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4522450"
+   "url": "https://store.steampowered.com/app/4832340"
   },
   {
    "store": "Steam",
-   "id": 5083420,
-   "name": "Seed State",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083420/76a85f1c95f8c0079cf27e630396b2b66e7eb7b5/header.jpg?t=1797019686",
+   "id": 5617830,
+   "name": "你摆我猜",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617830/dfc5ff72946aa37e37367e7c13a646346421bef4/header.jpg?t=1797074781",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5083420"
+   "url": "https://store.steampowered.com/app/5617830"
   },
   {
    "store": "Steam",
-   "id": 5815790,
-   "name": "Neon Arcology Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815790/c506895196920e9a14307d7011e87b728f625af0/header.jpg?t=1796792218",
+   "id": 4907220,
+   "name": "Fall Off Reach",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907220/13e5102297867c654cb90888d7173508fe6e1026/header.jpg?t=1796997926",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5815790"
+   "url": "https://store.steampowered.com/app/4907220"
   },
   {
    "store": "Steam",
-   "id": 4890730,
-   "name": "Chronoromancer",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4890730/eb572c1cf39847fee2d0058230c0a3d6257a2178/header.jpg?t=1795513819",
+   "id": 5365220,
+   "name": "Grand Bonk: Co-op Horde Survival",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365220/b907f896c01b0a26357d52807294442f199bb112/header.jpg?t=1794951385",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4890730"
+   "url": "https://store.steampowered.com/app/5365220"
   },
   {
    "store": "Steam",
-   "id": 5089270,
-   "name": "Genius Witch's Roper Ranch",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089270/b09c8e0f27bcda44850f2383671bc7326f9e5771/header.jpg?t=1796181417",
+   "id": 4946180,
+   "name": "EVA Awakening",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946180/768d51678bc2becfc262adc32bf7082487f43475/header.jpg?t=1786124428",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5089270"
+   "url": "https://store.steampowered.com/app/4946180"
   },
   {
    "store": "Steam",
-   "id": 5172630,
-   "name": "PROJECT SENA",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5172630/4888cf901cd9577ad4cac7455c2fb2e3486ce09b/header.jpg?t=1796977178",
+   "id": 5770260,
+   "name": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770260/f18f8458c548f7afe4de680f9c9af736b61ca7f4/header.jpg?t=1796974403",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5172630"
+   "url": "https://store.steampowered.com/app/5770260"
   },
   {
    "store": "Steam",
-   "id": 5543700,
-   "name": "THE DEAD FRONT Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543700/ce8037a61fbeda13b8f5c2c3c5fdb34314cdbbbe/header.jpg?t=1796678348",
+   "id": 5143690,
+   "name": "化学实验室",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/2dbb0549644daab2970398ba5a6c6078da224fe5/header.jpg?t=1796974342",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5543700"
+   "url": "https://store.steampowered.com/app/5143690"
   },
   {
    "store": "Steam",
-   "id": 5427600,
-   "name": "天平游戏2 Inner Scales 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
+   "id": 3447230,
+   "name": "A Long Journey",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447230/4b5a069500c1ec83fde797cb36595ab0d36fb861/header.jpg?t=1797025543",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5427600"
+   "url": "https://store.steampowered.com/app/3447230"
   },
   {
    "store": "Steam",
-   "id": 4898730,
-   "name": "全小将",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898730/4961a5641350e772511148d9bc0ec47353fa6c6a/header.jpg?t=1796966134",
+   "id": 4894120,
+   "name": "Los Cuentos de Frox",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894120/93f54d8113e80efa46da8cf38b5e0da4d212db32/header.jpg?t=1794673933",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4898730"
+   "url": "https://store.steampowered.com/app/4894120"
   },
   {
    "store": "Steam",
-   "id": 4304890,
-   "name": "Mad Scientist Simulator – Society of World Destruction",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304890/f2009aa86b3faf14ccf64d2a1d76b3df2685f352/header.jpg?t=1796729444",
+   "id": 5617040,
+   "name": "Wordhood Demo: Incremental City from a Word Search",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617040/cd2595f64c8f6bfe44ee365770fda905bc90659a/header.jpg?t=1796839618",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4304890"
+   "url": "https://store.steampowered.com/app/5617040"
   },
   {
    "store": "Steam",
-   "id": 1426870,
-   "name": "Dune Mechanic : Survive The Steampunk Era",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426870/header.jpg?t=1797002536",
+   "id": 5553090,
+   "name": "RoRiOS",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553090/735107f28ed422e7d8ca27f2f4d60baf1880fef6/header.jpg?t=1796099473",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1426870"
-  },
-  {
-   "store": "Steam",
-   "id": 4602760,
-   "name": "Anomaly Planet",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602760/a22085e08ba1d544923275790ba784d12311c6ca/header.jpg?t=1796513148",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4602760"
+   "url": "https://store.steampowered.com/app/5553090"
   }
  ]
 }
