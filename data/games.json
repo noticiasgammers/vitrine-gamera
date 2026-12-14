@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T00:50:47.098Z",
- "today": "2026-12-12",
+ "updated": "2026-12-14T00:28:26.483Z",
+ "today": "2026-12-13",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -164,7 +164,7 @@
    "name": "Path of Exile 2",
    "released": "2026-12-11",
    "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
-   "rating": 3.55,
+   "rating": 3.56,
    "metacritic": null,
    "platforms": [
     "pc"
@@ -290,7 +290,7 @@
    "name": "Grand Theft Auto VI",
    "released": "2026-11-19",
    "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.92,
+   "rating": 3.93,
    "metacritic": null,
    "platforms": [
     "playstation",
@@ -1316,17 +1316,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 996580,
-   "name": "Spyro™ Reignited Trilogy",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "discount": 90,
-   "original": 21990,
-   "final": 2199,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/996580"
-  },
-  {
-   "store": "Steam",
    "id": 361420,
    "name": "ASTRONEER",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
@@ -1335,6 +1324,17 @@
    "final": 889,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/361420"
+  },
+  {
+   "store": "Steam",
+   "id": 996580,
+   "name": "Spyro™ Reignited Trilogy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+   "discount": 90,
+   "original": 21990,
+   "final": 2199,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/996580"
   },
   {
    "store": "Steam",
@@ -1417,6 +1417,56 @@
  "freeGames": [
   {
    "store": "Steam",
+   "id": 2960140,
+   "name": "Lock Loop",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2960140/3493a25036c91a5cbd13e2c9aba79a108bcd3cef/header.jpg?t=1797197292",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2960140"
+  },
+  {
+   "store": "Steam",
+   "id": 5625200,
+   "name": "Billard Masters Legacy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625200/fb0fa710941573da37f10b84c92805647638e71f/header.jpg?t=1797187935",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5625200"
+  },
+  {
+   "store": "Steam",
+   "id": 4975010,
+   "name": "Chess Pit",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975010/80db60df76cc0797d13df274520bfdc9121162c0/header.jpg?t=1797183665",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4975010"
+  },
+  {
+   "store": "Steam",
+   "id": 5587250,
+   "name": "Deepest Maze",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587250/02c9fee37d3655c7a6f759e99e55f0ae716280b9/header.jpg?t=1797175866",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5587250"
+  },
+  {
+   "store": "Steam",
+   "id": 4882620,
+   "name": "InfiniteConflict",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882620/2a4a90cf9ba56d360a8e1d843ce545c184cc5ac3/header.jpg?t=1797154086",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4882620"
+  },
+  {
+   "store": "Steam",
    "id": 4833230,
    "name": "Roomy",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833230/fa75941e9e0abeb04173fe7e78630a4edc8d96d3/header.jpg?t=1797117453",
@@ -1427,123 +1477,103 @@
   },
   {
    "store": "Steam",
-   "id": 5094090,
-   "name": "Swarmkeeper",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094090/2de5c0079cfd756d23d03b53da0c11b048afbfb2/header.jpg?t=1797112012",
+   "id": 5849240,
+   "name": "Happy Dumplings Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849240/726ecd645845c0b36627044e041f73bc6344ef2f/header.jpg?t=1796900809",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5094090"
+   "url": "https://store.steampowered.com/app/5849240"
   },
   {
    "store": "Steam",
-   "id": 4832340,
-   "name": "Batur",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832340/b2a35da0159dcd437e20dd281322a59b4a9c756f/header.jpg?t=1797073839",
+   "id": 5322740,
+   "name": "Garbage Payday",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322740/cb03047b4298b182eb382c70d7aee1065fb22cbf/header.jpg?t=1797104701",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4832340"
+   "url": "https://store.steampowered.com/app/5322740"
   },
   {
    "store": "Steam",
-   "id": 5617830,
-   "name": "你摆我猜",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617830/dfc5ff72946aa37e37367e7c13a646346421bef4/header.jpg?t=1797074781",
+   "id": 4867690,
+   "name": "哐哐开宝箱",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4867690/ce8c0d7df81c3f870d4189e7f83ecea33d50d4dc/header.jpg?t=1796972340",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5617830"
+   "url": "https://store.steampowered.com/app/4867690"
   },
   {
    "store": "Steam",
-   "id": 4907220,
-   "name": "Fall Off Reach",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907220/13e5102297867c654cb90888d7173508fe6e1026/header.jpg?t=1796997926",
+   "id": 5620030,
+   "name": "Deskpocalypse: Idle ARPG",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620030/67ecd3d3c7b2b5ef6806e3f794aafb9b7eaf60bb/header.jpg?t=1797172445",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4907220"
+   "url": "https://store.steampowered.com/app/5620030"
   },
   {
    "store": "Steam",
-   "id": 5365220,
-   "name": "Grand Bonk: Co-op Horde Survival",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365220/b907f896c01b0a26357d52807294442f199bb112/header.jpg?t=1794951385",
+   "id": 5620460,
+   "name": "The Ludic Wound",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620460/13b2424b99c231a463961a3c7bee5dbc10db73f4/header.jpg?t=1797180258",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5365220"
+   "url": "https://store.steampowered.com/app/5620460"
   },
   {
    "store": "Steam",
-   "id": 4946180,
-   "name": "EVA Awakening",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946180/768d51678bc2becfc262adc32bf7082487f43475/header.jpg?t=1786124428",
+   "id": 5476720,
+   "name": "O Obediente",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476720/7e61fc99307a442f19977ad110c8870109c1c9ac/header.jpg?t=1796803000",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4946180"
+   "url": "https://store.steampowered.com/app/5476720"
   },
   {
    "store": "Steam",
-   "id": 5770260,
-   "name": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770260/f18f8458c548f7afe4de680f9c9af736b61ca7f4/header.jpg?t=1796974403",
+   "id": 5812660,
+   "name": "哥布林必须死 Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5812660/881b85751abd6d9d316c6d71d1f404395c5880cb/header.jpg?t=1796632603",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5770260"
+   "url": "https://store.steampowered.com/app/5812660"
   },
   {
    "store": "Steam",
-   "id": 5143690,
-   "name": "化学实验室",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/2dbb0549644daab2970398ba5a6c6078da224fe5/header.jpg?t=1796974342",
+   "id": 4969780,
+   "name": "Sort The Lot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969780/f44ffd0db1e2b57b84fbe361b81f1975cbf5d8d1/header.jpg?t=1797170298",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5143690"
+   "url": "https://store.steampowered.com/app/4969780"
   },
   {
    "store": "Steam",
-   "id": 3447230,
-   "name": "A Long Journey",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447230/4b5a069500c1ec83fde797cb36595ab0d36fb861/header.jpg?t=1797025543",
+   "id": 5864090,
+   "name": "Craft'n'Slash Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864090/0ac9cadd84681b73b22200f34db24585a1d4d065/header.jpg?t=1797071410",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3447230"
+   "url": "https://store.steampowered.com/app/5864090"
   },
   {
    "store": "Steam",
-   "id": 4894120,
-   "name": "Los Cuentos de Frox",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894120/93f54d8113e80efa46da8cf38b5e0da4d212db32/header.jpg?t=1794673933",
+   "id": 5207380,
+   "name": "Monster Therapy Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207380/31fb90b503b1fddd3f1d8e814702427607909eaa/header.jpg?t=1796980285",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4894120"
-  },
-  {
-   "store": "Steam",
-   "id": 5617040,
-   "name": "Wordhood Demo: Incremental City from a Word Search",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617040/cd2595f64c8f6bfe44ee365770fda905bc90659a/header.jpg?t=1796839618",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5617040"
-  },
-  {
-   "store": "Steam",
-   "id": 5553090,
-   "name": "RoRiOS",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553090/735107f28ed422e7d8ca27f2f4d60baf1880fef6/header.jpg?t=1796099473",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5553090"
+   "url": "https://store.steampowered.com/app/5207380"
   }
  ]
 }
