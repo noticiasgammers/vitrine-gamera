@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:05:12.132Z",
+ "updated": "2026-12-16T19:16:28.371Z",
  "today": "2026-12-16",
  "sections": {
   "hoje": [
@@ -1327,7 +1327,7 @@
    "store": "Steam",
    "id": 361420,
    "name": "ASTRONEER",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
    "discount": 90,
    "original": 8899,
    "final": 889,
@@ -1380,14 +1380,14 @@
   },
   {
    "store": "Steam",
-   "id": 3768760,
-   "name": "007 First Light",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+   "id": 1888160,
+   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
    "discount": 50,
-   "original": 33990,
-   "final": 16995,
+   "original": 25790,
+   "final": 12895,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3768760"
+   "url": "https://store.steampowered.com/app/1888160"
   },
   {
    "store": "Steam",
@@ -1415,163 +1415,123 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 2876020,
-   "name": "The Rite",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876020/7383e4238659e8bd468be2dc12871874620d1aef/header.jpg?t=1797387142",
+   "id": 5498810,
+   "name": "Monquest",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498810/20f4773cc4882a74065bab7039c3a245bc6f1f5d/header.jpg?t=1797443065",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2876020"
+   "url": "https://store.steampowered.com/app/5498810"
   },
   {
    "store": "Steam",
-   "id": 5366310,
-   "name": "Spoilage",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366310/b862db9f06d43997e676debeebedc9db01c1bcee/header.jpg?t=1797380645",
+   "id": 5711870,
+   "name": "Fear Not: Christmas Night",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711870/bc48f6586d83398501831b8c70e6e434f708a837/header.jpg?t=1797440431",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5366310"
+   "url": "https://store.steampowered.com/app/5711870"
   },
   {
    "store": "Steam",
-   "id": 5546650,
-   "name": "Battles of Helaman",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546650/e63f17d2fd2a11bdc60753d5566ed50ce8236c66/header.jpg?t=1797392577",
+   "id": 2736730,
+   "name": "One Wallpaper OwO",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736730/1fe8ddfbf6365b4a2aee280bc4f7876898a25733/header.jpg?t=1797439164",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5546650"
+   "url": "https://store.steampowered.com/app/2736730"
   },
   {
    "store": "Steam",
-   "id": 5589330,
-   "name": "Dokimon Frontier",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589330/1b41431f9dfa6e9ee483b5b9ef694a2e2e6e50cf/header.jpg?t=1797379745",
+   "id": 3127090,
+   "name": "SphereFront",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/828ae2342ea8ff844578cb4563d5eef290573217/header.jpg?t=1796749611",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5589330"
+   "url": "https://store.steampowered.com/app/3127090"
   },
   {
    "store": "Steam",
-   "id": 4271470,
-   "name": "Cosmo Leap",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4271470/dfeede9e7e7a49904d79ed6497595c8659f9ea08/header.jpg?t=1797365281",
+   "id": 5110990,
+   "name": "Streaming Simulator",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/2b7c46252abf1d614b24fbb62bb9dc9c731468fb/header.jpg?t=1797261187",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4271470"
+   "url": "https://store.steampowered.com/app/5110990"
   },
   {
    "store": "Steam",
-   "id": 4465520,
-   "name": "Gloom Hunters",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465520/0fec980eda8d11e97ffbbcf85958927bab3d1945/header.jpg?t=1797362858",
+   "id": 4017420,
+   "name": "Space Inflation",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017420/38bae9f1d2b59ede892338f9ddb3b4747e5a776c/header.jpg?t=1797445656",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4465520"
+   "url": "https://store.steampowered.com/app/4017420"
   },
   {
    "store": "Steam",
-   "id": 5542380,
-   "name": "This Game Is Not For You: It's For AI",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542380/6f6e08eecbd7d490d336750319b4fcc93e47b525/header.jpg?t=1794971472",
+   "id": 5613360,
+   "name": "Dice of Babel Soundtrack",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613360/c6be76cd82437a1413d7b223f8e7d3bf271e84a5/header.jpg?t=1796562893",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5542380"
+   "url": "https://store.steampowered.com/app/5613360"
   },
   {
    "store": "Steam",
-   "id": 3373610,
-   "name": "Super SteamPuff: Double Reload",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373610/a0d1b7289bec82339bffd229bf105343d998ddab/header.jpg?t=1796875758",
+   "id": 4792560,
+   "name": "Groder Reborn",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792560/9fc3123ca8e7540ac7abba1de77c58793f72d7f2/header.jpg?t=1790971732",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3373610"
+   "url": "https://store.steampowered.com/app/4792560"
   },
   {
    "store": "Steam",
-   "id": 5444870,
-   "name": "O Jogo do Mentiroso: Canvas",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5444870/5f75eb2d3c6f1fb75995bfff04ec0a479ed55574/header_portuguese.jpg?t=1794625176",
+   "id": 5445470,
+   "name": "Primal Nights",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445470/37db116503451b79d58790a9f54fe849d9fe53cc/header.jpg?t=1794561474",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5444870"
+   "url": "https://store.steampowered.com/app/5445470"
   },
   {
    "store": "Steam",
-   "id": 5665380,
-   "name": "Fallen Heroes: The Last Light of a Fallen Crown",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665380/f0c12eefad13e144963aa513bf854b57d365dfe7/header.jpg?t=1796430894",
+   "id": 5378380,
+   "name": "Harem Fantasy - Frozen Lust",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378380/ad980952d97c06258b2a78cfd71f739d50366a36/header.jpg?t=1793097038",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5665380"
+   "url": "https://store.steampowered.com/app/5378380"
   },
   {
    "store": "Steam",
-   "id": 5415440,
-   "name": "Treinador de Pontaria para Raparigas Góticas",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415440/c1f53fe3e1f1d1a6420bf45c392de827b4d205fd/header.jpg?t=1796840138",
+   "id": 5733750,
+   "name": "Lewd Manager : Summer Vacation Extra Cast",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733750/18e5e419f194283d723b99fdb7c70164e5413a94/header.jpg?t=1797433452",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5415440"
+   "url": "https://store.steampowered.com/app/5733750"
   },
   {
    "store": "Steam",
-   "id": 4201310,
-   "name": "Rudravati: Curse of Bhankilla",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201310/e1bfd7ccd11835f44326f5d89c8dab9a7cf09075/header.jpg?t=1797332805",
+   "id": 5655000,
+   "name": "Lewd Manager : Summer Vacation",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655000/9d2eea2261d931b2b14ac6f63a0b70c152e4a739/header.jpg?t=1797039154",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4201310"
-  },
-  {
-   "store": "Steam",
-   "id": 5704040,
-   "name": "疯狂邻居",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704040/capsule_184x69.jpg?t=1796628031",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5704040"
-  },
-  {
-   "store": "Steam",
-   "id": 5649750,
-   "name": "Necropolis",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649750/f8d26cb030e422ec2261daecced3c41d0ebf5bd2/header.jpg?t=1796220357",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5649750"
-  },
-  {
-   "store": "Steam",
-   "id": 5603590,
-   "name": "Landlord Empire Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603590/de5990a1c112a7c099d6f6951a86af36f4f91bd2/header.jpg?t=1796037382",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5603590"
-  },
-  {
-   "store": "Steam",
-   "id": 4237680,
-   "name": "Gulovacka",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4237680/9af41f987a1caf4adbb16f30e54ebcf4fe1359cf/header.jpg?t=1795606380",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4237680"
+   "url": "https://store.steampowered.com/app/5655000"
   }
  ]
 }
