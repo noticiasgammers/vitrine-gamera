@@ -1,17 +1,13 @@
 {
- "updated": "2026-12-16T19:16:28.371Z",
- "today": "2026-12-16",
+ "updated": "2026-12-17T15:36:04.860Z",
+ "today": "2026-12-17",
  "sections": {
-  "hoje": [
-   1012187
-  ],
+  "hoje": [],
   "destaques": [
    972995,
    391403,
    998661,
    1021187,
-   1021180,
-   1020962,
    1012187,
    1021110,
    1021121,
@@ -20,7 +16,9 @@
    1021323,
    1021305,
    1021313,
-   1021317
+   1021317,
+   1021065,
+   1021070
   ],
   "lancamentos": [
    1012187,
@@ -41,9 +39,7 @@
    1021110,
    1021121,
    1021120,
-   1021316,
-   1021107,
-   1021315
+   1021316
   ],
   "proximos": [
    490430,
@@ -164,7 +160,7 @@
    "name": "Path of Exile 2",
    "released": "2026-12-11",
    "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
-   "rating": 3.56,
+   "rating": 3.57,
    "metacritic": null,
    "platforms": [
     "pc"
@@ -313,7 +309,7 @@
    "name": "No Rest for the Wicked",
    "released": "2027-03-31",
    "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
-   "rating": 3.95,
+   "rating": 3.92,
    "metacritic": null,
    "platforms": [
     "pc",
@@ -717,11 +713,34 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Trine%206%3A%20Together%20in%20Time%20trailer"
   },
-  "1020962": {
-   "id": 1020962,
-   "name": "Beehive Simulator",
-   "released": "2026-11-16",
-   "image": "https://media.rawg.io/media/screenshots/dfa/dfa25ac8b373dfc36900b0e484199f3e.jpg",
+  "1021065": {
+   "id": 1021065,
+   "name": "少女三国志",
+   "released": "2026-11-26",
+   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5000500/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
+  },
+  "1021070": {
+   "id": 1021070,
+   "name": "Pocket Milf",
+   "released": "2026-11-27",
+   "image": "https://media.rawg.io/media/screenshots/0c7/0c75010da877f34d72ee21131829a4bf.jpg",
    "rating": null,
    "metacritic": null,
    "platforms": [
@@ -734,34 +753,11 @@
    "stores": [
     {
      "name": "Steam",
-     "url": "https://store.steampowered.com/app/5015480/"
+     "url": "https://store.steampowered.com/app/5389490/"
     }
    ],
    "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Beehive%20Simulator%20trailer"
-  },
-  "1021107": {
-   "id": 1021107,
-   "name": "Barotrauma - Home & Harbor Expansion",
-   "released": "2026-12-02",
-   "image": "https://media.rawg.io/media/screenshots/338/3383c7c3be06f29cf420301f8f12949f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Adventure",
-    "RPG"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3714450/Barotrauma_Home_Harbor_Expansion/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Barotrauma%20-%20Home%20%26%20Harbor%20Expansion%20trailer"
+   "trailerSearch": "https://www.youtube.com/results?search_query=Pocket%20Milf%20trailer"
   },
   "1021110": {
    "id": 1021110,
@@ -921,29 +917,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Terrified%20Gorillas%20trailer"
   },
-  "1021180": {
-   "id": 1021180,
-   "name": "Trees Hate You",
-   "released": "2026-11-16",
-   "image": "https://media.rawg.io/media/screenshots/61d/61d28c01f1f75ae976bc47dc813cbb10.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4171850/Trees_Hate_You"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Trees%20Hate%20You%20trailer"
-  },
   "1021187": {
    "id": 1021187,
    "name": "Am I Nima",
@@ -1012,29 +985,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Glyphwild%20trailer"
-  },
-  "1021315": {
-   "id": 1021315,
-   "name": "Void Skirmisher",
-   "released": "2026-12-02",
-   "image": "https://media.rawg.io/media/screenshots/c71/c71097575ecae816f58d45a91e77d698.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/1600110/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Void%20Skirmisher%20trailer"
   },
   "1021316": {
    "id": 1021316,
@@ -1399,139 +1349,118 @@
    "final": 17043,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/3764200"
-  },
-  {
-   "store": "Steam",
-   "id": 5275590,
-   "name": "Dirt Town",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "discount": 20,
-   "original": 7999,
-   "final": 6399,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5275590"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5498810,
-   "name": "Monquest",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498810/20f4773cc4882a74065bab7039c3a245bc6f1f5d/header.jpg?t=1797443065",
+   "id": 5562740,
+   "name": "lexiclix",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/64dfff61d303c14487e5d43f568e2ab7595952ef/header.jpg?t=1797520528",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5498810"
+   "url": "https://store.steampowered.com/app/5562740"
   },
   {
    "store": "Steam",
-   "id": 5711870,
-   "name": "Fear Not: Christmas Night",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711870/bc48f6586d83398501831b8c70e6e434f708a837/header.jpg?t=1797440431",
+   "id": 5575280,
+   "name": "Atomic Hockey Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575280/b1a32d30d7250db86550eaf80bd1d2ed429c0b60/header.jpg?t=1797459474",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5711870"
+   "url": "https://store.steampowered.com/app/5575280"
   },
   {
    "store": "Steam",
-   "id": 2736730,
-   "name": "One Wallpaper OwO",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2736730/1fe8ddfbf6365b4a2aee280bc4f7876898a25733/header.jpg?t=1797439164",
+   "id": 5089220,
+   "name": "復讐者の闇取引",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089220/5a5314ba93355372cbd70c25ef19d3274b00a441/header.jpg?t=1793059190",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2736730"
+   "url": "https://store.steampowered.com/app/5089220"
   },
   {
    "store": "Steam",
-   "id": 3127090,
-   "name": "SphereFront",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/828ae2342ea8ff844578cb4563d5eef290573217/header.jpg?t=1796749611",
+   "id": 4989850,
+   "name": "不一样的合成：生生不息 Genesis: From Water to Stars",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989850/b76240f9a3fc9ed1840f85edd087a8a43168ffa0/header.jpg?t=1797511120",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3127090"
+   "url": "https://store.steampowered.com/app/4989850"
   },
   {
    "store": "Steam",
-   "id": 5110990,
-   "name": "Streaming Simulator",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/2b7c46252abf1d614b24fbb62bb9dc9c731468fb/header.jpg?t=1797261187",
+   "id": 5384810,
+   "name": "Farmer's Life - Time to Celebrate DLC",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384810/de434d0e67b8ac0c16b211cf0ddb0b2a3562d907/header.jpg?t=1797422867",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5110990"
+   "url": "https://store.steampowered.com/app/5384810"
   },
   {
    "store": "Steam",
-   "id": 4017420,
-   "name": "Space Inflation",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017420/38bae9f1d2b59ede892338f9ddb3b4747e5a776c/header.jpg?t=1797445656",
+   "id": 5300110,
+   "name": "Sort The Mart",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300110/bdd0c4d340f9f461cbfbb184938d25c905f83ca9/header.jpg?t=1796730892",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4017420"
+   "url": "https://store.steampowered.com/app/5300110"
   },
   {
    "store": "Steam",
-   "id": 5613360,
-   "name": "Dice of Babel Soundtrack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613360/c6be76cd82437a1413d7b223f8e7d3bf271e84a5/header.jpg?t=1796562893",
+   "id": 4714950,
+   "name": "Train Sim World® 7: Birmingham - Shrewsbury Route Add-On",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714950/418eaeaee01b1827b7ca24ac96883e6a481ad9a8/header.jpg?t=1797344933",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5613360"
+   "url": "https://store.steampowered.com/app/4714950"
   },
   {
    "store": "Steam",
-   "id": 4792560,
-   "name": "Groder Reborn",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4792560/9fc3123ca8e7540ac7abba1de77c58793f72d7f2/header.jpg?t=1790971732",
+   "id": 4014180,
+   "name": "Car Rental Simulator: Prologue - Early Days",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014180/699a245b0b4396ddcdfae4f92b5f97ab9866fc62/header.jpg?t=1797498310",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4792560"
+   "url": "https://store.steampowered.com/app/4014180"
   },
   {
    "store": "Steam",
-   "id": 5445470,
-   "name": "Primal Nights",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445470/37db116503451b79d58790a9f54fe849d9fe53cc/header.jpg?t=1794561474",
+   "id": 5695550,
+   "name": "ちゅきちゅきおおかみさんとうしさん Soundtrack",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695550/e1e1d6eb702b11c784d15cd8b6f1a8d37f9dd70e/header.jpg?t=1797049332",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5445470"
+   "url": "https://store.steampowered.com/app/5695550"
   },
   {
    "store": "Steam",
-   "id": 5378380,
-   "name": "Harem Fantasy - Frozen Lust",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378380/ad980952d97c06258b2a78cfd71f739d50366a36/header.jpg?t=1793097038",
+   "id": 5519180,
+   "name": "The Magical Lending Library",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519180/07a88b9bb462a490e4d2c007a369da83b8943dc9/header.jpg?t=1797479539",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5378380"
+   "url": "https://store.steampowered.com/app/5519180"
   },
   {
    "store": "Steam",
-   "id": 5733750,
-   "name": "Lewd Manager : Summer Vacation Extra Cast",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733750/18e5e419f194283d723b99fdb7c70164e5413a94/header.jpg?t=1797433452",
+   "id": 5614600,
+   "name": "Pull the Weeds",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614600/aef08896a2f8ae36d763259a93fceca033392097/header.jpg?t=1796612170",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5733750"
-  },
-  {
-   "store": "Steam",
-   "id": 5655000,
-   "name": "Lewd Manager : Summer Vacation",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655000/9d2eea2261d931b2b14ac6f63a0b70c152e4a739/header.jpg?t=1797039154",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5655000"
+   "url": "https://store.steampowered.com/app/5614600"
   }
  ]
 }
