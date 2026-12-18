@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T15:36:04.860Z",
- "today": "2026-12-17",
+ "updated": "2026-12-18T15:35:05.046Z",
+ "today": "2026-12-18",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -8,6 +8,7 @@
    391403,
    998661,
    1021187,
+   1021313,
    1012187,
    1021110,
    1021121,
@@ -15,7 +16,6 @@
    1021111,
    1021323,
    1021305,
-   1021313,
    1021317,
    1021065,
    1021070
@@ -35,11 +35,7 @@
    1021318,
    1021317,
    1021161,
-   1021160,
-   1021110,
-   1021121,
-   1021120,
-   1021316
+   1021160
   ],
   "proximos": [
    490430,
@@ -986,29 +982,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Glyphwild%20trailer"
   },
-  "1021316": {
-   "id": 1021316,
-   "name": "Hetero-Genesis",
-   "released": "2026-12-03",
-   "image": "https://media.rawg.io/media/screenshots/7e2/7e2519e355933668124149a94912beb7.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5014650/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Hetero-Genesis%20trailer"
-  },
   "1021317": {
    "id": 1021317,
    "name": "King's Haven",
@@ -1264,58 +1237,36 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 1149460,
-   "name": "ICARUS",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+   "id": 3717330,
+   "name": "Yakuza Kiwami",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636",
    "discount": 90,
-   "original": 10999,
-   "final": 1099,
+   "original": 9090,
+   "final": 909,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1149460"
+   "url": "https://store.steampowered.com/app/3717330"
   },
   {
    "store": "Steam",
-   "id": 361420,
-   "name": "ASTRONEER",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-   "discount": 90,
-   "original": 8899,
-   "final": 889,
+   "id": 1174180,
+   "name": "Red Dead Redemption 2",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "discount": 75,
+   "original": 29990,
+   "final": 7497,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/361420"
+   "url": "https://store.steampowered.com/app/1174180"
   },
   {
    "store": "Steam",
-   "id": 996580,
-   "name": "Spyro™ Reignited Trilogy",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "discount": 90,
-   "original": 21990,
-   "final": 2199,
+   "id": 1091500,
+   "name": "Cyberpunk 2077",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+   "discount": 70,
+   "original": 19990,
+   "final": 5997,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/996580"
-  },
-  {
-   "store": "Steam",
-   "id": 2208920,
-   "name": "Assassin's Creed Valhalla",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
-   "discount": 90,
-   "original": 19999,
-   "final": 1999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2208920"
-  },
-  {
-   "store": "Steam",
-   "id": 2668510,
-   "name": "Red Dead Redemption",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
-   "discount": 60,
-   "original": 24950,
-   "final": 9980,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2668510"
+   "url": "https://store.steampowered.com/app/1091500"
   },
   {
    "store": "Steam",
@@ -1330,137 +1281,221 @@
   },
   {
    "store": "Steam",
-   "id": 1888160,
-   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "id": 814380,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "discount": 50,
-   "original": 25790,
-   "final": 12895,
+   "original": 27400,
+   "final": 13700,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1888160"
+   "url": "https://store.steampowered.com/app/814380"
   },
   {
    "store": "Steam",
-   "id": 3764200,
-   "name": "Resident Evil Requiem",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "discount": 43,
-   "original": 29900,
-   "final": 17043,
+   "id": 3240220,
+   "name": "Grand Theft Auto V Enhanced",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "discount": 50,
+   "original": 14990,
+   "final": 7495,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3764200"
+   "url": "https://store.steampowered.com/app/3240220"
+  },
+  {
+   "store": "Steam",
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "discount": 35,
+   "original": 27450,
+   "final": 17842,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1245620"
+  },
+  {
+   "store": "Steam",
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "discount": 35,
+   "original": 19999,
+   "final": 12999,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1086940"
+  },
+  {
+   "store": "Steam",
+   "id": 2358720,
+   "name": "Black Myth: Wukong",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "discount": 30,
+   "original": 22999,
+   "final": 16099,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2358720"
+  },
+  {
+   "store": "Steam",
+   "id": 2483190,
+   "name": "Forza Horizon 6",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+   "discount": 25,
+   "original": 29900,
+   "final": 22425,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/2483190"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5562740,
-   "name": "lexiclix",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/64dfff61d303c14487e5d43f568e2ab7595952ef/header.jpg?t=1797520528",
+   "id": 5522410,
+   "name": "Downhill Dummies",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522410/e72b51a90568f21fe534dae66b884124d3242601/header.jpg?t=1797603267",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5562740"
+   "url": "https://store.steampowered.com/app/5522410"
   },
   {
    "store": "Steam",
-   "id": 5575280,
-   "name": "Atomic Hockey Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575280/b1a32d30d7250db86550eaf80bd1d2ed429c0b60/header.jpg?t=1797459474",
+   "id": 5299850,
+   "name": "Novus Deus",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299850/48312eb849cb1f36444fcd300ba976dc97cd707a/header.jpg?t=1797599886",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5575280"
+   "url": "https://store.steampowered.com/app/5299850"
   },
   {
    "store": "Steam",
-   "id": 5089220,
-   "name": "復讐者の闇取引",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089220/5a5314ba93355372cbd70c25ef19d3274b00a441/header.jpg?t=1793059190",
+   "id": 5577510,
+   "name": "Lyran Defense",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577510/d654d8c1c98ed16904a7140287c4bba9e75847af/header.jpg?t=1797598605",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5089220"
+   "url": "https://store.steampowered.com/app/5577510"
   },
   {
    "store": "Steam",
-   "id": 4989850,
-   "name": "不一样的合成：生生不息 Genesis: From Water to Stars",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989850/b76240f9a3fc9ed1840f85edd087a8a43168ffa0/header.jpg?t=1797511120",
+   "id": 5473650,
+   "name": "My Sexy Photo Store Katarine",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473650/662beb216e8feb2cfcf634fd5e8a05618976ccf3/header.jpg?t=1797593944",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4989850"
+   "url": "https://store.steampowered.com/app/5473650"
   },
   {
    "store": "Steam",
-   "id": 5384810,
-   "name": "Farmer's Life - Time to Celebrate DLC",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384810/de434d0e67b8ac0c16b211cf0ddb0b2a3562d907/header.jpg?t=1797422867",
+   "id": 5140080,
+   "name": "Bike Friendzy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140080/99f562e7dbf1033c004e3ef7f975a75f2eea2705/header.jpg?t=1797599228",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5384810"
+   "url": "https://store.steampowered.com/app/5140080"
   },
   {
    "store": "Steam",
-   "id": 5300110,
-   "name": "Sort The Mart",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300110/bdd0c4d340f9f461cbfbb184938d25c905f83ca9/header.jpg?t=1796730892",
+   "id": 5667570,
+   "name": "Block Bash",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/71ce1c8146306afc05d3f12dfdf9832a56ec378a/header_portuguese.jpg?t=1797285930",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5300110"
+   "url": "https://store.steampowered.com/app/5667570"
   },
   {
    "store": "Steam",
-   "id": 4714950,
-   "name": "Train Sim World® 7: Birmingham - Shrewsbury Route Add-On",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714950/418eaeaee01b1827b7ca24ac96883e6a481ad9a8/header.jpg?t=1797344933",
+   "id": 5149130,
+   "name": "Whispers from Below",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/header.jpg?t=1797113714",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4714950"
+   "url": "https://store.steampowered.com/app/5149130"
   },
   {
    "store": "Steam",
-   "id": 4014180,
-   "name": "Car Rental Simulator: Prologue - Early Days",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014180/699a245b0b4396ddcdfae4f92b5f97ab9866fc62/header.jpg?t=1797498310",
+   "id": 4300350,
+   "name": "The Joy of Sculpting",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300350/86ffd69b25374b8fe97418ccc3353a49292455c4/header.jpg?t=1797536050",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4014180"
+   "url": "https://store.steampowered.com/app/4300350"
   },
   {
    "store": "Steam",
-   "id": 5695550,
-   "name": "ちゅきちゅきおおかみさんとうしさん Soundtrack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695550/e1e1d6eb702b11c784d15cd8b6f1a8d37f9dd70e/header.jpg?t=1797049332",
+   "id": 5663650,
+   "name": "Idle World: Trucks",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663650/5cd518dda1c98907bd878670421f6c719af8e831/header.jpg?t=1797569209",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5695550"
+   "url": "https://store.steampowered.com/app/5663650"
   },
   {
    "store": "Steam",
-   "id": 5519180,
-   "name": "The Magical Lending Library",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519180/07a88b9bb462a490e4d2c007a369da83b8943dc9/header.jpg?t=1797479539",
+   "id": 4452120,
+   "name": "Jingle Balls",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452120/717b6bd66c5f683338e54f611428b766c3f7703d/header.jpg?t=1797607196",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5519180"
+   "url": "https://store.steampowered.com/app/4452120"
   },
   {
    "store": "Steam",
-   "id": 5614600,
-   "name": "Pull the Weeds",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614600/aef08896a2f8ae36d763259a93fceca033392097/header.jpg?t=1796612170",
+   "id": 5049920,
+   "name": "Guns & Gargoyles",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049920/641aef66a5f512361be9701ea8b34aaeef07eb4c/header.jpg?t=1797004374",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5614600"
+   "url": "https://store.steampowered.com/app/5049920"
+  },
+  {
+   "store": "Steam",
+   "id": 4433460,
+   "name": "Is This the Way",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433460/9d1ac5bc6dcfe9ea8df7a1b4d3111227c71de432/header.jpg?t=1772090023",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4433460"
+  },
+  {
+   "store": "Steam",
+   "id": 5119760,
+   "name": "Command Line Tower Defense Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119760/a43b5a8e4d2e9f6aedb87f7586f2a4dcbf879831/header.jpg?t=1796837291",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5119760"
+  },
+  {
+   "store": "Steam",
+   "id": 5392270,
+   "name": "Swish and Flick: Tidy Up Together",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392270/f6680df14d29548700fa6b12284a2ec717006627/header.jpg?t=1797602002",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5392270"
+  },
+  {
+   "store": "Steam",
+   "id": 4892750,
+   "name": "Santa's Escape",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892750/b285f62d5492b0ed560f6228a6a1b958d3bd27cc/header.jpg?t=1797602085",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/4892750"
   }
  ]
 }
