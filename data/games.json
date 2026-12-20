@@ -1,10 +1,9 @@
 {
- "updated": "2026-12-19T14:52:19.218Z",
- "today": "2026-12-19",
+ "updated": "2026-12-20T15:01:55.642Z",
+ "today": "2026-12-20",
  "sections": {
   "hoje": [],
   "destaques": [
-   972995,
    391403,
    998661,
    1021187,
@@ -18,7 +17,8 @@
    1021323,
    1021305,
    1021317,
-   1021411
+   1021411,
+   1021065
   ],
   "lancamentos": [
    1021411,
@@ -277,29 +277,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Fate%2FExtra%20Record%20trailer"
-  },
-  "972995": {
-   "id": 972995,
-   "name": "Grand Theft Auto VI",
-   "released": "2026-11-19",
-   "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-   "rating": 3.96,
-   "metacritic": null,
-   "platforms": [
-    "playstation",
-    "xbox"
-   ],
-   "genres": [
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "PlayStation",
-     "url": "https://store.playstation.com/en-ca/product/EP1004-PPSA01547_00-GTAVIULTIMATE001"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Grand%20Theft%20Auto%20VI%20trailer"
   },
   "973539": {
    "id": 973539,
@@ -738,6 +715,29 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Silver%20Palace%20trailer"
+  },
+  "1021065": {
+   "id": 1021065,
+   "name": "少女三国志",
+   "released": "2026-11-26",
+   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5000500/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
   },
   "1021110": {
    "id": 1021110,
@@ -1287,14 +1287,14 @@
   },
   {
    "store": "Steam",
-   "id": 2322010,
-   "name": "God of War Ragnarök",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-   "discount": 40,
+   "id": 2215430,
+   "name": "Ghost of Tsushima DIRECTOR'S CUT",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "discount": 50,
    "original": 24990,
-   "final": 14994,
+   "final": 12495,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2322010"
+   "url": "https://store.steampowered.com/app/2215430"
   },
   {
    "store": "Steam",
@@ -1333,63 +1333,43 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 4312310,
-   "name": "Infinite Game Cartridge Collection - Underground Digger",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312310/f3ea4db6506feecae284f38f5fa45ca7d3edf3d8/header.jpg?t=1797678912",
+   "id": 5634320,
+   "name": "小马",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634320/00ff7777687d30d8ca3249191be5b338a16b5733/header.jpg?t=1797764418",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4312310"
+   "url": "https://store.steampowered.com/app/5634320"
   },
   {
    "store": "Steam",
-   "id": 3870940,
-   "name": "VOICES LIE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870940/3eb2ae2c30ee5326955b9496aa93a4eb36e1f27a/header.jpg?t=1797680440",
+   "id": 5676100,
+   "name": "Crownibble",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676100/61bd2e13c7cd62e83cd528990d98edec5def10cd/header.jpg?t=1797758373",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3870940"
+   "url": "https://store.steampowered.com/app/5676100"
   },
   {
    "store": "Steam",
-   "id": 5024160,
-   "name": "Wonils Auto Sound Router",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/48d62b8e81a4d8cf001b420eb9ba82b7b31ac283/header.jpg?t=1797671429",
+   "id": 4781090,
+   "name": "Friction",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1797709630",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5024160"
+   "url": "https://store.steampowered.com/app/4781090"
   },
   {
    "store": "Steam",
-   "id": 5561930,
-   "name": "General",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/5541eeffe38f109afe7b171eef7a0e94d999075a/header.jpg?t=1797679392",
+   "id": 5405790,
+   "name": "Charon's Corner",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405790/27f5c9f5c7914ecf7d77c6a92659ffbee37119d7/header.jpg?t=1797707400",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5561930"
-  },
-  {
-   "store": "Steam",
-   "id": 5641330,
-   "name": "Nobunaga Arena",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1797666410",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5641330"
-  },
-  {
-   "store": "Steam",
-   "id": 5149130,
-   "name": "Whispers from Below",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/header.jpg?t=1797643547",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5149130"
+   "url": "https://store.steampowered.com/app/5405790"
   },
   {
    "store": "Steam",
@@ -1420,26 +1400,6 @@
    "original": 0,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/3934500"
-  },
-  {
-   "store": "Steam",
-   "id": 5527920,
-   "name": "我们的大学：求学生涯 Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527920/fe84cbec1fb18fa1b86a15543164487dc8223570/header.jpg?t=1797598140",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5527920"
-  },
-  {
-   "store": "Steam",
-   "id": 5673600,
-   "name": "1,000,000 Zombies",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/3f28503a791045cd92b281936d8f2cd3ed5f4976/header.jpg?t=1797686458",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5673600"
   },
   {
    "store": "Steam",
@@ -1490,6 +1450,26 @@
    "original": 0,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/3778460"
+  },
+  {
+   "store": "Steam",
+   "id": 5636750,
+   "name": "Learn Japanese_Green Method_01 Nouns",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636750/6fe64318c8541be9805a8880a537a97957447530/header.jpg?t=1797018305",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5636750"
+  },
+  {
+   "store": "Steam",
+   "id": 5423040,
+   "name": "Ashes of the Swarm",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423040/f3254507fad4cf8d82c151a018da4b9c3de12cdf/header.jpg?t=1796945630",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5423040"
   }
  ]
 }
