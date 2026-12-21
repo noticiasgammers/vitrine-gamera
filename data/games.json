@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T15:01:55.642Z",
- "today": "2026-12-20",
+ "updated": "2026-12-21T18:35:41.501Z",
+ "today": "2026-12-21",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -10,13 +10,13 @@
    1019798,
    1021313,
    1012187,
+   1021323,
+   1021305,
+   1021317,
    1021110,
    1021121,
    1021120,
    1021111,
-   1021323,
-   1021305,
-   1021317,
    1021411,
    1021065
   ],
@@ -26,8 +26,8 @@
    1019798,
    1021410,
    391403,
-   1021326,
    1021383,
+   1021326,
    1021325,
    1021323,
    1021324,
@@ -1243,6 +1243,17 @@
   },
   {
    "store": "Steam",
+   "id": 1172620,
+   "name": "Sea of Thieves: 2026 Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+   "discount": 75,
+   "original": 10999,
+   "final": 2749,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1172620"
+  },
+  {
+   "store": "Steam",
    "id": 1091500,
    "name": "Cyberpunk 2077",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -1298,17 +1309,6 @@
   },
   {
    "store": "Steam",
-   "id": 1245620,
-   "name": "ELDEN RING",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "discount": 35,
-   "original": 27450,
-   "final": 17842,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1245620"
-  },
-  {
-   "store": "Steam",
    "id": 1086940,
    "name": "Baldur's Gate 3",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
@@ -1320,156 +1320,116 @@
   },
   {
    "store": "Steam",
-   "id": 2358720,
-   "name": "Black Myth: Wukong",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-   "discount": 30,
-   "original": 22999,
-   "final": 16099,
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "discount": 35,
+   "original": 27450,
+   "final": 17842,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2358720"
+   "url": "https://store.steampowered.com/app/1245620"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5634320,
-   "name": "小马",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634320/00ff7777687d30d8ca3249191be5b338a16b5733/header.jpg?t=1797764418",
+   "id": 5122240,
+   "name": "Aveos",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122240/d7a76814df4bb79c45cd0e665cb573a3011cd089/header.jpg?t=1797869901",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5634320"
+   "url": "https://store.steampowered.com/app/5122240"
   },
   {
    "store": "Steam",
-   "id": 5676100,
-   "name": "Crownibble",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676100/61bd2e13c7cd62e83cd528990d98edec5def10cd/header.jpg?t=1797758373",
+   "id": 5539860,
+   "name": "Ascenfell",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539860/9c86555828bf681c9eb632f831759f84f91f83c7/header.jpg?t=1797871450",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5676100"
+   "url": "https://store.steampowered.com/app/5539860"
   },
   {
    "store": "Steam",
-   "id": 4781090,
-   "name": "Friction",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1797709630",
+   "id": 5030690,
+   "name": "Crooked Crumbs",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/2fcb376ddf705329f55aa79167c650b8505d1cc5/header.jpg?t=1797868076",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4781090"
+   "url": "https://store.steampowered.com/app/5030690"
   },
   {
    "store": "Steam",
-   "id": 5405790,
-   "name": "Charon's Corner",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405790/27f5c9f5c7914ecf7d77c6a92659ffbee37119d7/header.jpg?t=1797707400",
+   "id": 2079620,
+   "name": "The Chronicles of Myrtana: Archolos — Hardcore Mode",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/ea89a33adb32332ce03534484ebb8fd135d1b3de/header.jpg?t=1797862652",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5405790"
+   "url": "https://store.steampowered.com/app/2079620"
   },
   {
    "store": "Steam",
-   "id": 4148090,
-   "name": "SpaceRabbit",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4148090/67b3600a3c4d6b09a755a8868284b8f3f77d8d8b/header.jpg?t=1797609413",
+   "id": 5076310,
+   "name": "Cry Wolf",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/351a159cf8ba4443186e069392d52da7a441f5ba/header.jpg?t=1797858438",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4148090"
+   "url": "https://store.steampowered.com/app/5076310"
   },
   {
    "store": "Steam",
-   "id": 5638320,
-   "name": "ぬいぐるみスラッシュ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638320/673166d08e3f7654506c4e654f13367f2d96c691/header.jpg?t=1797391135",
+   "id": 5260790,
+   "name": "Sendokai Champions: Rising Senkun",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/b7ee870d8dcd4b828d2ee6662578185f9027da82/header.jpg?t=1797859378",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5638320"
+   "url": "https://store.steampowered.com/app/5260790"
   },
   {
    "store": "Steam",
-   "id": 3934500,
-   "name": "Spheromania",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934500/09465303eb7316cbf20b058eba050314fce68444/header.jpg?t=1797501471",
+   "id": 5803990,
+   "name": "Checking it TWICE",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803990/ef2c5c016a0ee4e11696b3227f7974071402555f/header.jpg?t=1797001243",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3934500"
+   "url": "https://store.steampowered.com/app/5803990"
   },
   {
    "store": "Steam",
-   "id": 3658350,
-   "name": "Music Studio Tycoon",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/189094f0388c4fe7e0d6a827e66bce21ba86b8fa/header.jpg?t=1797369498",
+   "id": 5230250,
+   "name": "There Is Eternal War Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230250/00769198b657da0c147a54e94fa946949a55f65a/header.jpg?t=1797875893",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3658350"
+   "url": "https://store.steampowered.com/app/5230250"
   },
   {
    "store": "Steam",
-   "id": 5663290,
-   "name": "GymVally",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/0b18fa7443374c0736ec9e738426909d7469d251/header.jpg?t=1797374171",
+   "id": 5391600,
+   "name": "IdleBound - 2D Idle MMORPG",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391600/5e0490f9da5703da679448f7b3cb11ab82ef5657/header.jpg?t=1796962024",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5663290"
+   "url": "https://store.steampowered.com/app/5391600"
   },
   {
    "store": "Steam",
-   "id": 5862810,
-   "name": "Glitchhunter Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5862810/41546039cc4adfb65613fc9d13d90d2d39ae8ffb/header.jpg?t=1797420741",
+   "id": 5663610,
+   "name": "World War II TCG",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663610/e4200332fde918faba31f2b52e75d33e72faaf1e/header.jpg?t=1797497029",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5862810"
-  },
-  {
-   "store": "Steam",
-   "id": 5821360,
-   "name": "Planet Forge Soundtrack",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821360/aae25849e755289ade2da0c94af0c031f5fc8043/header.jpg?t=1797022903",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5821360"
-  },
-  {
-   "store": "Steam",
-   "id": 3778460,
-   "name": "Bastion Chess",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3778460/5b4aaebe699482da1e39302b89d905ce24fe3f4b/header.jpg?t=1797571869",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3778460"
-  },
-  {
-   "store": "Steam",
-   "id": 5636750,
-   "name": "Learn Japanese_Green Method_01 Nouns",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636750/6fe64318c8541be9805a8880a537a97957447530/header.jpg?t=1797018305",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5636750"
-  },
-  {
-   "store": "Steam",
-   "id": 5423040,
-   "name": "Ashes of the Swarm",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423040/f3254507fad4cf8d82c151a018da4b9c3de12cdf/header.jpg?t=1796945630",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5423040"
+   "url": "https://store.steampowered.com/app/5663610"
   }
  ]
 }
