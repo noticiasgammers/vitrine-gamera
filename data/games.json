@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T18:35:41.501Z",
- "today": "2026-12-21",
+ "updated": "2026-12-22T16:29:12.250Z",
+ "today": "2026-12-22",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -18,9 +18,10 @@
    1021120,
    1021111,
    1021411,
-   1021065
+   1021445
   ],
   "lancamentos": [
+   1021445,
    1021411,
    1012187,
    1019798,
@@ -32,10 +33,7 @@
    1021323,
    1021324,
    1021322,
-   1021321,
-   1021320,
-   1021319,
-   1021318
+   1021321
   ],
   "proximos": [
    490430,
@@ -716,29 +714,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Silver%20Palace%20trailer"
   },
-  "1021065": {
-   "id": 1021065,
-   "name": "少女三国志",
-   "released": "2026-11-26",
-   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5000500/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
-  },
   "1021110": {
    "id": 1021110,
    "name": "Backrooms: The Forgotten Ones",
@@ -942,75 +917,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=King's%20Haven%20trailer"
-  },
-  "1021318": {
-   "id": 1021318,
-   "name": "The Cardian - Light the Shrines",
-   "released": "2026-12-07",
-   "image": "https://media.rawg.io/media/screenshots/449/44971a2c5ad38118e246308993c86aa0.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4838650/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Cardian%20-%20Light%20the%20Shrines%20trailer"
-  },
-  "1021319": {
-   "id": 1021319,
-   "name": "Tower Defence",
-   "released": "2026-12-07",
-   "image": "https://media.rawg.io/media/screenshots/81f/81f11b6faaa28fe544b0b03bfe8bac97.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5624540/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Tower%20Defence%20trailer"
-  },
-  "1021320": {
-   "id": 1021320,
-   "name": "Sort The Mons",
-   "released": "2026-12-07",
-   "image": "https://media.rawg.io/media/screenshots/1d9/1d9af4b057f94379028d64ad65930a73.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5008360/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20The%20Mons%20trailer"
   },
   "1021321": {
    "id": 1021321,
@@ -1216,6 +1122,28 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20the%20Beavers%20trailer"
+  },
+  "1021445": {
+   "id": 1021445,
+   "name": "Webcam Studio",
+   "released": "2026-12-18",
+   "image": "https://media.rawg.io/media/screenshots/219/219bad1c2a72254cf6b3ea5ebe3a665c.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Simulation"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/3807640/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Webcam%20Studio%20trailer"
   }
  },
  "deals": [
@@ -1254,6 +1182,17 @@
   },
   {
    "store": "Steam",
+   "id": 1326470,
+   "name": "Sons Of The Forest",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "discount": 73,
+   "original": 8899,
+   "final": 2402,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1326470"
+  },
+  {
+   "store": "Steam",
    "id": 1091500,
    "name": "Cyberpunk 2077",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -1262,17 +1201,6 @@
    "final": 5997,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1091500"
-  },
-  {
-   "store": "Steam",
-   "id": 3240220,
-   "name": "Grand Theft Auto V Enhanced",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "discount": 50,
-   "original": 14990,
-   "final": 7495,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3240220"
   },
   {
    "store": "Steam",
@@ -1298,14 +1226,14 @@
   },
   {
    "store": "Steam",
-   "id": 2215430,
-   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "discount": 50,
-   "original": 24990,
-   "final": 12495,
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "discount": 35,
+   "original": 27450,
+   "final": 17842,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2215430"
+   "url": "https://store.steampowered.com/app/1245620"
   },
   {
    "store": "Steam",
@@ -1320,116 +1248,66 @@
   },
   {
    "store": "Steam",
-   "id": 1245620,
-   "name": "ELDEN RING",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "discount": 35,
-   "original": 27450,
-   "final": 17842,
+   "id": 2483190,
+   "name": "Forza Horizon 6",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+   "discount": 25,
+   "original": 29900,
+   "final": 22425,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1245620"
+   "url": "https://store.steampowered.com/app/2483190"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5122240,
-   "name": "Aveos",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122240/d7a76814df4bb79c45cd0e665cb573a3011cd089/header.jpg?t=1797869901",
+   "id": 5049100,
+   "name": "Mary, and Xmas... -メアリー・アンド・クリスマス-",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049100/737f12b3f940f1f5267a025398f1801de3c1d143/header.jpg?t=1797951646",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5122240"
+   "url": "https://store.steampowered.com/app/5049100"
   },
   {
    "store": "Steam",
-   "id": 5539860,
-   "name": "Ascenfell",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539860/9c86555828bf681c9eb632f831759f84f91f83c7/header.jpg?t=1797871450",
+   "id": 5565910,
+   "name": "Mini Shipping",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/edbfe5daacbaa064fe156d5a103967b2a1149c06/header.jpg?t=1796876663",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5539860"
+   "url": "https://store.steampowered.com/app/5565910"
   },
   {
    "store": "Steam",
-   "id": 5030690,
-   "name": "Crooked Crumbs",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/2fcb376ddf705329f55aa79167c650b8505d1cc5/header.jpg?t=1797868076",
+   "id": 5551370,
+   "name": "Sacred Details",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1797107912",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5030690"
+   "url": "https://store.steampowered.com/app/5551370"
   },
   {
    "store": "Steam",
-   "id": 2079620,
-   "name": "The Chronicles of Myrtana: Archolos — Hardcore Mode",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/ea89a33adb32332ce03534484ebb8fd135d1b3de/header.jpg?t=1797862652",
+   "id": 3673110,
+   "name": "FUNROOMS",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/20a0ddce23636046ea0ce2c214f98ddec5f2aa9b/header.jpg?t=1797946368",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2079620"
+   "url": "https://store.steampowered.com/app/3673110"
   },
   {
    "store": "Steam",
-   "id": 5076310,
-   "name": "Cry Wolf",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/351a159cf8ba4443186e069392d52da7a441f5ba/header.jpg?t=1797858438",
+   "id": 5623930,
+   "name": "POTUS Election Sim - The Margin",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623930/0961ba04966908f9bd623751a0850b2a704e1248/header.jpg?t=1795539060",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5076310"
-  },
-  {
-   "store": "Steam",
-   "id": 5260790,
-   "name": "Sendokai Champions: Rising Senkun",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/b7ee870d8dcd4b828d2ee6662578185f9027da82/header.jpg?t=1797859378",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5260790"
-  },
-  {
-   "store": "Steam",
-   "id": 5803990,
-   "name": "Checking it TWICE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803990/ef2c5c016a0ee4e11696b3227f7974071402555f/header.jpg?t=1797001243",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5803990"
-  },
-  {
-   "store": "Steam",
-   "id": 5230250,
-   "name": "There Is Eternal War Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230250/00769198b657da0c147a54e94fa946949a55f65a/header.jpg?t=1797875893",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5230250"
-  },
-  {
-   "store": "Steam",
-   "id": 5391600,
-   "name": "IdleBound - 2D Idle MMORPG",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391600/5e0490f9da5703da679448f7b3cb11ab82ef5657/header.jpg?t=1796962024",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5391600"
-  },
-  {
-   "store": "Steam",
-   "id": 5663610,
-   "name": "World War II TCG",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663610/e4200332fde918faba31f2b52e75d33e72faaf1e/header.jpg?t=1797497029",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5663610"
+   "url": "https://store.steampowered.com/app/5623930"
   }
  ]
 }
