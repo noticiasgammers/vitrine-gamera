@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T16:29:12.250Z",
- "today": "2026-12-22",
+ "updated": "2026-12-23T16:16:21.490Z",
+ "today": "2026-12-23",
  "sections": {
   "hoje": [],
   "destaques": [
    391403,
    998661,
-   1021187,
    1019798,
+   1021187,
    1021313,
    1012187,
    1021323,
@@ -31,9 +31,7 @@
    1021326,
    1021325,
    1021323,
-   1021324,
-   1021322,
-   1021321
+   1021324
   ],
   "proximos": [
    490430,
@@ -918,51 +916,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=King's%20Haven%20trailer"
   },
-  "1021321": {
-   "id": 1021321,
-   "name": "Rule of Iron: Dark Age",
-   "released": "2026-12-08",
-   "image": "https://media.rawg.io/media/screenshots/8b5/8b5925f8405686acbb39c83e8af150a2.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4010050/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Rule%20of%20Iron%3A%20Dark%20Age%20trailer"
-  },
-  "1021322": {
-   "id": 1021322,
-   "name": "Casual Sokoban Pack",
-   "released": "2026-12-08",
-   "image": "https://media.rawg.io/media/screenshots/651/651134b131bac71ab46c6e5031103a3c.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5480350/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Casual%20Sokoban%20Pack%20trailer"
-  },
   "1021323": {
    "id": 1021323,
    "name": "Drillbot Delver",
@@ -1171,28 +1124,6 @@
   },
   {
    "store": "Steam",
-   "id": 1172620,
-   "name": "Sea of Thieves: 2026 Edition",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-   "discount": 75,
-   "original": 10999,
-   "final": 2749,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1172620"
-  },
-  {
-   "store": "Steam",
-   "id": 1326470,
-   "name": "Sons Of The Forest",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "discount": 73,
-   "original": 8899,
-   "final": 2402,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1326470"
-  },
-  {
-   "store": "Steam",
    "id": 1091500,
    "name": "Cyberpunk 2077",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -1201,6 +1132,17 @@
    "final": 5997,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1091500"
+  },
+  {
+   "store": "Steam",
+   "id": 1817070,
+   "name": "Marvel’s Spider-Man Remastered",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+   "discount": 60,
+   "original": 24990,
+   "final": 9996,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1817070"
   },
   {
    "store": "Steam",
@@ -1215,25 +1157,25 @@
   },
   {
    "store": "Steam",
-   "id": 814380,
-   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "id": 3240220,
+   "name": "Grand Theft Auto V Enhanced",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "discount": 50,
-   "original": 27400,
-   "final": 13700,
+   "original": 14990,
+   "final": 7495,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/814380"
+   "url": "https://store.steampowered.com/app/3240220"
   },
   {
    "store": "Steam",
-   "id": 1245620,
-   "name": "ELDEN RING",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "discount": 35,
-   "original": 27450,
-   "final": 17842,
+   "id": 3764200,
+   "name": "Resident Evil Requiem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+   "discount": 43,
+   "original": 29900,
+   "final": 17043,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1245620"
+   "url": "https://store.steampowered.com/app/3764200"
   },
   {
    "store": "Steam",
@@ -1248,66 +1190,147 @@
   },
   {
    "store": "Steam",
-   "id": 2483190,
-   "name": "Forza Horizon 6",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-   "discount": 25,
-   "original": 29900,
-   "final": 22425,
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "discount": 35,
+   "original": 27450,
+   "final": 17842,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2483190"
+   "url": "https://store.steampowered.com/app/1245620"
+  },
+  {
+   "store": "Steam",
+   "id": 1030300,
+   "name": "Hollow Knight: Silksong",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+   "discount": 25,
+   "original": 5999,
+   "final": 4499,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1030300"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5049100,
-   "name": "Mary, and Xmas... -メアリー・アンド・クリスマス-",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049100/737f12b3f940f1f5267a025398f1801de3c1d143/header.jpg?t=1797951646",
+   "id": 5656570,
+   "name": "T-Shot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656570/b8353c2992ab8b5325967208e916b25c6a37dd1f/header.jpg?t=1798039636",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5049100"
+   "url": "https://store.steampowered.com/app/5656570"
   },
   {
    "store": "Steam",
-   "id": 5565910,
-   "name": "Mini Shipping",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/edbfe5daacbaa064fe156d5a103967b2a1149c06/header.jpg?t=1796876663",
+   "id": 4969020,
+   "name": "raythm",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969020/af3a6b523de15296926c56c09b34f65193400dd7/header.jpg?t=1798037449",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5565910"
+   "url": "https://store.steampowered.com/app/4969020"
   },
   {
    "store": "Steam",
-   "id": 5551370,
-   "name": "Sacred Details",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1797107912",
+   "id": 5696360,
+   "name": "ROLLKEEPER",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696360/9cb5c2b4973db80ed6890e54d387a044b068ead6/header.jpg?t=1797860543",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5551370"
+   "url": "https://store.steampowered.com/app/5696360"
   },
   {
    "store": "Steam",
-   "id": 3673110,
-   "name": "FUNROOMS",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/20a0ddce23636046ea0ce2c214f98ddec5f2aa9b/header.jpg?t=1797946368",
+   "id": 3907570,
+   "name": "Silent Authority: Blood & Bourbon",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/45b54c22d615c6348720f1804a888a36be6f1812/header.jpg?t=1798042225",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3673110"
+   "url": "https://store.steampowered.com/app/3907570"
   },
   {
    "store": "Steam",
-   "id": 5623930,
-   "name": "POTUS Election Sim - The Margin",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623930/0961ba04966908f9bd623751a0850b2a704e1248/header.jpg?t=1795539060",
+   "id": 5630570,
+   "name": "Cherry — A Desktop Cat",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/04e5e01a0cf6d07e8a16abf69d804e5892035b8b/header.jpg?t=1797894221",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5623930"
+   "url": "https://store.steampowered.com/app/5630570"
+  },
+  {
+   "store": "Steam",
+   "id": 5717110,
+   "name": "DELO №17",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e4f04a874a69d1fce9087cf71c8c4afff238812c/header.jpg?t=1797959812",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5717110"
+  },
+  {
+   "store": "Steam",
+   "id": 5673950,
+   "name": "Ho Ho Oh No!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/f25414cbdd9d23b723a36d5b74e8d70a79ec91f7/header.jpg?t=1797445514",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5673950"
+  },
+  {
+   "store": "Steam",
+   "id": 5640070,
+   "name": "Rafters",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640070/c1e5fb148047f4b89ea11ff2eee708b702d509e9/header.jpg?t=1798031489",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5640070"
+  },
+  {
+   "store": "Steam",
+   "id": 5880660,
+   "name": "OverlayBoard - Daily Flow",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880660/dc5b0c2356e56e28852112a73167b20cada04f5f/header.jpg?t=1797876681",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5880660"
+  },
+  {
+   "store": "Steam",
+   "id": 5838740,
+   "name": "Scawy Game - Kenguin’s Cwistmas",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838740/1332cc34fdf3638492b694dfb9d1ab0db99c8b12/header.jpg?t=1797886392",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5838740"
+  },
+  {
+   "store": "Steam",
+   "id": 5518400,
+   "name": "A Game About Digging For Worms",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1797426281",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5518400"
+  },
+  {
+   "store": "Steam",
+   "id": 5304870,
+   "name": "A Little Perspective",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/5281270f853da24a2b426bffc09b3b869804ff7a/header.jpg?t=1797099670",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5304870"
   }
  ]
 }
