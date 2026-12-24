@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T16:16:21.490Z",
- "today": "2026-12-23",
+ "updated": "2026-12-24T16:06:42.642Z",
+ "today": "2026-12-24",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -29,9 +29,7 @@
    391403,
    1021383,
    1021326,
-   1021325,
-   1021323,
-   1021324
+   1021325
   ],
   "proximos": [
    490430,
@@ -49,11 +47,11 @@
   "android": [
    1009246,
    1004657,
+   1019798,
    1015854,
    1015390,
    1016080,
    1016313,
-   1019798,
    1011216,
    1016362,
    1016077,
@@ -153,7 +151,7 @@
    "name": "Path of Exile 2",
    "released": "2026-12-11",
    "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
-   "rating": 3.57,
+   "rating": 3.58,
    "metacritic": null,
    "platforms": [
     "pc"
@@ -645,9 +643,14 @@
    "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
    "rating": null,
    "metacritic": null,
-   "platforms": [],
+   "platforms": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
    "genres": [
-    "Action"
+    "Indie",
+    "Adventure"
    ],
    "stores": [
     {
@@ -939,29 +942,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Drillbot%20Delver%20trailer"
   },
-  "1021324": {
-   "id": 1021324,
-   "name": "We Need More Nails",
-   "released": "2026-12-09",
-   "image": "https://media.rawg.io/media/screenshots/b10/b10471e7c79b2ed19d8b2e5b2af78887.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4247170/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=We%20Need%20More%20Nails%20trailer"
-  },
   "1021325": {
    "id": 1021325,
    "name": "Frogball",
@@ -1170,7 +1150,7 @@
    "store": "Steam",
    "id": 3764200,
    "name": "Resident Evil Requiem",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "discount": 43,
    "original": 29900,
    "final": 17043,
@@ -1214,123 +1194,133 @@
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5656570,
-   "name": "T-Shot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656570/b8353c2992ab8b5325967208e916b25c6a37dd1f/header.jpg?t=1798039636",
+   "id": 5797700,
+   "name": "Sigil Wright",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/5c1dc2aa5749598d03e8e31e57890be167012c15/header.jpg?t=1798126260",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5656570"
+   "url": "https://store.steampowered.com/app/5797700"
   },
   {
    "store": "Steam",
-   "id": 4969020,
-   "name": "raythm",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969020/af3a6b523de15296926c56c09b34f65193400dd7/header.jpg?t=1798037449",
+   "id": 5621850,
+   "name": "Bubble Boom 2000",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621850/f9610f05a2c7d46ef61162c7cd6298b321e7648d/header.jpg?t=1798120810",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4969020"
+   "url": "https://store.steampowered.com/app/5621850"
   },
   {
    "store": "Steam",
-   "id": 5696360,
-   "name": "ROLLKEEPER",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696360/9cb5c2b4973db80ed6890e54d387a044b068ead6/header.jpg?t=1797860543",
+   "id": 3987140,
+   "name": "LOOPR",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3987140/0262c652d9113e9a33c7af67c1700a8473276663/header.jpg?t=1798115039",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5696360"
+   "url": "https://store.steampowered.com/app/3987140"
   },
   {
    "store": "Steam",
-   "id": 3907570,
-   "name": "Silent Authority: Blood & Bourbon",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/45b54c22d615c6348720f1804a888a36be6f1812/header.jpg?t=1798042225",
+   "id": 5187420,
+   "name": "Merge The Kitty",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/6e28600065c7c19338c12bde073074913b8af8f2/header.jpg?t=1798112029",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3907570"
+   "url": "https://store.steampowered.com/app/5187420"
   },
   {
    "store": "Steam",
-   "id": 5630570,
-   "name": "Cherry — A Desktop Cat",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/04e5e01a0cf6d07e8a16abf69d804e5892035b8b/header.jpg?t=1797894221",
+   "id": 5509360,
+   "name": "BTR Eclipse",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509360/0efa13bc9f4bf08220cd85d3c8eb1b6e52883db7/header.jpg?t=1798110530",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5630570"
+   "url": "https://store.steampowered.com/app/5509360"
   },
   {
    "store": "Steam",
-   "id": 5717110,
-   "name": "DELO №17",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e4f04a874a69d1fce9087cf71c8c4afff238812c/header.jpg?t=1797959812",
+   "id": 5740470,
+   "name": "MineAxis",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740470/bf28b620162dc218da5d911c7bf65cd3aef84f50/header.jpg?t=1798109024",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5717110"
+   "url": "https://store.steampowered.com/app/5740470"
   },
   {
    "store": "Steam",
-   "id": 5673950,
-   "name": "Ho Ho Oh No!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/f25414cbdd9d23b723a36d5b74e8d70a79ec91f7/header.jpg?t=1797445514",
+   "id": 5689860,
+   "name": "Combat Groupe:Man-to-Man tactics - Normandy'44 Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689860/d8a8cc5f845db0f580cb2c64fcdf1cd4d18a7bb4/header.jpg?t=1796912296",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5673950"
+   "url": "https://store.steampowered.com/app/5689860"
   },
   {
    "store": "Steam",
-   "id": 5640070,
-   "name": "Rafters",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640070/c1e5fb148047f4b89ea11ff2eee708b702d509e9/header.jpg?t=1798031489",
+   "id": 5684430,
+   "name": "DeskBud",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684430/b59612e85d755a0a40f09a2a12e5781f95955ed2/header.jpg?t=1797411037",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5640070"
+   "url": "https://store.steampowered.com/app/5684430"
   },
   {
    "store": "Steam",
-   "id": 5880660,
-   "name": "OverlayBoard - Daily Flow",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5880660/dc5b0c2356e56e28852112a73167b20cada04f5f/header.jpg?t=1797876681",
+   "id": 5194380,
+   "name": "FLATBED",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/0d1183eace3ca01b002973f88cde4de7299c05d1/header.jpg?t=1797780114",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5880660"
+   "url": "https://store.steampowered.com/app/5194380"
   },
   {
    "store": "Steam",
-   "id": 5838740,
-   "name": "Scawy Game - Kenguin’s Cwistmas",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838740/1332cc34fdf3638492b694dfb9d1ab0db99c8b12/header.jpg?t=1797886392",
+   "id": 5319540,
+   "name": "Sweet Hanfu",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319540/49e6c7057bf330c109e795157b2d4750d276abc1/header.jpg?t=1790798140",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5838740"
+   "url": "https://store.steampowered.com/app/5319540"
   },
   {
    "store": "Steam",
-   "id": 5518400,
-   "name": "A Game About Digging For Worms",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1797426281",
+   "id": 5033500,
+   "name": "SPINDRIVE",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033500/7c6dfb4af455ed781d64ee372d01a53a81f5f1a6/header.jpg?t=1797780993",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5518400"
+   "url": "https://store.steampowered.com/app/5033500"
   },
   {
    "store": "Steam",
-   "id": 5304870,
-   "name": "A Little Perspective",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/5281270f853da24a2b426bffc09b3b869804ff7a/header.jpg?t=1797099670",
+   "id": 5685340,
+   "name": "CVLS: Cosmic Vessel Launch Simulator",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/726eeb432d32c2fd0e69e06f89bcccb74910c575/header.jpg?t=1797638559",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5304870"
+   "url": "https://store.steampowered.com/app/5685340"
+  },
+  {
+   "store": "Steam",
+   "id": 5790320,
+   "name": "Crytter Crawlers Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790320/f1a745c8a18c73ddbdd607f313091919441c8ee7/header.jpg?t=1797836626",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5790320"
   }
  ]
 }
