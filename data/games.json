@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T16:06:42.642Z",
- "today": "2026-12-24",
+ "updated": "2026-12-25T16:12:59.338Z",
+ "today": "2026-12-25",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -11,14 +11,14 @@
    1021313,
    1012187,
    1021323,
-   1021305,
    1021317,
    1021110,
    1021121,
    1021120,
    1021111,
    1021411,
-   1021445
+   1021445,
+   1021065
   ],
   "lancamentos": [
    1021445,
@@ -26,10 +26,7 @@
    1012187,
    1019798,
    1021410,
-   391403,
-   1021383,
-   1021326,
-   1021325
+   391403
   ],
   "proximos": [
    490430,
@@ -715,6 +712,29 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Silver%20Palace%20trailer"
   },
+  "1021065": {
+   "id": 1021065,
+   "name": "少女三国志",
+   "released": "2026-11-26",
+   "image": "https://media.rawg.io/media/screenshots/27f/27f3511444bfd08f177b7c2e74c68a69.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5000500/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%B0%91%E5%A5%B3%E4%B8%89%E5%9B%BD%E5%BF%97%20trailer"
+  },
   "1021110": {
    "id": 1021110,
    "name": "Backrooms: The Forgotten Ones",
@@ -850,29 +870,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Am%20I%20Nima%20trailer"
   },
-  "1021305": {
-   "id": 1021305,
-   "name": "Baseballball",
-   "released": "2026-11-24",
-   "image": "https://media.rawg.io/media/screenshots/254/2546aff76d83ab53c21644405560e4ce.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5428150/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Baseballball%20trailer"
-  },
   "1021313": {
    "id": 1021313,
    "name": "Glyphwild",
@@ -941,74 +938,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Drillbot%20Delver%20trailer"
-  },
-  "1021325": {
-   "id": 1021325,
-   "name": "Frogball",
-   "released": "2026-12-10",
-   "image": "https://media.rawg.io/media/screenshots/5d8/5d8e2d87d83cd4913990f0644e0a8d9b.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5319740/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Frogball%20trailer"
-  },
-  "1021326": {
-   "id": 1021326,
-   "name": "Embrasure",
-   "released": "2026-12-10",
-   "image": "https://media.rawg.io/media/screenshots/f59/f5915335ba83ad1a32b1cc183b82090d.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Simulation"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/2587970/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Embrasure%20trailer"
-  },
-  "1021383": {
-   "id": 1021383,
-   "name": "Sink My Heart",
-   "released": "2026-12-10",
-   "image": "https://media.rawg.io/media/screenshots/da4/da4022a8d35c0daff9058f55e06aa15b.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5611890/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Sink%20My%20Heart%20trailer"
   },
   "1021410": {
    "id": 1021410,
@@ -1148,6 +1077,17 @@
   },
   {
    "store": "Steam",
+   "id": 814380,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "discount": 50,
+   "original": 27400,
+   "final": 13700,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/814380"
+  },
+  {
+   "store": "Steam",
    "id": 3764200,
    "name": "Resident Evil Requiem",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
@@ -1156,17 +1096,6 @@
    "final": 17043,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/3764200"
-  },
-  {
-   "store": "Steam",
-   "id": 1086940,
-   "name": "Baldur's Gate 3",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "discount": 35,
-   "original": 19999,
-   "final": 12999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1086940"
   },
   {
    "store": "Steam",
@@ -1181,146 +1110,136 @@
   },
   {
    "store": "Steam",
-   "id": 1030300,
-   "name": "Hollow Knight: Silksong",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-   "discount": 25,
-   "original": 5999,
-   "final": 4499,
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "discount": 35,
+   "original": 19999,
+   "final": 12999,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1030300"
+   "url": "https://store.steampowered.com/app/1086940"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5797700,
-   "name": "Sigil Wright",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/5c1dc2aa5749598d03e8e31e57890be167012c15/header.jpg?t=1798126260",
+   "id": 5774740,
+   "name": "DiceTop: Virtual Tabletop Dice Roller",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774740/d3bb17514d2cebc16642390c432a91d83d7e9862/header.jpg?t=1798210959",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5797700"
+   "url": "https://store.steampowered.com/app/5774740"
   },
   {
    "store": "Steam",
-   "id": 5621850,
-   "name": "Bubble Boom 2000",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621850/f9610f05a2c7d46ef61162c7cd6298b321e7648d/header.jpg?t=1798120810",
+   "id": 2955110,
+   "name": "Power Water Rangers",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955110/eed9b3d86daebcd3edaf8764bd7a165fda98fb39/header.jpg?t=1798198707",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5621850"
+   "url": "https://store.steampowered.com/app/2955110"
   },
   {
    "store": "Steam",
-   "id": 3987140,
-   "name": "LOOPR",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3987140/0262c652d9113e9a33c7af67c1700a8473276663/header.jpg?t=1798115039",
+   "id": 4908860,
+   "name": "Kanade Escape",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908860/02647427513cef09578975e4f9dcacbcb4dc286e/header.jpg?t=1797929326",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3987140"
+   "url": "https://store.steampowered.com/app/4908860"
   },
   {
    "store": "Steam",
-   "id": 5187420,
-   "name": "Merge The Kitty",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/6e28600065c7c19338c12bde073074913b8af8f2/header.jpg?t=1798112029",
+   "id": 4380220,
+   "name": "NULL",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4380220/3f24122e0d12716f2bd13b13247e4a1c209b7467/header.jpg?t=1798109556",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5187420"
+   "url": "https://store.steampowered.com/app/4380220"
   },
   {
    "store": "Steam",
-   "id": 5509360,
-   "name": "BTR Eclipse",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5509360/0efa13bc9f4bf08220cd85d3c8eb1b6e52883db7/header.jpg?t=1798110530",
+   "id": 5601650,
+   "name": "Saint Hallow",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601650/10207944363710e77c511904ce613e421b310eff/header.jpg?t=1797303844",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5509360"
+   "url": "https://store.steampowered.com/app/5601650"
   },
   {
    "store": "Steam",
-   "id": 5740470,
-   "name": "MineAxis",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740470/bf28b620162dc218da5d911c7bf65cd3aef84f50/header.jpg?t=1798109024",
+   "id": 3875930,
+   "name": "Lawless Streets",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875930/e1b2661b7a6c55d2858af2e06773f86b3407acd3/header.jpg?t=1797462960",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5740470"
+   "url": "https://store.steampowered.com/app/3875930"
   },
   {
    "store": "Steam",
-   "id": 5689860,
-   "name": "Combat Groupe:Man-to-Man tactics - Normandy'44 Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689860/d8a8cc5f845db0f580cb2c64fcdf1cd4d18a7bb4/header.jpg?t=1796912296",
+   "id": 5597080,
+   "name": "Method in the Witchness: Lucis Quest",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597080/33a52f9cb38feb19283bb59b63dabda2e60783b7/header.jpg?t=1798003755",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5689860"
+   "url": "https://store.steampowered.com/app/5597080"
   },
   {
    "store": "Steam",
-   "id": 5684430,
-   "name": "DeskBud",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684430/b59612e85d755a0a40f09a2a12e5781f95955ed2/header.jpg?t=1797411037",
+   "id": 4770630,
+   "name": "Shelf Preservation",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/4bfbf5533bbaa3b4099dcda29444a991d4a5304e/header.jpg?t=1797620181",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5684430"
+   "url": "https://store.steampowered.com/app/4770630"
   },
   {
    "store": "Steam",
-   "id": 5194380,
-   "name": "FLATBED",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/0d1183eace3ca01b002973f88cde4de7299c05d1/header.jpg?t=1797780114",
+   "id": 5639180,
+   "name": "Toys vs. Monsters",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639180/253e1bc0581d334a19b0fa6d02fffd8a32c2ca77/header.jpg?t=1795889782",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5194380"
+   "url": "https://store.steampowered.com/app/5639180"
   },
   {
    "store": "Steam",
-   "id": 5319540,
-   "name": "Sweet Hanfu",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319540/49e6c7057bf330c109e795157b2d4750d276abc1/header.jpg?t=1790798140",
+   "id": 5053720,
+   "name": "My Naughty Nun: Forbidden Confession",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053720/5818593c2d3e2b67ec15bb36651cd9083fe744be/header.jpg?t=1795857068",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5319540"
+   "url": "https://store.steampowered.com/app/5053720"
   },
   {
    "store": "Steam",
-   "id": 5033500,
-   "name": "SPINDRIVE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033500/7c6dfb4af455ed781d64ee372d01a53a81f5f1a6/header.jpg?t=1797780993",
+   "id": 4871060,
+   "name": "Murim Verc",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/448cdc1cbabf99d51bb095a2e162f74241fa2f1d/header.jpg?t=1797723201",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5033500"
+   "url": "https://store.steampowered.com/app/4871060"
   },
   {
    "store": "Steam",
-   "id": 5685340,
-   "name": "CVLS: Cosmic Vessel Launch Simulator",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/726eeb432d32c2fd0e69e06f89bcccb74910c575/header.jpg?t=1797638559",
+   "id": 5900020,
+   "name": "How To Goblin Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5900020/8021c3c0a2bcff19acb78cf396b86aa753b96d89/header.jpg?t=1797465243",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5685340"
-  },
-  {
-   "store": "Steam",
-   "id": 5790320,
-   "name": "Crytter Crawlers Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790320/f1a745c8a18c73ddbdd607f313091919441c8ee7/header.jpg?t=1797836626",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5790320"
+   "url": "https://store.steampowered.com/app/5900020"
   }
  ]
 }
