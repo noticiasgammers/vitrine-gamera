@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:30:38.493Z",
- "today": "2026-12-26",
+ "updated": "2026-12-27T15:50:51.816Z",
+ "today": "2026-12-27",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -8,17 +8,17 @@
    998661,
    1019798,
    1021187,
+   1021638,
+   1021635,
+   1021636,
    1021313,
-   1021537,
-   1012187,
-   1021323,
-   1021317,
-   1021110,
-   1021121,
-   1021120,
-   1021111,
-   1021411,
-   1021445
+   1021581,
+   1021628,
+   1021629,
+   1021590,
+   1021630,
+   1021612,
+   1021627
   ],
   "lancamentos": [
    1021513,
@@ -26,8 +26,7 @@
    1021445,
    1021411,
    1012187,
-   1019798,
-   1021410
+   1019798
   ],
   "proximos": [
    490430,
@@ -713,98 +712,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Silver%20Palace%20trailer"
   },
-  "1021110": {
-   "id": 1021110,
-   "name": "Backrooms: The Forgotten Ones",
-   "released": "2026-12-03",
-   "image": "https://media.rawg.io/media/screenshots/4df/4df80ddd565a80a7f18c95490cb9a924.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5361010/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Backrooms%3A%20The%20Forgotten%20Ones%20trailer"
-  },
-  "1021111": {
-   "id": 1021111,
-   "name": "Dead Exodus",
-   "released": "2026-12-01",
-   "image": "https://media.rawg.io/media/screenshots/df4/df44eeb050aef58d75b3c571c3b97eb2.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5367660/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Dead%20Exodus%20trailer"
-  },
-  "1021120": {
-   "id": 1021120,
-   "name": "徹底清掃",
-   "released": "2026-12-03",
-   "image": "https://media.rawg.io/media/screenshots/8df/8df780812a842df1cc5a8410db85c29f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5375250/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=%E5%BE%B9%E5%BA%95%E6%B8%85%E6%8E%83%20trailer"
-  },
-  "1021121": {
-   "id": 1021121,
-   "name": "GOLFNERD",
-   "released": "2026-12-03",
-   "image": "https://media.rawg.io/media/screenshots/fd7/fd75e0adc16cef014ae44fd63c41bd2f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Simulation",
-    "Sports"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5541690/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=GOLFNERD%20trailer"
-  },
   "1021137": {
    "id": 1021137,
    "name": "Ardenfall",
@@ -870,75 +777,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Glyphwild%20trailer"
-  },
-  "1021317": {
-   "id": 1021317,
-   "name": "King's Haven",
-   "released": "2026-12-04",
-   "image": "https://media.rawg.io/media/screenshots/b38/b385eee1025251238525b3fe32cd5a25.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4050260/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=King's%20Haven%20trailer"
-  },
-  "1021323": {
-   "id": 1021323,
-   "name": "Drillbot Delver",
-   "released": "2026-12-09",
-   "image": "https://media.rawg.io/media/screenshots/1a9/1a9eedbf0127397b954ffb5214ba41e1.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Strategy",
-    "Action"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5116070/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Drillbot%20Delver%20trailer"
-  },
-  "1021410": {
-   "id": 1021410,
-   "name": "MERVARYN 2900",
-   "released": "2026-12-12",
-   "image": "https://media.rawg.io/media/screenshots/1dc/1dce90aa65dd20d35a46bf266b60d85d.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Strategy"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5309000/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=MERVARYN%202900%20trailer"
   },
   "1021411": {
    "id": 1021411,
@@ -1031,11 +869,11 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20the%20Raccoons%20trailer"
   },
-  "1021537": {
-   "id": 1021537,
-   "name": "Appulse",
-   "released": "2026-11-26",
-   "image": "https://media.rawg.io/media/screenshots/1cc/1cc75331389cc522d5db74558e2636e1.jpg",
+  "1021581": {
+   "id": 1021581,
+   "name": "KILLDOZER SIMULATOR",
+   "released": "2026-12-01",
+   "image": "https://media.rawg.io/media/screenshots/5d1/5d1a317a85b5f1c402ab10e8895a7a0b.jpg",
    "rating": null,
    "metacritic": null,
    "platforms": [],
@@ -1045,11 +883,191 @@
    "stores": [
     {
      "name": "Steam",
-     "url": "https://store.steampowered.com/app/3498700/Appulse/"
+     "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/"
     }
    ],
    "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Appulse%20trailer"
+   "trailerSearch": "https://www.youtube.com/results?search_query=KILLDOZER%20SIMULATOR%20trailer"
+  },
+  "1021590": {
+   "id": 1021590,
+   "name": "Book Nook",
+   "released": "2026-12-01",
+   "image": "https://media.rawg.io/media/screenshots/b27/b27b9c91a080fc943736ae7b9c333213.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4414620/Book_Nook/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Book%20Nook%20trailer"
+  },
+  "1021612": {
+   "id": 1021612,
+   "name": "A Game About Shredding Everything",
+   "released": "2026-11-30",
+   "image": "https://media.rawg.io/media/screenshots/0dd/0dd3dceee16b4c47de6aa7afe1c83be2.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2404980/A_Game_About_Shredding_Everything/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=A%20Game%20About%20Shredding%20Everything%20trailer"
+  },
+  "1021627": {
+   "id": 1021627,
+   "name": "10 Million Pixels",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/8f6/8f6b381a728217ebf3eda68cfe26f929.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4738100/10_Million_Pixels/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=10%20Million%20Pixels%20trailer"
+  },
+  "1021628": {
+   "id": 1021628,
+   "name": "Cash & Stash: A Vaultkeeper Story",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/ecb/ecb91983cc5029927d850ed8beaca6ca.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5182680/Cash_Stash_A_Vaultkeeper_Story/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Cash%20%26%20Stash%3A%20A%20Vaultkeeper%20Story%20trailer"
+  },
+  "1021629": {
+   "id": 1021629,
+   "name": "MODERN CAPITAL",
+   "released": "2026-11-30",
+   "image": "https://media.rawg.io/media/screenshots/5f0/5f02496eb222540a26da2a42255365b5.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5457090/MODERN_CAPITAL/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=MODERN%20CAPITAL%20trailer"
+  },
+  "1021630": {
+   "id": 1021630,
+   "name": "Seoul Zombie City",
+   "released": "2026-12-04",
+   "image": "https://media.rawg.io/media/screenshots/231/2315fc0f5ca217aadaef07916e732456.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5554860/Seoul_Zombie_City/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Seoul%20Zombie%20City%20trailer"
+  },
+  "1021635": {
+   "id": 1021635,
+   "name": "Tiny Fortress",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/804/8048d4857edb5de324d48d3b38589c32.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4352900/Tiny_Fortress/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Tiny%20Fortress%20trailer"
+  },
+  "1021636": {
+   "id": 1021636,
+   "name": "Waltz and Jam",
+   "released": "2026-12-02",
+   "image": "https://media.rawg.io/media/screenshots/bb4/bb4d0733c5febe8414baa2bbd98ebdeb.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2686570/Waltz_and_Jam/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Waltz%20and%20Jam%20trailer"
+  },
+  "1021638": {
+   "id": 1021638,
+   "name": "Night Machine",
+   "released": "2026-12-02",
+   "image": "https://media.rawg.io/media/screenshots/0d6/0d6e4e964c4b95c82f7efe6d965c71ef.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [],
+   "genres": [
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2974540/Night_Machine/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Night%20Machine%20trailer"
   }
  },
  "deals": [
@@ -1074,6 +1092,17 @@
    "final": 7497,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1174180"
+  },
+  {
+   "store": "Steam",
+   "id": 1326470,
+   "name": "Sons Of The Forest",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "discount": 73,
+   "original": 8899,
+   "final": 2402,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1326470"
   },
   {
    "store": "Steam",
@@ -1121,25 +1150,14 @@
   },
   {
    "store": "Steam",
-   "id": 2215430,
-   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "discount": 50,
-   "original": 24990,
-   "final": 12495,
+   "id": 3764200,
+   "name": "Resident Evil Requiem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "discount": 43,
+   "original": 29900,
+   "final": 17043,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2215430"
-  },
-  {
-   "store": "Steam",
-   "id": 1086940,
-   "name": "Baldur's Gate 3",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "discount": 35,
-   "original": 19999,
-   "final": 12999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1086940"
+   "url": "https://store.steampowered.com/app/3764200"
   },
   {
    "store": "Steam",
@@ -1154,66 +1172,96 @@
   },
   {
    "store": "Steam",
-   "id": 2483190,
-   "name": "Forza Horizon 6",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
-   "discount": 25,
-   "original": 29900,
-   "final": 22425,
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "discount": 35,
+   "original": 19999,
+   "final": 12999,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2483190"
+   "url": "https://store.steampowered.com/app/1086940"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 2520770,
-   "name": "骑士派对",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520770/header.jpg?t=1798289599",
+   "id": 5337400,
+   "name": "Cake Watch",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337400/066f924277e801ff0fc332d9f98ed40e98b0fd45/header.jpg?t=1798378927",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/2520770"
+   "url": "https://store.steampowered.com/app/5337400"
   },
   {
    "store": "Steam",
-   "id": 4775510,
-   "name": "Phemx",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775510/169df70f304c9732baeae39dea3688756d243c23/header.jpg?t=1798288838",
+   "id": 5222520,
+   "name": "Burrito Aftermath",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222520/d63e340b0f8b3c2363584afb3b2cb55a9647b634/header.jpg?t=1798379849",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4775510"
+   "url": "https://store.steampowered.com/app/5222520"
   },
   {
    "store": "Steam",
-   "id": 5278520,
-   "name": "ARUFA - The Blade of Fate",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278520/0af17cb5ff4902d0f53dbc1374b653ae361ac532/header.jpg?t=1798281914",
+   "id": 5023050,
+   "name": "SUMMIT",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023050/e6bc85b87ecc37530042a55a43c9cd16f124e692/header.jpg?t=1798362837",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5278520"
+   "url": "https://store.steampowered.com/app/5023050"
   },
   {
    "store": "Steam",
-   "id": 5554130,
-   "name": "TACTICTOE",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554130/aae1366ef0b42fd0cab6224023db948f9aa1e3a5/header.jpg?t=1798278765",
+   "id": 4954960,
+   "name": "Train Trek",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954960/e74bff6e07cd0a40fa38368ffc939c72cb49a073/header.jpg?t=1798320111",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5554130"
+   "url": "https://store.steampowered.com/app/4954960"
   },
   {
    "store": "Steam",
-   "id": 5783200,
-   "name": "Boom and Bust: A Minister's Dilemma",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+   "id": 1456420,
+   "name": "Manikineko Online",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456420/767a59d64e4d4d753f6f4ac8557f5c1d40a20286/header.jpg?t=1798316877",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5783200"
+   "url": "https://store.steampowered.com/app/1456420"
+  },
+  {
+   "store": "Steam",
+   "id": 5499300,
+   "name": "White Ninja",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499300/e56036623355d999183abfde12a7858a216df7de/header.jpg?t=1798313367",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5499300"
+  },
+  {
+   "store": "Steam",
+   "id": 5850630,
+   "name": "Alpha Strike",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850630/a6f6239d3094e81607794db451ba1c3a72115bcb/header.jpg?t=1798354069",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5850630"
+  },
+  {
+   "store": "Steam",
+   "id": 5460950,
+   "name": "Grind With Your Friends",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798386258",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5460950"
   },
   {
    "store": "Steam",
@@ -1249,7 +1297,7 @@
    "store": "Steam",
    "id": 5781860,
    "name": "Shhh! Babanne's Junkyard",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798315531",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
@@ -1277,6 +1325,16 @@
   },
   {
    "store": "Steam",
+   "id": 5166720,
+   "name": "Kofu Railway",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166720/1116cb0ae7da4831c5f251455a34d4f894337c15/header.jpg?t=1798355496",
+   "kind": "f2p",
+   "original": 0,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/5166720"
+  },
+  {
+   "store": "Steam",
    "id": 5795550,
    "name": "『   』하지 않으면 나가지 못하는 방",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/350db0d368d616e6ec77b063a5384acd77962751/header.jpg?t=1797298507",
@@ -1284,26 +1342,6 @@
    "original": 0,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/5795550"
-  },
-  {
-   "store": "Steam",
-   "id": 5674030,
-   "name": "Elsher",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674030/999400df80a555afdd1aca24da3b02285a6510f9/header.jpg?t=1797731914",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5674030"
-  },
-  {
-   "store": "Steam",
-   "id": 5800290,
-   "name": "Astra Tactics",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800290/37dc59164a8a5502d05b56ab0c344f4ed299a69e/header.jpg?t=1797289685",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5800290"
   }
  ]
 }
