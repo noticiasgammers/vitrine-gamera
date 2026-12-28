@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-27T15:50:51.816Z",
- "today": "2026-12-27",
+ "updated": "2026-12-28T19:43:39.439Z",
+ "today": "2026-12-28",
  "sections": {
   "hoje": [],
   "destaques": [
    391403,
    998661,
    1019798,
-   1021187,
    1021638,
    1021635,
    1021636,
@@ -18,6 +17,7 @@
    1021590,
    1021630,
    1021612,
+   1021326,
    1021627
   ],
   "lancamentos": [
@@ -732,29 +732,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Ardenfall%20trailer"
   },
-  "1021187": {
-   "id": 1021187,
-   "name": "Am I Nima",
-   "released": "2026-11-27",
-   "image": "https://media.rawg.io/media/screenshots/fe1/fe1449a730aece82b46ac9d7d479c2d4.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/3224600/Am_I_Nima/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Am%20I%20Nima%20trailer"
-  },
   "1021313": {
    "id": 1021313,
    "name": "Glyphwild",
@@ -777,6 +754,29 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Glyphwild%20trailer"
+  },
+  "1021326": {
+   "id": 1021326,
+   "name": "Embrasure",
+   "released": "2026-12-10",
+   "image": "https://media.rawg.io/media/screenshots/f59/f5915335ba83ad1a32b1cc183b82090d.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Simulation"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/2587970/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Embrasure%20trailer"
   },
   "1021411": {
    "id": 1021411,
@@ -1073,6 +1073,17 @@
  "deals": [
   {
    "store": "Steam",
+   "id": 990080,
+   "name": "Hogwarts Legacy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "discount": 90,
+   "original": 24999,
+   "final": 2499,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/990080"
+  },
+  {
+   "store": "Steam",
    "id": 1426210,
    "name": "It Takes Two",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
@@ -1150,14 +1161,14 @@
   },
   {
    "store": "Steam",
-   "id": 3764200,
-   "name": "Resident Evil Requiem",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
-   "discount": 43,
-   "original": 29900,
-   "final": 17043,
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "discount": 35,
+   "original": 19999,
+   "final": 12999,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3764200"
+   "url": "https://store.steampowered.com/app/1086940"
   },
   {
    "store": "Steam",
@@ -1169,179 +1180,158 @@
    "final": 17842,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1245620"
-  },
-  {
-   "store": "Steam",
-   "id": 1086940,
-   "name": "Baldur's Gate 3",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "discount": 35,
-   "original": 19999,
-   "final": 12999,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1086940"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5337400,
-   "name": "Cake Watch",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337400/066f924277e801ff0fc332d9f98ed40e98b0fd45/header.jpg?t=1798378927",
+   "id": 3471780,
+   "name": "Space Opera",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471780/fa7c1d17d1e5ba3aea4f762504ad36eeb338a935/header.jpg?t=1798472475",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5337400"
+   "url": "https://store.steampowered.com/app/3471780"
   },
   {
    "store": "Steam",
-   "id": 5222520,
-   "name": "Burrito Aftermath",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222520/d63e340b0f8b3c2363584afb3b2cb55a9647b634/header.jpg?t=1798379849",
+   "id": 5082480,
+   "name": "EMOLDAU-Fairy-",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082480/67efa31643352d6b5bd5c9884328ad23479c2a5e/header.jpg?t=1798470038",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5222520"
+   "url": "https://store.steampowered.com/app/5082480"
   },
   {
    "store": "Steam",
-   "id": 5023050,
-   "name": "SUMMIT",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023050/e6bc85b87ecc37530042a55a43c9cd16f124e692/header.jpg?t=1798362837",
+   "id": 5467250,
+   "name": "Better than Extinction: Prologue",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467250/47aa4279110b6322927c23bcd113596f52cf98dc/header.jpg?t=1798468760",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5023050"
+   "url": "https://store.steampowered.com/app/5467250"
   },
   {
    "store": "Steam",
-   "id": 4954960,
-   "name": "Train Trek",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954960/e74bff6e07cd0a40fa38368ffc939c72cb49a073/header.jpg?t=1798320111",
+   "id": 5020330,
+   "name": "A Little Lost",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020330/aaaf1d886b15f07707c15ac21e09a3aecd09ad58/header.jpg?t=1798466180",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4954960"
+   "url": "https://store.steampowered.com/app/5020330"
   },
   {
    "store": "Steam",
-   "id": 1456420,
-   "name": "Manikineko Online",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456420/767a59d64e4d4d753f6f4ac8557f5c1d40a20286/header.jpg?t=1798316877",
+   "id": 4483240,
+   "name": "選べ！メロス！～選択肢をミスるとセリヌンティウスが処刑～",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4483240/a894459c22387abd8029d4cd7464b42b774c21ba/header.jpg?t=1798467347",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1456420"
+   "url": "https://store.steampowered.com/app/4483240"
   },
   {
    "store": "Steam",
-   "id": 5499300,
-   "name": "White Ninja",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499300/e56036623355d999183abfde12a7858a216df7de/header.jpg?t=1798313367",
+   "id": 5190300,
+   "name": "Fire To Mine",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190300/744f3d17548a5f44be37de3e0b1051bf10f9e5ea/header.jpg?t=1794778524",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5499300"
+   "url": "https://store.steampowered.com/app/5190300"
   },
   {
    "store": "Steam",
-   "id": 5850630,
-   "name": "Alpha Strike",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850630/a6f6239d3094e81607794db451ba1c3a72115bcb/header.jpg?t=1798354069",
+   "id": 5847670,
+   "name": "Burn Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847670/5d90b7d4df1c3ce9c762fcacef71cb4d86158785/header.jpg?t=1797922095",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5850630"
+   "url": "https://store.steampowered.com/app/5847670"
   },
   {
    "store": "Steam",
-   "id": 5460950,
-   "name": "Grind With Your Friends",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798386258",
+   "id": 5585920,
+   "name": "The Secret Beneath",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585920/536af42b53e2d19ac564e4d049f032345c1cdb32/header.jpg?t=1797415822",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5460950"
+   "url": "https://store.steampowered.com/app/5585920"
   },
   {
    "store": "Steam",
-   "id": 5899660,
-   "name": "小夜怪奇物语追加肉鸽模式：百夜异闻",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899660/41e957797f4fb005f11d350c2557aab93be622d3/header.jpg?t=1797906811",
+   "id": 5733780,
+   "name": "Lewd Manager : Great North",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1797039164",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5899660"
+   "url": "https://store.steampowered.com/app/5733780"
   },
   {
    "store": "Steam",
-   "id": 5867140,
-   "name": "NoBody Found Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5867140/eefce5d990d982726c7449af571a1cbe7a449fce/header.jpg?t=1797855739",
+   "id": 4661820,
+   "name": "Memoirs",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661820/e9e4fa8b1ce7415275422f0a51290f069e9923e0/header.jpg?t=1797715103",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5867140"
+   "url": "https://store.steampowered.com/app/4661820"
   },
   {
    "store": "Steam",
-   "id": 5707380,
-   "name": "Australian Rules Football Manager 2027",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707380/320f4cb16284087b71068d9f8c49c85c54453760/header.jpg?t=1797264495",
+   "id": 5626170,
+   "name": "SCRAPHEAD",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626170/afb20cf4067cf291df835c031e487d06c474fba1/header.jpg?t=1796612981",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5707380"
+   "url": "https://store.steampowered.com/app/5626170"
   },
   {
    "store": "Steam",
-   "id": 5781860,
-   "name": "Shhh! Babanne's Junkyard",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798315531",
+   "id": 5806570,
+   "name": "Block & Blot: The Magical Misprint",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798187553",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5781860"
+   "url": "https://store.steampowered.com/app/5806570"
   },
   {
    "store": "Steam",
-   "id": 5830580,
-   "name": "Mineral Zone Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830580/0093d4bc0ffc0069f566e63d6c7a3fd4741db7ed/header.jpg?t=1798135710",
+   "id": 5814160,
+   "name": "Drive Normal",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814160/d1ebeee5ab6c32041899ecbc0c251d19777690eb/header.jpg?t=1797971907",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5830580"
+   "url": "https://store.steampowered.com/app/5814160"
   },
   {
    "store": "Steam",
-   "id": 5335700,
-   "name": "深緑の雫の中で",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335700/8611e78d4b30a7f58595f2ce497ba1d018efaf86/header.jpg?t=1796488801",
+   "id": 5458830,
+   "name": "The Story About Us (made by fans of Eternal Return)",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458830/07d1517e3bbf38055680824d3556b3b013063703/header.jpg?t=1797534045",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5335700"
+   "url": "https://store.steampowered.com/app/5458830"
   },
   {
    "store": "Steam",
-   "id": 5166720,
-   "name": "Kofu Railway",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166720/1116cb0ae7da4831c5f251455a34d4f894337c15/header.jpg?t=1798355496",
+   "id": 5603020,
+   "name": "Carry Crew",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798093415",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5166720"
-  },
-  {
-   "store": "Steam",
-   "id": 5795550,
-   "name": "『   』하지 않으면 나가지 못하는 방",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/350db0d368d616e6ec77b063a5384acd77962751/header.jpg?t=1797298507",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5795550"
+   "url": "https://store.steampowered.com/app/5603020"
   }
  ]
 }
