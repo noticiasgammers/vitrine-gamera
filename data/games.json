@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T19:43:39.439Z",
- "today": "2026-12-28",
+ "updated": "2026-12-29T16:56:27.884Z",
+ "today": "2026-12-29",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -8,6 +8,7 @@
    998661,
    1019798,
    1021638,
+   1021630,
    1021635,
    1021636,
    1021313,
@@ -15,18 +16,18 @@
    1021628,
    1021629,
    1021590,
-   1021630,
    1021612,
    1021326,
    1021627
   ],
   "lancamentos": [
+   1021650,
    1021513,
+   1021654,
    1021514,
    1021445,
    1021411,
-   1012187,
-   1019798
+   1012187
   ],
   "proximos": [
    490430,
@@ -1068,6 +1069,52 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Night%20Machine%20trailer"
+  },
+  "1021650": {
+   "id": 1021650,
+   "name": "The Rise Of The Slime King",
+   "released": "2026-12-25",
+   "image": "https://media.rawg.io/media/screenshots/6ba/6bab710322436e02d0583d19fda0a376.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4849600/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=The%20Rise%20Of%20The%20Slime%20King%20trailer"
+  },
+  "1021654": {
+   "id": 1021654,
+   "name": "Battle Toy Cars",
+   "released": "2026-12-24",
+   "image": "https://media.rawg.io/media/screenshots/f1e/f1eb02c5c099cdd55b3020de3f8bdb93.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Racing",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5509280/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Battle%20Toy%20Cars%20trailer"
   }
  },
  "deals": [
@@ -1128,17 +1175,6 @@
   },
   {
    "store": "Steam",
-   "id": 1817070,
-   "name": "Marvel’s Spider-Man Remastered",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-   "discount": 60,
-   "original": 24990,
-   "final": 9996,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1817070"
-  },
-  {
-   "store": "Steam",
    "id": 3240220,
    "name": "Grand Theft Auto V Enhanced",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -1180,158 +1216,169 @@
    "final": 17842,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1245620"
+  },
+  {
+   "store": "Steam",
+   "id": 108600,
+   "name": "Project Zomboid",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "discount": 33,
+   "original": 8399,
+   "final": 5627,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/108600"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 3471780,
-   "name": "Space Opera",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471780/fa7c1d17d1e5ba3aea4f762504ad36eeb338a935/header.jpg?t=1798472475",
+   "id": 5808580,
+   "name": "Count Your Sheep",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808580/d2f0a62a803690efb2e091a94ea3ea6d5464d957/header.jpg?t=1798556409",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3471780"
+   "url": "https://store.steampowered.com/app/5808580"
   },
   {
    "store": "Steam",
-   "id": 5082480,
-   "name": "EMOLDAU-Fairy-",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082480/67efa31643352d6b5bd5c9884328ad23479c2a5e/header.jpg?t=1798470038",
+   "id": 3705840,
+   "name": "My Desktop Friend",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3705840/532a71c1ff42b33c35c455bd7d1fced19703d2a6/header.jpg?t=1798551006",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5082480"
+   "url": "https://store.steampowered.com/app/3705840"
   },
   {
    "store": "Steam",
-   "id": 5467250,
-   "name": "Better than Extinction: Prologue",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467250/47aa4279110b6322927c23bcd113596f52cf98dc/header.jpg?t=1798468760",
+   "id": 4179320,
+   "name": "Reflex Blitz",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1798545596",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5467250"
+   "url": "https://store.steampowered.com/app/4179320"
   },
   {
    "store": "Steam",
-   "id": 5020330,
-   "name": "A Little Lost",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020330/aaaf1d886b15f07707c15ac21e09a3aecd09ad58/header.jpg?t=1798466180",
+   "id": 5692520,
+   "name": "SK:Frenemy",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692520/62d95112428efe9502eff51fbe62ec0d474af40f/header.jpg?t=1798532752",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5020330"
+   "url": "https://store.steampowered.com/app/5692520"
   },
   {
    "store": "Steam",
-   "id": 4483240,
-   "name": "選べ！メロス！～選択肢をミスるとセリヌンティウスが処刑～",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4483240/a894459c22387abd8029d4cd7464b42b774c21ba/header.jpg?t=1798467347",
+   "id": 5816960,
+   "name": "Quintward - Arcane Gomoku",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816960/94d6c7b408900766dc8cf31e80c36d6e7b221602/header.jpg?t=1798531362",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4483240"
+   "url": "https://store.steampowered.com/app/5816960"
   },
   {
    "store": "Steam",
-   "id": 5190300,
-   "name": "Fire To Mine",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190300/744f3d17548a5f44be37de3e0b1051bf10f9e5ea/header.jpg?t=1794778524",
+   "id": 5773890,
+   "name": "ABNORMAL HOSPITALITY",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773890/050a7a1a5ee484f1014f104d9ddf6409135e4c98/header.jpg?t=1797467135",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5190300"
+   "url": "https://store.steampowered.com/app/5773890"
   },
   {
    "store": "Steam",
-   "id": 5847670,
-   "name": "Burn Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847670/5d90b7d4df1c3ce9c762fcacef71cb4d86158785/header.jpg?t=1797922095",
+   "id": 5596320,
+   "name": "Till the Field",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596320/2e6e84fde03a1fc1d3dc928fa711a6f5a79ef43d/header.jpg?t=1798507162",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5847670"
+   "url": "https://store.steampowered.com/app/5596320"
   },
   {
    "store": "Steam",
-   "id": 5585920,
-   "name": "The Secret Beneath",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585920/536af42b53e2d19ac564e4d049f032345c1cdb32/header.jpg?t=1797415822",
+   "id": 5875830,
+   "name": "HOOKLINGS Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5875830/5e0c9b1794d7a1b967015984845edb14b9f2cb86/header.jpg?t=1798553424",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5585920"
+   "url": "https://store.steampowered.com/app/5875830"
   },
   {
    "store": "Steam",
-   "id": 5733780,
-   "name": "Lewd Manager : Great North",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1797039164",
+   "id": 5804940,
+   "name": "Off the Wall!",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804940/368634ff750e7f86e6e9e31d5982dbacfbfd9a48/header.jpg?t=1798486673",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5733780"
+   "url": "https://store.steampowered.com/app/5804940"
   },
   {
    "store": "Steam",
-   "id": 4661820,
-   "name": "Memoirs",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4661820/e9e4fa8b1ce7415275422f0a51290f069e9923e0/header.jpg?t=1797715103",
+   "id": 5709770,
+   "name": "JOMU: Space Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709770/38ab1f558ee0649785b4bbfb3ead31404e858e7d/header.jpg?t=1798560908",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4661820"
+   "url": "https://store.steampowered.com/app/5709770"
   },
   {
    "store": "Steam",
-   "id": 5626170,
-   "name": "SCRAPHEAD",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626170/afb20cf4067cf291df835c031e487d06c474fba1/header.jpg?t=1796612981",
+   "id": 5644740,
+   "name": "Brawlmoot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/ba0154ccdc06fb0792faf8812bca3e72cac04ae2/header.jpg?t=1798412937",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5626170"
+   "url": "https://store.steampowered.com/app/5644740"
   },
   {
    "store": "Steam",
-   "id": 5806570,
-   "name": "Block & Blot: The Magical Misprint",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798187553",
+   "id": 5773210,
+   "name": "DENSEWOOD",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/20e0e37f484fca8ca5bd8c30a98f304b854aaadd/header.jpg?t=1797265650",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5806570"
+   "url": "https://store.steampowered.com/app/5773210"
   },
   {
    "store": "Steam",
-   "id": 5814160,
-   "name": "Drive Normal",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814160/d1ebeee5ab6c32041899ecbc0c251d19777690eb/header.jpg?t=1797971907",
+   "id": 5411590,
+   "name": "Your Presence Is Delaying Progress",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411590/e5271db9fca21b9c090d907ef8ce8880e668fa72/header.jpg?t=1798207258",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5814160"
+   "url": "https://store.steampowered.com/app/5411590"
   },
   {
    "store": "Steam",
-   "id": 5458830,
-   "name": "The Story About Us (made by fans of Eternal Return)",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458830/07d1517e3bbf38055680824d3556b3b013063703/header.jpg?t=1797534045",
+   "id": 5295920,
+   "name": "Teeth Are Money",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b843708867fa3c374474bba56b89a449c9895693/header.jpg?t=1798312317",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5458830"
+   "url": "https://store.steampowered.com/app/5295920"
   },
   {
    "store": "Steam",
-   "id": 5603020,
-   "name": "Carry Crew",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798093415",
+   "id": 5617640,
+   "name": "Monster Konbini: Tidy-Up",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617640/efe1aae4e64627900334c309fcfed0625edda4e1/header.jpg?t=1797066256",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5603020"
+   "url": "https://store.steampowered.com/app/5617640"
   }
  ]
 }
