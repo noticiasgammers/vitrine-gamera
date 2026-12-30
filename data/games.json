@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T16:56:27.884Z",
- "today": "2026-12-29",
+ "updated": "2026-12-30T19:08:44.506Z",
+ "today": "2026-12-30",
  "sections": {
   "hoje": [],
   "destaques": [
@@ -1153,14 +1153,14 @@
   },
   {
    "store": "Steam",
-   "id": 1326470,
-   "name": "Sons Of The Forest",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "discount": 73,
-   "original": 8899,
-   "final": 2402,
+   "id": 1172620,
+   "name": "Sea of Thieves: 2026 Edition",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+   "discount": 75,
+   "original": 10999,
+   "final": 2749,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1326470"
+   "url": "https://store.steampowered.com/app/1172620"
   },
   {
    "store": "Steam",
@@ -1197,14 +1197,14 @@
   },
   {
    "store": "Steam",
-   "id": 1086940,
-   "name": "Baldur's Gate 3",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "discount": 35,
-   "original": 19999,
-   "final": 12999,
+   "id": 2215430,
+   "name": "Ghost of Tsushima DIRECTOR'S CUT",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "discount": 50,
+   "original": 24990,
+   "final": 12495,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1086940"
+   "url": "https://store.steampowered.com/app/2215430"
   },
   {
    "store": "Steam",
@@ -1219,166 +1219,156 @@
   },
   {
    "store": "Steam",
-   "id": 108600,
-   "name": "Project Zomboid",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "discount": 33,
-   "original": 8399,
-   "final": 5627,
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "discount": 35,
+   "original": 19999,
+   "final": 12999,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/108600"
+   "url": "https://store.steampowered.com/app/1086940"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5808580,
-   "name": "Count Your Sheep",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808580/d2f0a62a803690efb2e091a94ea3ea6d5464d957/header.jpg?t=1798556409",
+   "id": 5824390,
+   "name": "Before Tuonela",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798646490",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5808580"
+   "url": "https://store.steampowered.com/app/5824390"
   },
   {
    "store": "Steam",
-   "id": 3705840,
-   "name": "My Desktop Friend",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3705840/532a71c1ff42b33c35c455bd7d1fced19703d2a6/header.jpg?t=1798551006",
+   "id": 5676500,
+   "name": "Crunky's Critter Collector",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676500/92a8d4fcd5229d81a7170be19dd01e7b95acbb24/header.jpg?t=1798639605",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/3705840"
+   "url": "https://store.steampowered.com/app/5676500"
   },
   {
    "store": "Steam",
-   "id": 4179320,
-   "name": "Reflex Blitz",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1798545596",
+   "id": 4705100,
+   "name": "无名作",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705100/567b6b50573f2c97f90f42e2a4051d2169570fda/header.jpg?t=1798636953",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4179320"
+   "url": "https://store.steampowered.com/app/4705100"
   },
   {
    "store": "Steam",
-   "id": 5692520,
-   "name": "SK:Frenemy",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692520/62d95112428efe9502eff51fbe62ec0d474af40f/header.jpg?t=1798532752",
+   "id": 5825110,
+   "name": "Morphlands",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825110/ea082736245ad67d9384150431177c0ea952a46c/header.jpg?t=1798639346",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5692520"
+   "url": "https://store.steampowered.com/app/5825110"
   },
   {
    "store": "Steam",
-   "id": 5816960,
-   "name": "Quintward - Arcane Gomoku",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816960/94d6c7b408900766dc8cf31e80c36d6e7b221602/header.jpg?t=1798531362",
+   "id": 5675660,
+   "name": "Third Wind Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675660/e3daeea9d3b4ffc4b7906370d365a7becdc845fd/header.jpg?t=1798657076",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5816960"
+   "url": "https://store.steampowered.com/app/5675660"
   },
   {
    "store": "Steam",
-   "id": 5773890,
-   "name": "ABNORMAL HOSPITALITY",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773890/050a7a1a5ee484f1014f104d9ddf6409135e4c98/header.jpg?t=1797467135",
+   "id": 5781630,
+   "name": "FLAKRIG Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781630/b47ccf645641ee181a8543236f7f6770f37c30b4/header.jpg?t=1798655847",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5773890"
+   "url": "https://store.steampowered.com/app/5781630"
   },
   {
    "store": "Steam",
-   "id": 5596320,
-   "name": "Till the Field",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596320/2e6e84fde03a1fc1d3dc928fa711a6f5a79ef43d/header.jpg?t=1798507162",
+   "id": 5781000,
+   "name": "Holy Warriors : The Rift Soundtrack 04 - The Hunters",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781000/d2ad24e5e58efbfa0035dbc11673db3de022e16f/header.jpg?t=1797530838",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5596320"
+   "url": "https://store.steampowered.com/app/5781000"
   },
   {
    "store": "Steam",
-   "id": 5875830,
-   "name": "HOOKLINGS Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5875830/5e0c9b1794d7a1b967015984845edb14b9f2cb86/header.jpg?t=1798553424",
+   "id": 5820360,
+   "name": "Happy Business",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820360/7a66211b2346e28ead3ebeda96230b5e328ea776/header.jpg?t=1797583734",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5875830"
+   "url": "https://store.steampowered.com/app/5820360"
   },
   {
    "store": "Steam",
-   "id": 5804940,
-   "name": "Off the Wall!",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804940/368634ff750e7f86e6e9e31d5982dbacfbfd9a48/header.jpg?t=1798486673",
+   "id": 4653250,
+   "name": "Cats And Pillows",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4653250/541a3b292c7ea0b8cfbcc2d1d284f87929543821/header.jpg?t=1796916278",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5804940"
+   "url": "https://store.steampowered.com/app/4653250"
   },
   {
    "store": "Steam",
-   "id": 5709770,
-   "name": "JOMU: Space Edition",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709770/38ab1f558ee0649785b4bbfb3ead31404e858e7d/header.jpg?t=1798560908",
+   "id": 5820590,
+   "name": "3D Classics - 21 in 1",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820590/7c7b21ebb57eaa0f6473d523a38ba3fd3df47d2e/header.jpg?t=1797494100",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5709770"
+   "url": "https://store.steampowered.com/app/5820590"
   },
   {
    "store": "Steam",
-   "id": 5644740,
-   "name": "Brawlmoot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/ba0154ccdc06fb0792faf8812bca3e72cac04ae2/header.jpg?t=1798412937",
+   "id": 5636170,
+   "name": "Palet",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636170/952cca765d07b626608431eaec886e68c48a9322/header.jpg?t=1798106918",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5644740"
+   "url": "https://store.steampowered.com/app/5636170"
   },
   {
    "store": "Steam",
-   "id": 5773210,
-   "name": "DENSEWOOD",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/20e0e37f484fca8ca5bd8c30a98f304b854aaadd/header.jpg?t=1797265650",
+   "id": 4284760,
+   "name": "The Wicked Isles",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4284760/199f23736721d43dccf6c97d328ea54c173055fa/header.jpg?t=1798501358",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5773210"
+   "url": "https://store.steampowered.com/app/4284760"
   },
   {
    "store": "Steam",
-   "id": 5411590,
-   "name": "Your Presence Is Delaying Progress",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411590/e5271db9fca21b9c090d907ef8ce8880e668fa72/header.jpg?t=1798207258",
+   "id": 3833330,
+   "name": "The Friendliest Skunk",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3833330/0602be08549ad5e5d0b9bcb0d81291dcdc7473fd/header.jpg?t=1798571128",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5411590"
+   "url": "https://store.steampowered.com/app/3833330"
   },
   {
    "store": "Steam",
-   "id": 5295920,
-   "name": "Teeth Are Money",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b843708867fa3c374474bba56b89a449c9895693/header.jpg?t=1798312317",
+   "id": 2321750,
+   "name": "FESTIVAL CLEANUP SIMULATOR",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321750/1fb0edfc293ca7a6c10fd346ad56c25be369d4a0/header.jpg?t=1798645451",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5295920"
-  },
-  {
-   "store": "Steam",
-   "id": 5617640,
-   "name": "Monster Konbini: Tidy-Up",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617640/efe1aae4e64627900334c309fcfed0625edda4e1/header.jpg?t=1797066256",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5617640"
+   "url": "https://store.steampowered.com/app/2321750"
   }
  ]
 }
