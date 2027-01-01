@@ -1,26 +1,24 @@
 {
- "updated": "2026-12-31T16:57:57.372Z",
- "today": "2026-12-31",
+ "updated": "2027-01-01T17:05:03.671Z",
+ "today": "2027-01-01",
  "sections": {
-  "hoje": [
-   490430
-  ],
+  "hoje": [],
   "destaques": [
    490430,
    391403,
-   998661,
    1019798,
    1021638,
    1021630,
    1021635,
    1021636,
-   1021581,
    1021628,
-   1021590,
    1021326,
    1021627,
-   1021625,
-   1021586
+   1021586,
+   1012187,
+   1021323,
+   1021317,
+   1021110
   ],
   "lancamentos": [
    490430,
@@ -28,8 +26,7 @@
    1021513,
    1021654,
    1021514,
-   1021445,
-   1021411
+   1021445
   ],
   "proximos": [
    994083,
@@ -328,29 +325,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=ananta%20trailer"
   },
-  "998661": {
-   "id": 998661,
-   "name": "Beautiful Light",
-   "released": "2026-12-01",
-   "image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Indie",
-    "Shooter"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/1313230/Beautiful_Light/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Beautiful%20Light%20trailer"
-  },
   "1004657": {
    "id": 1004657,
    "name": "Aniimo",
@@ -438,6 +412,29 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Outward%202%20trailer"
+  },
+  "1012187": {
+   "id": 1012187,
+   "name": "They Come in Fives",
+   "released": "2026-12-16",
+   "image": "https://media.rawg.io/media/games/69f/69f16f2f13fdb39e5efba2fc5528d026.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Card",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4025380/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=They%20Come%20in%20Fives%20trailer"
   },
   "1015390": {
    "id": 1015390,
@@ -691,6 +688,29 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Silver%20Palace%20trailer"
   },
+  "1021110": {
+   "id": 1021110,
+   "name": "Backrooms: The Forgotten Ones",
+   "released": "2026-12-03",
+   "image": "https://media.rawg.io/media/screenshots/4df/4df80ddd565a80a7f18c95490cb9a924.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5361010/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Backrooms%3A%20The%20Forgotten%20Ones%20trailer"
+  },
   "1021137": {
    "id": 1021137,
    "name": "Ardenfall",
@@ -710,6 +730,52 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Ardenfall%20trailer"
+  },
+  "1021317": {
+   "id": 1021317,
+   "name": "King's Haven",
+   "released": "2026-12-04",
+   "image": "https://media.rawg.io/media/screenshots/b38/b385eee1025251238525b3fe32cd5a25.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Casual",
+    "Strategy"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/4050260/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=King's%20Haven%20trailer"
+  },
+  "1021323": {
+   "id": 1021323,
+   "name": "Drillbot Delver",
+   "released": "2026-12-09",
+   "image": "https://media.rawg.io/media/screenshots/1a9/1a9eedbf0127397b954ffb5214ba41e1.jpg",
+   "rating": null,
+   "metacritic": null,
+   "platforms": [
+    "pc"
+   ],
+   "genres": [
+    "Strategy",
+    "Action"
+   ],
+   "stores": [
+    {
+     "name": "Steam",
+     "url": "https://store.steampowered.com/app/5116070/"
+    }
+   ],
+   "trailer": null,
+   "trailerSearch": "https://www.youtube.com/results?search_query=Drillbot%20Delver%20trailer"
   },
   "1021326": {
    "id": 1021326,
@@ -733,29 +799,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Embrasure%20trailer"
-  },
-  "1021411": {
-   "id": 1021411,
-   "name": "Sort the Beavers",
-   "released": "2026-12-17",
-   "image": "https://media.rawg.io/media/screenshots/72d/72d4d813a41649bbce3229b62064b427.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [
-    "pc"
-   ],
-   "genres": [
-    "Casual",
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5562490/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20the%20Beavers%20trailer"
   },
   "1021445": {
    "id": 1021445,
@@ -825,26 +868,6 @@
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Sort%20the%20Raccoons%20trailer"
   },
-  "1021581": {
-   "id": 1021581,
-   "name": "KILLDOZER SIMULATOR",
-   "released": "2026-12-01",
-   "image": "https://media.rawg.io/media/screenshots/5d1/5d1a317a85b5f1c402ab10e8895a7a0b.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [],
-   "genres": [
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=KILLDOZER%20SIMULATOR%20trailer"
-  },
   "1021586": {
    "id": 1021586,
    "name": "Night Lab",
@@ -864,46 +887,6 @@
    ],
    "trailer": null,
    "trailerSearch": "https://www.youtube.com/results?search_query=Night%20Lab%20trailer"
-  },
-  "1021590": {
-   "id": 1021590,
-   "name": "Book Nook",
-   "released": "2026-12-01",
-   "image": "https://media.rawg.io/media/screenshots/b27/b27b9c91a080fc943736ae7b9c333213.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [],
-   "genres": [
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/4414620/Book_Nook/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=Book%20Nook%20trailer"
-  },
-  "1021625": {
-   "id": 1021625,
-   "name": "SCRAPSCRAP",
-   "released": "2026-12-01",
-   "image": "https://media.rawg.io/media/screenshots/d3b/d3bab7bf0b15bef79ac4e690315c9e1f.jpg",
-   "rating": null,
-   "metacritic": null,
-   "platforms": [],
-   "genres": [
-    "Indie"
-   ],
-   "stores": [
-    {
-     "name": "Steam",
-     "url": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/"
-    }
-   ],
-   "trailer": null,
-   "trailerSearch": "https://www.youtube.com/results?search_query=SCRAPSCRAP%20trailer"
   },
   "1021627": {
    "id": 1021627,
@@ -1075,17 +1058,6 @@
  "deals": [
   {
    "store": "Steam",
-   "id": 990080,
-   "name": "Hogwarts Legacy",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-   "discount": 90,
-   "original": 24999,
-   "final": 2499,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/990080"
-  },
-  {
-   "store": "Steam",
    "id": 1426210,
    "name": "It Takes Two",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
@@ -1163,14 +1135,14 @@
   },
   {
    "store": "Steam",
-   "id": 1245620,
-   "name": "ELDEN RING",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "discount": 35,
-   "original": 27450,
-   "final": 17842,
+   "id": 3764200,
+   "name": "Resident Evil Requiem",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "discount": 43,
+   "original": 29900,
+   "final": 17043,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/1245620"
+   "url": "https://store.steampowered.com/app/3764200"
   },
   {
    "store": "Steam",
@@ -1182,208 +1154,189 @@
    "final": 12999,
    "currency": "BRL",
    "url": "https://store.steampowered.com/app/1086940"
+  },
+  {
+   "store": "Steam",
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "discount": 35,
+   "original": 27450,
+   "final": 17842,
+   "currency": "BRL",
+   "url": "https://store.steampowered.com/app/1245620"
   }
  ],
  "freeGames": [
   {
    "store": "Steam",
-   "id": 5594910,
-   "name": "Kittysaurus",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594910/8e782d214d330b85f53056bea2e439e7b866a325/header.jpg?t=1798732744",
+   "id": 5305850,
+   "name": "ArcMages",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305850/8c5c07040d08e2f9aaa4b5524c5c215d1121509f/header.jpg?t=1798819139",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5594910"
+   "url": "https://store.steampowered.com/app/5305850"
   },
   {
    "store": "Steam",
-   "id": 5843300,
-   "name": "Spellbuddies",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843300/80b4e36f449646d65ce3baeac497d255a6d38d49/header.jpg?t=1798729853",
+   "id": 3089760,
+   "name": "Fable Grove",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089760/header.jpg?t=1798812845",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5843300"
+   "url": "https://store.steampowered.com/app/3089760"
   },
   {
    "store": "Steam",
-   "id": 4447250,
-   "name": "Dark Bros",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4447250/02827b89c77315ff8a44f8f28e2d1b55f61e16ef/header.jpg?t=1798728276",
+   "id": 5040960,
+   "name": "Hush Darling",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040960/9870e6d3eb06c53413d48a5920e35bd1075966ad/header.jpg?t=1798812108",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4447250"
+   "url": "https://store.steampowered.com/app/5040960"
   },
   {
    "store": "Steam",
-   "id": 5773550,
-   "name": "Mixo PIX: Wonderful World",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773550/5dc09a96650ffa28ea700d6e73f7649acfcb31e0/header.jpg?t=1798725565",
+   "id": 5212930,
+   "name": "Task Bar Farm",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212930/05664496a6404aca895953ca5791993f614c6808/header.jpg?t=1798811971",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5773550"
+   "url": "https://store.steampowered.com/app/5212930"
   },
   {
    "store": "Steam",
-   "id": 5798270,
-   "name": "Ashenreign",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798270/285dd60fb595b220ac912e12e7c14b264c11af03/header.jpg?t=1798724919",
+   "id": 5705110,
+   "name": "Akviyo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705110/7a30d4390d5a5007a4223c8195c77c23a112ec19/header.jpg?t=1798806393",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5798270"
+   "url": "https://store.steampowered.com/app/5705110"
   },
   {
    "store": "Steam",
-   "id": 5706160,
-   "name": "Nimbora Desktop Companions",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5706160/228e99788aa5089c727e1d9fe33c0ac9352e4b1b/header.jpg?t=1798717868",
+   "id": 5563480,
+   "name": "Sanpo Overlay",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563480/b3ad3644ff1137cc15e11a2e4519fe91fa581599/header.jpg?t=1798801686",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5706160"
+   "url": "https://store.steampowered.com/app/5563480"
   },
   {
    "store": "Steam",
-   "id": 5041770,
-   "name": "World Of Surfcasting",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041770/17df521c420b3c8c9ac7284c0684e46dbc64443e/header.jpg?t=1798713906",
+   "id": 5828670,
+   "name": "Espivan Arena",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828670/6f6d98e32ab05098a908499f4cf856dd9208728a/header.jpg?t=1798799740",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5041770"
+   "url": "https://store.steampowered.com/app/5828670"
   },
   {
    "store": "Steam",
-   "id": 4087410,
-   "name": "Adesivo do Tempo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4087410/59fe9ea15d057cbcb9c421b409d1a20d46d0ad58/header.jpg?t=1798710575",
+   "id": 5830050,
+   "name": "Idle Fighter",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830050/b9efd2bcddd10c12015cefb4e932bcbf5f9f8469/header.jpg?t=1797843389",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4087410"
+   "url": "https://store.steampowered.com/app/5830050"
   },
   {
    "store": "Steam",
-   "id": 5784250,
-   "name": "妙音虚拟社交世界",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784250/84acf814bf67768be1c300d1ff6d24626ab6266c/header.jpg?t=1798709602",
+   "id": 5118160,
+   "name": "git gud - Code Archaeologist",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118160/ca4bddc49adbc680813f1e567d2d0caa7e4e386f/header.jpg?t=1798517751",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5784250"
+   "url": "https://store.steampowered.com/app/5118160"
   },
   {
    "store": "Steam",
-   "id": 5835690,
-   "name": "Angel Legion-DLC Sexy Beach E",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835690/ffcb8a6da32a5766706c65dbf2aa4df53f350d99/header.jpg?t=1798707808",
+   "id": 5827010,
+   "name": "Button Islands Demo",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827010/f43439119dd77ba1551769baca36c1bf6533e04d/header.jpg?t=1798671902",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5835690"
+   "url": "https://store.steampowered.com/app/5827010"
   },
   {
    "store": "Steam",
-   "id": 5353970,
-   "name": "Sweet New Year 2",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353970/9aab064a3ea9b97eabc116e60087e84c7c980f1a/header.jpg?t=1791431016",
+   "id": 5029060,
+   "name": "RAWW Clicker",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029060/4fc2bf4c6cd0ac7e271ae2b90a37a26d8def2e35/header.jpg?t=1798656973",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5353970"
+   "url": "https://store.steampowered.com/app/5029060"
   },
   {
    "store": "Steam",
-   "id": 5020270,
-   "name": "Digital Hunger",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020270/c5bf8cd9ce16edd5b99246e724ff02197f6a49e8/header.jpg?t=1798384651",
+   "id": 5118170,
+   "name": "git gud - Disaster Recovery",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118170/7076193d9bb3af65d92dfef334aad661a7fdea6a/header.jpg?t=1798517764",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5020270"
+   "url": "https://store.steampowered.com/app/5118170"
   },
   {
    "store": "Steam",
-   "id": 5707780,
-   "name": "Eat First",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707780/6ffe5601dd6525e31057632b54befd3411bd8c85/header.jpg?t=1798629441",
+   "id": 5660820,
+   "name": "City Shop Master",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660820/9847d705ffc94681bdfdbc65266f631fb7c70d80/header.jpg?t=1798572929",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5707780"
+   "url": "https://store.steampowered.com/app/5660820"
   },
   {
    "store": "Steam",
-   "id": 5687090,
-   "name": "Blobo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687090/0d9d8aeed17acc821a708ea27ae0419fae044de2/header.jpg?t=1798733580",
+   "id": 5659040,
+   "name": "Nasty Ones",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659040/5af37f775c66c1273a1d27ac2050b799b2755e47/header.jpg?t=1797970685",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5687090"
+   "url": "https://store.steampowered.com/app/5659040"
   },
   {
    "store": "Steam",
-   "id": 5825120,
-   "name": "Execution List Demo",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825120/430afe997ef7ab743b89c2c558b50d74a35dd511/header.jpg?t=1798450513",
+   "id": 4298810,
+   "name": "Moosio",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298810/6ca81bd63a42a95b499a3e1d3da0cb242e6e71e2/header.jpg?t=1797686917",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5825120"
+   "url": "https://store.steampowered.com/app/4298810"
   },
   {
    "store": "Steam",
-   "id": 4414090,
-   "name": "KAPTAN TOLGA",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414090/6da839c304f947544af939db557a7657439d7805/header.jpg?t=1796918486",
+   "id": 5407450,
+   "name": "Serious Losers Arena Paradis",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407450/5b6583c7c437afad4b26aceb029b0258bd32e320/header.jpg?t=1796905898",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4414090"
+   "url": "https://store.steampowered.com/app/5407450"
   },
   {
    "store": "Steam",
-   "id": 4690270,
-   "name": "Arena 2006",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690270/8c9b94e6c0fc2016548706adf6aaf58e658364de/header.jpg?t=1798537119",
+   "id": 5835230,
+   "name": "Boop Squad",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835230/10d27e17d8bd6233cdbf386dee6ee31f0ef90fb5/header.jpg?t=1797618848",
    "kind": "f2p",
    "original": 0,
    "currency": "BRL",
-   "url": "https://store.steampowered.com/app/4690270"
-  },
-  {
-   "store": "Steam",
-   "id": 5129710,
-   "name": "Ragnarök Survivor",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129710/75aafef575042ef3ff375068e5038fa1b88bd1b6/header.jpg?t=1791445164",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5129710"
-  },
-  {
-   "store": "Steam",
-   "id": 5874060,
-   "name": "Moto City Life",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/5be5b0887e30b3c2eca655f069a34e6a440198ac/header.jpg?t=1798375963",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5874060"
-  },
-  {
-   "store": "Steam",
-   "id": 5846630,
-   "name": "Bomber",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/e5eb14abbee6ae6b989817604d1dda2f27bcddce/header.jpg?t=1797581654",
-   "kind": "f2p",
-   "original": 0,
-   "currency": "BRL",
-   "url": "https://store.steampowered.com/app/5846630"
+   "url": "https://store.steampowered.com/app/5835230"
   }
  ]
 }
